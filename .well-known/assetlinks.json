@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yuzeracc.pastelblast",
+      "sha256_cert_fingerprints": [
+        "55:95:E8:42:F0:6C:93:A4:19:BD:BF:35:4F:40:9C:BE:9E:7E:1B:4A:31:5D:27:F9:C4:DF:FF:BC:58:05:E8:EC"
+      ]
+    }
+  }
+]
