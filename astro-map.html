@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="astro.meta.title">Doğum Haritası: Astroloji (Astro Map) — Natal Harita &amp; 7 Katmanlı Sentez | YuzerAcc</title>
-    <meta name="description" data-i18n-content="astro.meta.desc" content="Doğum Haritası: Astroloji (Astro Map: Birth Chart Wheel) — %100 çevrimdışı astronomik efemeris motoru, 247 ülkede 606 dünya şehri, interaktif 360° natal çark ve 20 dilde 7 katmanlı kozmik sentez.">
+    <title data-i18n="astro.meta.title">Doğum Haritası: Astroloji (Astro Map) — Turkuaz Gök Usturlabı &amp; Natal Çark | YuzerAcc</title>
+    <meta name="description" data-i18n-content="astro.meta.desc" content="Astro Map — Türk Turkuazı gök usturlabı temalı çevrimdışı doğum haritası uygulaması. 606 dünya şehri, 4 ev sistemi, görünür iç açı ağı, 7 Hermetik Lot, 5 kadim gelenek ve ücretsiz 9:16 paylaşım kartı.">
     <link rel="canonical" href="https://berkcanyuzer.github.io/astro-map.html">
     <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/astro-map.html?lang=tr">
     <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/astro-map.html?lang=en">
     <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/astro-map.html">
-    <meta name="theme-color" content="#06060c">
+    <meta name="theme-color" content="#04131A">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="YuzerAcc">
     <meta property="og:url" content="https://berkcanyuzer.github.io/astro-map.html">
     <meta property="og:title" content="Doğum Haritası: Astroloji — Astro Map: Birth Chart Wheel">
-    <meta property="og:description" data-i18n-content="astro.meta.og" content="Gökyüzünün doğduğun andaki gerçek haritası. %100 çevrimdışı astronomik motor, 606 dünya şehri ve 20 dilde 7 katmanlı natal sentez.">
+    <meta property="og:description" data-i18n-content="astro.meta.og" content="Türk Turkuazı gök usturlabı ile çevrimdışı natal harita. 606 dünya şehri, 4 ev sistemi, 7 katmanlı rapor ve 5 kadim gelenek.">
     <meta property="og:image" content="https://berkcanyuzer.github.io/assets/astro-map/feature_graphic.png">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:locale:alternate" content="en_US">
@@ -26,74 +26,893 @@
     <link rel="icon" type="image/png" href="assets/astro-map/icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+
     <style>
-        :root, [data-theme="light"] { --accent: #f5b942; --accent-2: #8b5cf6; --accent-3: #22d3ee; }
+        /* =========================================================
+           TURKISH TURQUOISE ("TURKUAZ") CELESTIAL ASTROLABE THEME
+           Strict palette — zero purple/violet/magenta anywhere.
+           ========================================================= */
+        :root,
+        [data-theme="dark"] {
+            --bg: #04131A;
+            --bg-elev: #08212C;
+            --surface: rgba(13, 47, 61, 0.78);
+            --surface-solid: #0D2F3D;
+            --surface-active: #124254;
+            --border: rgba(123, 245, 236, 0.16);
+            --border-strong: rgba(20, 227, 212, 0.42);
+            --text: #F0FDFA;
+            --text-2: #B5E8E4;
+            --text-3: #7CC4C0;
+            --accent: #14E3D4;
+            --accent-2: #38BDF8;
+            --accent-3: #E9C46A;
+            --accent-bright: #7BF5EC;
+            --iznik: #0A7B74;
+            --coral: #FB7185;
+            --teal: #2DD4BF;
+            --ice: #67E8F9;
+            --opp: #FB923C;
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+        }
 
-        /* Hero */
-        .p-hero { min-height: 100svh; display: flex; align-items: center; padding: calc(var(--nav-h) + 2.5rem) 0 4rem; }
-        .p-hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
-        .app-pill { display: inline-flex; align-items: center; gap: 0.85rem; padding: 0.5rem 1.1rem 0.5rem 0.5rem; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); backdrop-filter: blur(14px); margin-bottom: 1.6rem; }
-        .app-pill img { width: 50px; height: 50px; border-radius: 14px; box-shadow: var(--shadow-md); }
-        .app-pill small { display: block; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
-        .app-pill strong { font-size: 1rem; }
-        .p-hero h1 { font-size: clamp(2.8rem, 6.8vw, 5.4rem); line-height: 0.98; }
-        .p-hero .lead { max-width: 540px; margin: 1.5rem 0 2.2rem; }
-        .store-badge { text-decoration: none; display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.7rem 1.25rem 0.7rem 1rem; border-radius: 16px; background: #000; color: #fff; border: 1px solid rgba(255,255,255,0.22); }
-        [data-theme="light"] .store-badge { background: #0c0c1a; }
-        .store-badge small { display: block; font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; line-height: 1.2; }
-        .store-badge strong { font-size: 1.05rem; line-height: 1.2; }
+        [data-theme="light"] {
+            --bg: #F2FAF9;
+            --bg-elev: #E4F4F2;
+            --surface: rgba(255, 255, 255, 0.92);
+            --surface-solid: #FFFFFF;
+            --surface-active: #D4EEEB;
+            --border: rgba(10, 123, 116, 0.18);
+            --border-strong: rgba(10, 123, 116, 0.42);
+            --text: #062029;
+            --text-2: #1E4B55;
+            --text-3: #3D6B73;
+            --accent: #0A7B74;
+            --accent-2: #0284C7;
+            --accent-3: #9A7214;
+            --accent-bright: #0A7B74;
+            --iznik: #0A7B74;
+            --coral: #BE123C;
+            --teal: #0F766E;
+            --ice: #0369A1;
+            --opp: #C2410C;
+        }
 
-        .stage { position: relative; display: flex; justify-content: center; }
-        .stage-glow { position: absolute; width: 90%; aspect-ratio: 1; border-radius: 50%; background: conic-gradient(from 90deg, var(--accent), var(--accent-2), var(--accent-3), var(--accent)); filter: blur(70px); opacity: 0.35; top: 8%; animation: spin 22s linear infinite; }
-        @keyframes spin { to { transform: rotate(360deg); } }
-        .device { position: relative; z-index: 2; width: min(320px, 78vw); aspect-ratio: 9 / 16; border-radius: 46px; padding: 10px; background: linear-gradient(150deg, rgba(255,255,255,0.55), rgba(255,255,255,0.06) 40%, rgba(255,255,255,0.3)); box-shadow: var(--shadow-lg), 0 0 0 1px rgba(255,255,255,0.08); }
-        .device img { width: 100%; height: 100%; object-fit: cover; border-radius: 37px; background: #0a0a14; }
+        html, body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', -apple-system, sans-serif;
+            overflow-x: hidden;
+        }
 
-        /* Stats */
-        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
-        .stat { padding: 1.6rem; text-align: left; }
-        .stat strong { display: block; font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.8rem); letter-spacing: -0.04em; line-height: 1; margin-bottom: 0.45rem; }
-        .stat span { color: var(--text-2); font-size: 0.92rem; }
-        @media (max-width: 820px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+        /* Override shared ambient background into deep Bosphorus turquoise (zero purple!) */
+        .ambient::before,
+        .ambient::after { display: none !important; }
+        .ambient .blob {
+            background:
+                radial-gradient(600px 480px at 82% 14%, rgba(20, 227, 212, 0.18), transparent 65%),
+                radial-gradient(520px 420px at 14% 72%, rgba(56, 189, 248, 0.14), transparent 65%) !important;
+            filter: blur(42px);
+            opacity: 0.9;
+        }
+        [data-theme="light"] .ambient .blob { opacity: 0.25; }
+        .ambient .grid {
+            background-image:
+                linear-gradient(rgba(123, 245, 236, 0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(123, 245, 236, 0.045) 1px, transparent 1px) !important;
+        }
 
-        /* Feature bento */
-        .f-card { display: flex; flex-direction: column; gap: 0.75rem; min-height: 100%; }
-        .f-card p { color: var(--text-2); }
-        .f-media { margin-top: auto; border-radius: 20px; overflow: hidden; border: 1px solid var(--border); position: relative; }
-        .f-media img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 0.8s var(--ease); }
-        .card:hover .f-media img { transform: scale(1.04); }
-        .f-media.tall { height: 320px; }
-        .mini-list { display: grid; gap: 0.6rem; margin-top: 0.5rem; }
-        .mini-list li { list-style: none; display: flex; gap: 0.65rem; align-items: flex-start; color: var(--text-2); font-size: 0.95rem; }
-        .mini-list svg { flex-shrink: 0; margin-top: 3px; color: var(--accent); }
+        /* Shared nav & footer tinting */
+        .navbar {
+            background: color-mix(in srgb, var(--bg) 82%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
+        .grad-text {
+            background: linear-gradient(125deg, #14E3D4 0%, #7BF5EC 45%, #E9C46A 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        [data-theme="light"] .grad-text {
+            background: linear-gradient(125deg, #0A7B74 0%, #0284C7 62%, #9A7214 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .font-mono-tab {
+            font-family: var(--font-mono);
+            font-variant-numeric: tabular-nums;
+        }
 
-        /* Gallery */
-        .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 260px); gap: 1.1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0.5rem 1.5rem 1.5rem; margin: 0 -1.5rem; scrollbar-width: thin; }
-        .gallery::-webkit-scrollbar { height: 6px; }
-        .gallery::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 6px; }
-        .shot { scroll-snap-align: start; display: block; text-align: left; }
-        .shot .frame { aspect-ratio: 9/16; border-radius: 26px; overflow: hidden; border: 1px solid var(--border-strong); background: var(--bg-elev); box-shadow: var(--shadow-md); transition: transform 0.5s var(--ease), box-shadow 0.5s; }
-        .shot:hover .frame { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
-        .shot .frame img { width: 100%; height: 100%; object-fit: cover; }
-        .shot span { display: block; margin-top: 0.75rem; font-size: 0.9rem; font-weight: 600; color: var(--text-2); }
+        /* ================= HERO: LIVING SELJUK ASTROLABE ================= */
+        .am-hero {
+            position: relative;
+            min-height: clamp(680px, 92svh, 940px);
+            display: flex;
+            align-items: center;
+            padding: calc(var(--nav-h) + 2.4rem) 0 3.8rem;
+            overflow: hidden;
+        }
+        .am-hero .reveal {
+            opacity: 1 !important;
+            transform: none !important;
+        }
+        .am-hero-art {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.44;
+            mix-blend-mode: screen;
+            pointer-events: none;
+        }
+        [data-theme="light"] .am-hero-art { opacity: 0.08; mix-blend-mode: multiply; }
+        .am-hero-scrim {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(95deg, rgba(4, 19, 26, 0.94) 0%, rgba(4, 19, 26, 0.72) 48%, rgba(4, 19, 26, 0.42) 100%),
+                linear-gradient(180deg, rgba(4, 19, 26, 0.45) 0%, transparent 25%, rgba(4, 19, 26, 0.94) 100%);
+            pointer-events: none;
+        }
+        [data-theme="light"] .am-hero-scrim {
+            background: linear-gradient(95deg, rgba(242, 250, 249, 0.96) 0%, rgba(242, 250, 249, 0.86) 55%, rgba(242, 250, 249, 0.72) 100%);
+        }
+        .am-hero-iznik {
+            position: absolute;
+            top: -120px;
+            right: -120px;
+            width: 520px;
+            height: 520px;
+            opacity: 0.11;
+            pointer-events: none;
+            animation: amSlowSpin 120s linear infinite;
+        }
+        @keyframes amSlowSpin { to { transform: rotate(360deg); } }
+
+        .am-hero-grid {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+            gap: clamp(2rem, 5vw, 4.25rem);
+            align-items: center;
+            width: 100%;
+        }
+        .am-hero-grid > * { min-width: 0; }
+        .am-app-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.85rem;
+            max-width: 100%;
+            padding: 0.5rem 1.1rem 0.5rem 0.5rem;
+            border-radius: 20px;
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            backdrop-filter: blur(14px);
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+        .am-app-pill > div { min-width: 0; }
+        .am-app-pill img {
+            width: 50px;
+            height: 50px;
+            border-radius: 13px;
+            border: 1px solid rgba(20, 227, 212, 0.45);
+            flex-shrink: 0;
+        }
+        .am-app-pill small {
+            display: block;
+            font-size: 0.7rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .am-app-pill strong { font-size: clamp(0.88rem, 2.4vw, 1rem); color: var(--text); }
+
+        .am-hero h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.55rem, 6.2vw, 5.2rem);
+            line-height: 0.98;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin: 0;
+        }
+        .am-hero .lead {
+            max-width: 540px;
+            margin: 1.4rem 0 2rem;
+            font-size: 1.08rem;
+            line-height: 1.62;
+            color: var(--text-2);
+        }
+        .am-store-badge {
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.78rem 1.35rem 0.78rem 1.05rem;
+            border-radius: 14px;
+            background: #14E3D4;
+            color: #04131A;
+            border: 1px solid #7BF5EC;
+            font-weight: 700;
+            box-shadow: 0 10px 30px rgba(20, 227, 212, 0.22);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+        .am-store-badge:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 36px rgba(20, 227, 212, 0.34);
+        }
+        .am-store-badge small {
+            display: block;
+            font-size: 0.68rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            opacity: 0.85;
+            line-height: 1.2;
+        }
+        .am-store-badge strong { font-size: 1.05rem; line-height: 1.2; }
+        [data-theme="light"] .am-store-badge {
+            background: #0A7B74;
+            color: #F0FDFA;
+            border-color: #0A7B74;
+        }
+
+        .am-chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1.6rem;
+        }
+        .am-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.42rem 0.88rem;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-2);
+        }
+        .am-chip-brass {
+            border-color: rgba(233, 196, 106, 0.45);
+            color: var(--accent-3);
+        }
+
+        /* Live Interactive Astrolabe Stage */
+        .am-wheel-stage {
+            position: relative;
+            background: linear-gradient(160deg, rgba(13, 47, 61, 0.84), rgba(4, 19, 26, 0.94));
+            border: 1px solid var(--border-strong);
+            border-radius: 28px;
+            padding: 1.35rem 1.25rem 1.15rem;
+            box-shadow: 0 28px 68px rgba(0, 0, 0, 0.46);
+            backdrop-filter: blur(18px);
+        }
+        [data-theme="light"] .am-wheel-stage {
+            background: linear-gradient(160deg, #08212C, #04131A);
+            border-color: rgba(10, 123, 116, 0.48);
+        }
+        .am-wheel-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.55rem;
+        }
+        .am-wheel-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #14E3D4;
+            font-weight: 600;
+        }
+        .am-reset-chip {
+            appearance: none;
+            border: 1px solid rgba(20, 227, 212, 0.5);
+            background: rgba(20, 227, 212, 0.12);
+            color: #7BF5EC;
+            font-family: inherit;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.34rem 0.78rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: background 0.18s ease, opacity 0.18s ease;
+        }
+        .am-reset-chip:hover { background: rgba(20, 227, 212, 0.24); }
+        .am-reset-chip[hidden] { display: none; }
+
+        .am-wheel-svg-wrap {
+            width: 100%;
+            max-width: 470px;
+            margin: 0 auto;
+        }
+        .am-wheel-svg-wrap svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            overflow: visible;
+        }
+        .am-planet-node {
+            cursor: pointer;
+            outline: none;
+        }
+        .am-planet-node circle.node-ring {
+            transition: transform 0.2s ease, stroke-width 0.2s ease, fill 0.2s ease;
+            transform-box: fill-box;
+            transform-origin: center;
+        }
+        .am-planet-node:hover circle.node-ring,
+        .am-planet-node:focus-visible circle.node-ring,
+        .am-planet-node.is-active circle.node-ring {
+            transform: scale(1.22);
+            stroke-width: 2.8;
+        }
+        .am-aspect-line {
+            transition: opacity 0.24s ease, stroke-width 0.24s ease;
+        }
+
+        .am-hud {
+            margin-top: 0.6rem;
+            background: rgba(8, 33, 44, 0.92);
+            border: 1px solid rgba(123, 245, 236, 0.22);
+            border-radius: 16px;
+            padding: 0.85rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            min-height: 66px;
+        }
+        .am-hud-main strong {
+            display: block;
+            color: #F0FDFA;
+            font-size: 0.98rem;
+            font-weight: 700;
+        }
+        .am-hud-main span {
+            display: block;
+            margin-top: 0.2rem;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: #B5E8E4;
+        }
+        .am-hud-score {
+            flex-shrink: 0;
+            padding: 0.35rem 0.75rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 700;
+            background: rgba(45, 212, 191, 0.14);
+            color: #2DD4BF;
+            border: 1px solid rgba(45, 212, 191, 0.45);
+        }
+        .am-hud-score.is-neg {
+            background: rgba(251, 113, 133, 0.14);
+            color: #FB7185;
+            border-color: rgba(251, 113, 133, 0.45);
+        }
+        .am-hud-score.is-neutral {
+            background: rgba(56, 189, 248, 0.14);
+            color: #38BDF8;
+            border-color: rgba(56, 189, 248, 0.45);
+        }
+        .am-wheel-hint {
+            margin-top: 0.55rem;
+            text-align: center;
+            font-size: 0.78rem;
+            color: #7CC4C0;
+        }
+
+        /* ================= STATS ================= */
+        .am-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.1rem;
+        }
+        .am-stat {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 1.6rem 1.5rem;
+            backdrop-filter: blur(12px);
+        }
+        .am-stat strong {
+            display: block;
+            font-family: var(--font-serif);
+            font-size: clamp(2.1rem, 3.6vw, 2.9rem);
+            font-weight: 700;
+            line-height: 1.02;
+            margin-bottom: 0.4rem;
+            color: var(--text);
+        }
+        .am-stat strong.is-turq { color: var(--accent); }
+        .am-stat span { color: var(--text-2); font-size: 0.92rem; }
+        @media (max-width: 820px) { .am-stats { grid-template-columns: repeat(2, 1fr); } }
+
+        /* ================= SECTION HEAD ================= */
+        .am-section { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+        .am-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.75rem;
+        }
+        .am-eyebrow::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            transform: rotate(45deg);
+            background: var(--accent);
+            display: inline-block;
+        }
+        .am-h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.4vw, 3.5rem);
+            line-height: 1.06;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.8rem;
+        }
+        .am-section-lead {
+            color: var(--text-2);
+            max-width: 660px;
+            font-size: 1.02rem;
+            line-height: 1.6;
+        }
+
+        /* ================= INTERACTIVE v2.2.0 PLAYGROUND ================= */
+        .am-playground {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 1.5rem;
+            margin-top: 2.2rem;
+            align-items: stretch;
+        }
+        @media (max-width: 940px) { .am-playground { grid-template-columns: 1fr; } }
+
+        .am-panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 26px;
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            backdrop-filter: blur(14px);
+            min-width: 0;
+        }
+        .am-panel-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .am-panel-head h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.22rem;
+            margin: 0;
+        }
+
+        .am-segmented {
+            display: inline-flex;
+            padding: 4px;
+            border-radius: 999px;
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            gap: 4px;
+        }
+        .am-segmented button {
+            appearance: none;
+            border: 0;
+            background: transparent;
+            color: var(--text-2);
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 0.5rem 1.05rem;
+            border-radius: 999px;
+            cursor: pointer;
+            min-height: 38px;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+        .am-segmented button.is-active {
+            background: var(--accent);
+            color: #04131A;
+        }
+        [data-theme="light"] .am-segmented button.is-active { color: #F0FDFA; }
+
+        .am-mode-card {
+            background: var(--bg-elev);
+            border: 1px solid var(--border-strong);
+            border-radius: 20px;
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            flex: 1;
+        }
+        .am-mode-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .am-planet-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+        .am-planet-glyph {
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(20, 227, 212, 0.14);
+            border: 1px solid rgba(20, 227, 212, 0.45);
+            color: var(--accent);
+            font-size: 1.35rem;
+        }
+        .am-mode-body {
+            font-size: 1.03rem;
+            line-height: 1.65;
+            color: var(--text-2);
+        }
+        .am-dignity-table {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.65rem;
+        }
+        @media (max-width: 520px) { .am-dignity-table { grid-template-columns: 1fr; } }
+        .am-dig-cell {
+            background: var(--surface-solid);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 0.7rem 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.86rem;
+        }
+        .am-dig-cell span { color: var(--text-3); }
+        .am-dig-cell strong {
+            font-family: var(--font-mono);
+            color: var(--text);
+            font-size: 0.84rem;
+        }
+        .am-dig-cell strong.is-pos { color: var(--teal); }
+        .am-dig-cell strong.is-brass { color: var(--accent-3); }
+
+        .am-mode-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: auto;
+        }
+        .am-mini-tag {
+            padding: 0.34rem 0.74rem;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            background: var(--surface-active);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        /* 4 İznik Ceramic Collector Share Card Switcher */
+        .am-skin-pills {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+        }
+        .am-skin-btn {
+            appearance: none;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.58rem 0.78rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: var(--bg-elev);
+            color: var(--text-2);
+            font-family: inherit;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: border-color 0.2s ease, transform 0.16s ease;
+        }
+        .am-skin-btn:hover { transform: translateY(-1px); }
+        .am-skin-btn.is-active {
+            border-color: var(--accent);
+            color: var(--text);
+            background: var(--surface-active);
+        }
+        .am-swatch {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(255, 255, 255, 0.35);
+            flex-shrink: 0;
+        }
+
+        .am-share-preview {
+            --sc-bg1: #0D2F3D;
+            --sc-bg2: #04131A;
+            --sc-border: rgba(20, 227, 212, 0.62);
+            --sc-accent: #14E3D4;
+            --sc-text: #F0FDFA;
+            --sc-muted: #7CC4C0;
+            flex: 1;
+            border-radius: 24px;
+            padding: 1.45rem 1.35rem;
+            border: 1.5px solid var(--sc-border);
+            background: linear-gradient(168deg, var(--sc-bg1) 0%, var(--sc-bg2) 100%);
+            color: var(--sc-text);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            box-shadow: 0 20px 44px rgba(0, 0, 0, 0.34);
+            transition: background 0.35s ease, border-color 0.35s ease;
+        }
+        .am-share-head {
+            text-align: center;
+        }
+        .am-share-head small {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--sc-accent);
+            font-weight: 700;
+        }
+        .am-share-head strong {
+            display: block;
+            font-family: var(--font-serif);
+            font-size: 1.95rem;
+            line-height: 1.1;
+            margin-top: 0.25rem;
+            color: var(--sc-text);
+        }
+        .am-share-big3 {
+            background: rgba(0, 0, 0, 0.24);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 0.85rem 1rem;
+            display: grid;
+            gap: 0.55rem;
+        }
+        .am-share-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+        }
+        .am-share-row span { color: var(--sc-muted); }
+        .am-share-row strong {
+            font-family: var(--font-mono);
+            font-size: 0.86rem;
+            color: var(--sc-text);
+        }
+        .am-el-bars {
+            display: grid;
+            gap: 0.55rem;
+            margin-top: auto;
+        }
+        .am-el-row {
+            display: grid;
+            grid-template-columns: 74px 1fr 40px;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.78rem;
+        }
+        .am-el-row span { font-weight: 700; }
+        .am-el-row b {
+            text-align: right;
+            font-family: var(--font-mono);
+            color: var(--sc-text);
+        }
+        .am-el-track {
+            height: 8px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.12);
+            overflow: hidden;
+        }
+        .am-el-fill {
+            height: 100%;
+            border-radius: 999px;
+            transition: width 0.5s ease;
+        }
+        .am-share-foot {
+            text-align: center;
+            font-size: 0.76rem;
+            color: var(--sc-muted);
+            font-family: var(--font-mono);
+        }
+
+        /* ================= BENTO FEATURES ================= */
+        .am-feature-banner {
+            margin-top: 2rem;
+            border-radius: 26px;
+            overflow: hidden;
+            border: 1px solid var(--border-strong);
+            background: var(--bg-elev);
+            box-shadow: 0 22px 54px rgba(0, 0, 0, 0.28);
+        }
+        .am-feature-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .am-bento {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        @media (max-width: 900px) { .am-bento { grid-template-columns: 1fr; } }
+        .am-bcard {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 1.55rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            backdrop-filter: blur(12px);
+        }
+        .am-bcard .icon-tile {
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(20, 227, 212, 0.12);
+            border: 1px solid rgba(20, 227, 212, 0.35);
+            color: var(--accent);
+        }
+        .am-bcard h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.22rem;
+            margin: 0;
+        }
+        .am-bcard p { color: var(--text-2); font-size: 0.96rem; line-height: 1.55; }
+        .am-bcard-media {
+            margin-top: auto;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            height: 300px;
+            background: #04131A;
+        }
+        .am-bcard-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.6s ease;
+        }
+        .am-bcard:hover .am-bcard-media img { transform: scale(1.035); }
+
+        /* ================= 6-SCREEN GALLERY ================= */
+        .am-gallery {
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: minmax(225px, 265px);
+            gap: 1.15rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding: 0.6rem 1.5rem 1.5rem;
+            margin: 0 -1.5rem;
+            scrollbar-width: thin;
+        }
+        .am-gallery::-webkit-scrollbar { height: 6px; }
+        .am-gallery::-webkit-scrollbar-thumb {
+            background: var(--border-strong);
+            border-radius: 6px;
+        }
+        .am-shot {
+            scroll-snap-align: start;
+            text-decoration: none;
+            color: inherit;
+        }
+        .am-shot .frame {
+            aspect-ratio: 9 / 16;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--border-strong);
+            background: #04131A;
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+            transition: transform 0.4s ease, border-color 0.3s ease;
+        }
+        .am-shot:hover .frame {
+            transform: translateY(-7px);
+            border-color: var(--accent);
+        }
+        .am-shot .frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .am-shot span {
+            display: block;
+            margin-top: 0.72rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-2);
+        }
         .gallery-nav { display: flex; gap: 0.5rem; }
 
-        /* Privacy strip */
-        .privacy-strip { display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center; }
-        @media (max-width: 760px) { .privacy-strip { grid-template-columns: 1fr; } }
+        /* ================= PRIVACY & FINAL CTA ================= */
+        .am-privacy-strip {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            gap: 1.5rem;
+            align-items: center;
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-radius: 24px;
+            padding: 1.75rem 2rem;
+        }
+        @media (max-width: 780px) { .am-privacy-strip { grid-template-columns: 1fr; } }
 
-        /* Final CTA */
-        .final-cta { text-align: center; padding: clamp(3rem, 7vw, 5rem) 1.5rem; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 120%, color-mix(in srgb, var(--accent) 30%, transparent), transparent 60%), var(--surface); }
-        .final-cta .btn-row { justify-content: center; margin-top: 1.75rem; }
+        .am-final-cta {
+            margin-top: 2rem;
+            border-radius: 28px;
+            text-align: center;
+            padding: clamp(2.8rem, 6vw, 4.4rem) 1.5rem;
+            border: 1px solid var(--border-strong);
+            background:
+                radial-gradient(ellipse at 50% 115%, rgba(20, 227, 212, 0.24), transparent 60%),
+                var(--surface);
+        }
+        .am-final-cta h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            margin-bottom: 0.75rem;
+        }
+        .am-final-cta p {
+            color: var(--text-2);
+            max-width: 560px;
+            margin: 0 auto 1.7rem;
+        }
 
-        @media (max-width: 920px) {
-            .p-hero-grid { grid-template-columns: 1fr; text-align: center; }
-            .p-hero .lead { margin-left: auto; margin-right: auto; }
-            .p-hero .btn-row, .p-hero .chip-row { justify-content: center; }
-            .app-pill { margin-left: auto; margin-right: auto; }
-            .stage { margin-top: 1rem; }
+        /* Responsive */
+        @media (max-width: 960px) {
+            .am-hero-grid { grid-template-columns: minmax(0, 1fr); text-align: center; }
+            .am-hero .lead { margin-left: auto; margin-right: auto; }
+            .am-app-pill, .am-chip-row { justify-content: center; margin-left: auto; margin-right: auto; }
+            .am-hero .btn-row { justify-content: center; flex-wrap: wrap; }
+            .am-wheel-stage { margin-top: 0.5rem; padding: 1rem 0.9rem; }
+        }
+        @media (max-width: 480px) {
+            .am-hero { padding: calc(var(--nav-h) + 1.5rem) 0 2.5rem; }
+            .am-app-pill { padding: 0.45rem 0.85rem 0.45rem 0.45rem; gap: 0.65rem; }
+            .am-app-pill img { width: 42px; height: 42px; }
+            .am-hud { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
         }
     </style>
 </head>
@@ -107,6 +926,7 @@
                 <span>Yuzer<span class="acc">Acc</span></span>
             </a>
             <ul class="nav-links">
+                <li><a href="#playground" data-i18n="astro.nav.playground">Deneyimle</a></li>
                 <li><a href="#features" data-i18n="pofi.nav.features">Özellikler</a></li>
                 <li><a href="#gallery" data-i18n="pofi.nav.gallery">Ekranlar</a></li>
                 <li><a href="astro-map-privacy.html" data-i18n="pofi.nav.privacy">Gizlilik</a></li>
@@ -124,119 +944,249 @@
     </nav>
 
     <main>
-        <!-- HERO -->
-        <section class="p-hero">
-            <div class="container p-hero-grid">
+        <!-- HERO: LIVING SELJUK ASTROLABE STAGE -->
+        <section class="am-hero">
+            <img class="am-hero-art" src="assets/astro-map/hero_astrolabe_turkuaz.png" alt="" aria-hidden="true" onerror="this.style.display='none'">
+            <div class="am-hero-scrim" aria-hidden="true"></div>
+            <svg class="am-hero-iznik" viewBox="0 0 200 200" aria-hidden="true">
+                <g fill="none" stroke="#14E3D4" stroke-width="0.8">
+                    <circle cx="100" cy="100" r="94"/>
+                    <circle cx="100" cy="100" r="70"/>
+                    <rect x="44" y="44" width="112" height="112"/>
+                    <rect x="44" y="44" width="112" height="112" transform="rotate(45 100 100)"/>
+                    <polygon points="100,10 126,74 190,100 126,126 100,190 74,126 10,100 74,74"/>
+                </g>
+            </svg>
+
+            <div class="container am-hero-grid">
                 <div>
-                    <div class="app-pill reveal">
-                        <img src="assets/astro-map/icon.png" alt="Doğum Haritası: Astroloji" width="50" height="50">
-                        <div><small data-i18n="astro.hero.kicker">Natal Astroloji &amp; Astronomik Motor</small><strong>Doğum Haritası: Astroloji (Astro Map)</strong></div>
+                    <div class="am-app-pill reveal">
+                        <img src="assets/astro-map/icon.png" alt="Astro Map" width="50" height="50">
+                        <div>
+                            <small data-i18n="astro.hero.kicker">Türk Turkuazı Gök Usturlabı</small>
+                            <strong>Doğum Haritası: Astroloji (Astro Map)</strong>
+                        </div>
                     </div>
-                    <h1 class="h-display reveal" data-delay="1" data-i18n="astro.hero.title">Gökyüzünün<br><span class="grad-text">doğduğun andaki</span> izi.</h1>
-                    <p class="lead reveal" data-delay="2" data-i18n="astro.hero.lead">İnternet bağlantısına ihtiyaç duymayan %100 çevrimdışı astronomik efemeris motoruyla Güneş, Ay, Yükselen, 10 gezegen, 12 Placidus evi, Kiron, Lilith ve Ay Düğümlerini saniyenin altında hesapla.</p>
+
+                    <h1 class="reveal" data-delay="1" data-i18n="astro.hero.title">Gökyüzünün<br><span class="grad-text">turkuaz</span> usturlabı.</h1>
+                    <p class="lead reveal" data-delay="2" data-i18n="astro.hero.lead">İnternete ihtiyaç duymayan J2000.0 astronomi motoruyla Güneş, Ay, Yükselen, 13 gök cismi, 4 ev sistemi, 7 Hermetik Lot ve 5 kadim geleneği tek ekranda keşfet. Çark üzerindeki bir gezegene dokun, açı ağını canlı izle.</p>
+
                     <div class="btn-row reveal" data-delay="3">
-                        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.yuzeracc.dogumharitasiapp" target="_blank" rel="noopener">
-                            <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9z"/><path fill="#FBBC04" d="M17.7 9.5l2.3 2.3a1 1 0 010 1.4l-2.3 2.3L15.4 13l2.3-3.5z"/><path fill="#EA4335" d="M14.5 12.7l2.3 2.3-10.9 6.3 8.6-8.6z"/><path fill="#4285F4" d="M5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
-                            <span><small data-i18n="pofi.hero.soon">Şimdi indir</small><strong>Google Play</strong></span>
+                        <a class="am-store-badge" href="https://play.google.com/store/apps/details?id=com.yuzeracc.dogumharitasiapp" target="_blank" rel="noopener">
+                            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm14.1 7.7l2.3 2.3a1 1 0 010 1.4l-2.3 2.3L15.4 13l2.3-3.5zm-3.2 3.2l2.3 2.3-10.9 6.3 8.6-8.6zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span><small data-i18n="astro.hero.ctaSmall">Google Play'de Ücretsiz</small><strong data-i18n="astro.hero.ctaMain">Şimdi İndir</strong></span>
                         </a>
-                        <a href="astro-map-privacy.html" class="btn btn-ghost">
-                            <span data-i18n="pofi.p.cta">Gizlilik ve veri silme</span>
+                        <a href="#playground" class="btn btn-ghost">
+                            <span data-i18n="astro.hero.ctaTry">Canlı Dene</span>
                         </a>
                     </div>
-                    <div class="chip-row reveal" data-delay="4" style="margin-top:1.75rem">
-                        <span class="chip" data-i18n="astro.hero.c1">%100 Çevrimdışı Motor</span>
-                        <span class="chip" data-i18n="astro.hero.c2">247 Ülke · 606 Şehir</span>
-                        <span class="chip" data-i18n="astro.hero.c3">20 Dil Desteği</span>
+
+                    <div class="am-chip-row reveal" data-delay="4">
+                        <span class="am-chip" data-i18n="astro.hero.c1">Çevrimdışı J2000.0</span>
+                        <span class="am-chip" data-i18n="astro.hero.c2">4 Ev Sistemi</span>
+                        <span class="am-chip am-chip-brass" data-i18n="astro.hero.c3">Ücretsiz 9:16 Kart</span>
+                        <span class="am-chip" data-i18n="astro.hero.c4">TR/EN + 10 UI Paketi</span>
                     </div>
                 </div>
 
-                <div class="stage reveal" data-delay="2">
-                    <div class="stage-glow" aria-hidden="true"></div>
-                    <div class="device">
-                        <img src="assets/astro-map/screens/01.png" alt="Doğum Haritası: Astroloji — 360° Natal Çark">
+                <!-- LIVE INTERACTIVE 360° SVG TURKUAZ NATAL WHEEL -->
+                <div class="am-wheel-stage reveal" data-delay="2">
+                    <div class="am-wheel-top">
+                        <span class="am-wheel-kicker font-mono-tab" data-i18n="astro.wheel.sample">A. EINSTEIN · 14 MAR 1879 · ULM</span>
+                        <button type="button" class="am-reset-chip" id="wheelResetBtn" hidden data-i18n="astro.wheel.reset">Tümünü Göster</button>
                     </div>
+                    <div class="am-wheel-svg-wrap" id="liveWheelHost" aria-label="İnteraktif Turkuaz Natal Çark"></div>
+                    <div class="am-hud" id="wheelHud" aria-live="polite">
+                        <div class="am-hud-main">
+                            <strong id="hudTitle" data-i18n="astro.wheel.hudDefaultTitle">Canlı Açı Ağı — 11 Kesin Açı</strong>
+                            <span id="hudSub" data-i18n="astro.wheel.hudDefaultSub">ASC Yengeç 11°38' · MC Balık 13°48' · Gündüz Haritası</span>
+                        </div>
+                        <span class="am-hud-score is-neutral" id="hudScore">PLACIDUS</span>
+                    </div>
+                    <div class="am-wheel-hint" data-i18n="astro.wheel.hint">Herhangi bir gezegenin üzerine gel veya dokun; yalnızca onun açılarını aydınlat.</div>
                 </div>
             </div>
         </section>
 
-        <!-- STATS -->
-        <section class="container" aria-label="Öne çıkanlar">
-            <div class="stats">
-                <div class="card stat reveal"><strong class="grad-text">606</strong><span data-i18n="astro.stats.s1">dünya şehri (247 ülke)</span></div>
-                <div class="card stat reveal" data-delay="1"><strong>418</strong><span data-i18n="astro.stats.s2">IANA tarihsel saat dilimi</span></div>
-                <div class="card stat reveal" data-delay="2"><strong>7 Katman</strong><span data-i18n="astro.stats.s3">derin astrolojik sentez</span></div>
-                <div class="card stat reveal" data-delay="3"><strong>20 Dil</strong><span data-i18n="astro.stats.s4">tam yerelleştirilmiş deneyim</span></div>
+        <!-- HONEST 4-STAT STRIP -->
+        <section class="container" aria-label="Öne çıkan istatistikler">
+            <div class="am-stats">
+                <div class="am-stat reveal"><strong class="is-turq">606</strong><span data-i18n="astro.stats.s1">dünya şehri (247 ülke)</span></div>
+                <div class="am-stat reveal" data-delay="1"><strong>4</strong><span data-i18n="astro.stats.s2">ev sistemi: Placidus · Whole Sign · Equal · Porphyry</span></div>
+                <div class="am-stat reveal" data-delay="2"><strong>7 + 5</strong><span data-i18n="astro.stats.s3">7 katmanlı rapor &amp; 5 kadim gelenek</span></div>
+                <div class="am-stat reveal" data-delay="3"><strong class="is-turq">TR / EN</strong><span data-i18n="astro.stats.s4">tam deneyim + 10 hazır arayüz paketi</span></div>
             </div>
         </section>
 
-        <!-- FEATURES -->
-        <section class="section" id="features">
+        <!-- INTERACTIVE v2.2.0 PLAYGROUND -->
+        <section class="am-section" id="playground">
             <div class="container">
-                <div class="section-head reveal">
-                    <span class="eyebrow"><span class="dot"></span><span data-i18n="astro.f.eyebrow">Astronomik Hassasiyet</span></span>
-                    <h2 class="h-1" data-i18n="astro.f.title">Gerçek gökyüzü matematiği, <span class="grad-text">derin bilgelik</span>.</h2>
+                <div class="reveal">
+                    <span class="am-eyebrow" data-i18n="astro.pg.eyebrow">Canlı Önizleme · v2.2.0</span>
+                    <h2 class="am-h2" data-i18n="astro.pg.title">Uygulamayı <span class="grad-text">indirmeden</span> dene.</h2>
+                    <p class="am-section-lead" data-i18n="astro.pg.lead">Yeni Sade ↔ Teknik anlatım modunu ve 4 İznik seramiği koleksiyon paylaşım kartı temasını doğrudan tarayıcında test et.</p>
                 </div>
 
-                <div class="bento">
-                    <article class="card card-pad f-card col-4 reveal">
+                <div class="am-playground">
+                    <!-- Left: Sade <-> Teknik Mode Switch -->
+                    <div class="am-panel reveal">
+                        <div class="am-panel-head">
+                            <h3 data-i18n="astro.mode.heading">Anlatım Modu</h3>
+                            <div class="am-segmented" role="group" aria-label="Anlatım Modu">
+                                <button type="button" id="btnModePlain" class="is-active" aria-pressed="true" data-i18n="astro.mode.plain">Sade</button>
+                                <button type="button" id="btnModePro" aria-pressed="false" data-i18n="astro.mode.pro">Teknik</button>
+                            </div>
+                        </div>
+
+                        <div class="am-mode-card">
+                            <div class="am-mode-top">
+                                <div class="am-planet-badge">
+                                    <span class="am-planet-glyph" aria-hidden="true">☉</span>
+                                    <div>
+                                        <strong style="display:block;font-size:1.1rem;" data-i18n="astro.mode.sunTitle">Güneş · Balık 23°30'</strong>
+                                        <span class="font-mono-tab" style="font-size:0.8rem;color:var(--text-3);" data-i18n="astro.mode.sunMeta">10. Ev · Gündüz Haritası (Diurnal)</span>
+                                    </div>
+                                </div>
+                                <span class="am-chip" style="color:var(--teal);border-color:rgba(45,212,191,0.45);" data-i18n="astro.mode.scorePill">Asalet +3</span>
+                            </div>
+
+                            <div id="modePlainView">
+                                <p class="am-mode-body" data-i18n="astro.mode.plainBody">Sezgilerinle büyük resmi herkesten önce yakalıyorsun. Kariyerinde (10. Ev) kuru kurallar yerine hayal gücü, yaratıcı sentez ve insanlığa dokunan fikirler seni büyütür. Sınırlarını koruduğunda ilhamın somut başarılara dönüşür.</p>
+                            </div>
+
+                            <div id="modeProView" hidden>
+                                <div class="am-dignity-table">
+                                    <div class="am-dig-cell"><span data-i18n="astro.mode.tDom">Yönetici (Domicile)</span><strong data-i18n="astro.mode.vNone">Yok (0)</strong></div>
+                                    <div class="am-dig-cell"><span data-i18n="astro.mode.tEx">Yücelim (Exaltation)</span><strong data-i18n="astro.mode.vNone">Yok (0)</strong></div>
+                                    <div class="am-dig-cell"><span data-i18n="astro.mode.tTrip">Üçlü Yön. (Triplicity)</span><strong class="is-pos">+3 (♂/♀)</strong></div>
+                                    <div class="am-dig-cell"><span data-i18n="astro.mode.tBound">Mısır Sınırı (Bound)</span><strong class="is-brass">Mars 20–26°</strong></div>
+                                    <div class="am-dig-cell"><span data-i18n="astro.mode.tDecan">Keldani Dekan</span><strong>Mars (20–30°)</strong></div>
+                                    <div class="am-dig-cell"><span data-i18n="astro.mode.tOrb">Plüton Sekstili</span><strong class="is-pos">⚹ Orb 1.2°</strong></div>
+                                </div>
+                            </div>
+
+                            <div class="am-mode-tags">
+                                <span class="am-mini-tag" data-i18n="astro.mode.tag1">16px Rahat Okuma</span>
+                                <span class="am-mini-tag" data-i18n="astro.mode.tag2">Kalıcı Tercih</span>
+                                <span class="am-mini-tag" data-i18n="astro.mode.tag3">Kırpılmamış Rapor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: 4 İznik Ceramic Collector Share Card Switcher -->
+                    <div class="am-panel reveal" data-delay="1">
+                        <div class="am-panel-head">
+                            <h3 data-i18n="astro.skin.heading">4 İznik Koleksiyon Kartı</h3>
+                            <span class="am-chip" style="color:var(--teal);border-color:rgba(45,212,191,0.45);" data-i18n="astro.skin.free">Ücretsiz 9:16</span>
+                        </div>
+
+                        <div class="am-skin-pills" role="group" aria-label="Paylaşım kartı teması">
+                            <button type="button" class="am-skin-btn is-active" data-skin="iznik" aria-pressed="true"><i class="am-swatch" style="background:linear-gradient(135deg,#14E3D4,#08212C)"></i><span data-i18n="astro.skin.iznik">İznik Turkuazı</span></button>
+                            <button type="button" class="am-skin-btn" data-skin="bosphorus" aria-pressed="false"><i class="am-swatch" style="background:linear-gradient(135deg,#38BDF8,#061522)"></i><span data-i18n="astro.skin.bosphorus">Boğaz Gecesi</span></button>
+                            <button type="button" class="am-skin-btn" data-skin="cappadocia" aria-pressed="false"><i class="am-swatch" style="background:linear-gradient(135deg,#E9C46A,#1D1811)"></i><span data-i18n="astro.skin.cappadocia">Kapadokya Pirinç</span></button>
+                            <button type="button" class="am-skin-btn" data-skin="aegean" aria-pressed="false"><i class="am-swatch" style="background:linear-gradient(135deg,#67E8F9,#082B36)"></i><span data-i18n="astro.skin.aegean">Ege Şafağı</span></button>
+                        </div>
+
+                        <div class="am-share-preview" id="shareCardPreview">
+                            <div class="am-share-head">
+                                <small id="shareSkinName" data-i18n="astro.skin.iznik">İznik Turkuazı</small>
+                                <strong>Astro Map</strong>
+                            </div>
+                            <div class="am-share-big3">
+                                <div class="am-share-row"><span data-i18n="astro.card.sun">☉ Güneş</span><strong data-i18n="astro.card.sunVal">♓&#xFE0E; Balık 23°30'</strong></div>
+                                <div class="am-share-row"><span data-i18n="astro.card.moon">☽ Ay</span><strong data-i18n="astro.card.moonVal">♐&#xFE0E; Yay 14°32'</strong></div>
+                                <div class="am-share-row"><span data-i18n="astro.card.asc">↑ Yükselen</span><strong data-i18n="astro.card.ascVal">♋&#xFE0E; Yengeç 11°38'</strong></div>
+                            </div>
+                            <div class="am-el-bars" id="shareElBars"></div>
+                            <div class="am-share-foot" data-i18n="astro.card.foot">A. Einstein · 10 gezegen + ASC = %100</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES BENTO -->
+        <section class="am-section" id="features" style="padding-top:1rem;">
+            <div class="container">
+                <div class="reveal">
+                    <span class="am-eyebrow" data-i18n="astro.f.eyebrow">Astronomik Hassasiyet</span>
+                    <h2 class="am-h2" data-i18n="astro.f.title">Gerçek gökyüzü matematiği, <span class="grad-text">modern usturlap</span>.</h2>
+                    <p class="am-section-lead" data-i18n="astro.f.lead">astronomy-engine J2000.0 altyapısıyla tamamen cihaz içinde çalışan, okunabilirlik için tasarlanmış astroloji aracı.</p>
+                </div>
+
+                <div class="am-feature-banner reveal">
+                    <img id="featureGraphicImg" src="assets/astro-map/feature_graphic.png" alt="Astro Map — Türk Turkuazı Gök Usturlabı" loading="lazy">
+                </div>
+
+                <div class="am-bento">
+                    <article class="am-bcard reveal">
                         <span class="icon-tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></span>
-                        <h3 class="h-2" data-i18n="astro.f.wheelTitle">360° İnteraktif Natal Çark</h3>
-                        <p data-i18n="astro.f.wheelBody">Placidus ev başlangıçları, 10 gezegen, Kiron, Lilith, Kuzey/Güney Ay Düğümleri, Şans Noktası ve açı çizgilerini tek dokunuşla keşfet.</p>
-                        <div class="f-media tall"><img src="assets/astro-map/screens/07.png" alt="İnteraktif Natal Çark" loading="lazy"></div>
+                        <h3 data-i18n="astro.f.wheelTitle">360° Çark &amp; Takımyıldız Odağı</h3>
+                        <p data-i18n="astro.f.wheelBody">Placidus, Whole Sign, Equal ve Porphyry ev sistemleri. Gezegene dokun, diğer çizgileri sönümle ve yalnızca onun açılarını odakla.</p>
+                        <div class="am-bcard-media"><img data-screen="01" src="assets/astro-map/screens/01.png" alt="360° Natal Çark" loading="lazy"></div>
                     </article>
 
-                    <article class="card card-pad f-card col-4 reveal" data-delay="1">
+                    <article class="am-bcard reveal" data-delay="1">
                         <span class="icon-tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l9 19H3z"/><circle cx="12" cy="14" r="2"/></svg></span>
-                        <h3 class="h-2" data-i18n="astro.f.triadTitle">Kutsal Üçlü &amp; 12 Ev Arenası</h3>
-                        <p data-i18n="astro.f.triadBody">Güneş, Ay ve Yükselen burcunun oluşturduğu Kutsal Üçlüyü, 4 elementi, nitelik dengesini ve 12 yaşam evinin yöneticilerini incele.</p>
-                        <div class="f-media tall"><img src="assets/astro-map/screens/03.png" alt="Kutsal Üçlü" loading="lazy"></div>
+                        <h3 data-i18n="astro.f.housesTitle">12 Ev &amp; 7 Hermetik Lot</h3>
+                        <p data-i18n="astro.f.housesBody">Sıralı 12 ev kesimi, içerdiği gezegenler ve doğru zodyak sırasıyla hesaplanan Şans, Ruh, Eros ve diğer 4 Hermetik nokta ücretsiz.</p>
+                        <div class="am-bcard-media"><img data-screen="04" src="assets/astro-map/screens/04.png" alt="12 Ev ve 7 Hermetik Lot" loading="lazy"></div>
                     </article>
 
-                    <article class="card card-pad f-card col-4 reveal" data-delay="2">
+                    <article class="am-bcard reveal" data-delay="2">
                         <span class="icon-tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg></span>
-                        <h3 class="h-2" data-i18n="astro.f.synthTitle">7 Katman &amp; 5 Astroloji Geleneği</h3>
-                        <p data-i18n="astro.f.synthBody">Batı Psikolojik, Helenistik, Vedik (Jyotish), Çin / Doğu ve Karmik Arketip geleneklerini harmanlayan 7 katmanlı baş astrolog raporu.</p>
-                        <div class="f-media tall"><img src="assets/astro-map/screens/08.png" alt="7 Katmanlı Sentez ve 5 Gelenek" loading="lazy"></div>
+                        <h3 data-i18n="astro.f.synthTitle">7 Katman &amp; 5 Kadim Gelenek</h3>
+                        <p data-i18n="astro.f.synthBody">Katman 1–3 ücretsiz; Katman 4–7 ile Vedik, BaZi (Lichun), Maya, Kelt ve Kabbalah analizlerini tek gönüllü reklamla profilinde kalıcı aç.</p>
+                        <div class="am-bcard-media"><img data-screen="06" src="assets/astro-map/screens/06.png" alt="7 Katmanlı Rapor ve 5 Gelenek" loading="lazy"></div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- GALLERY -->
-        <section class="section" id="gallery" style="padding-top:0">
+        <!-- AUTO-LOCALIZED 6-SCREEN TURKUAZ GALLERY -->
+        <section class="am-section" id="gallery" style="padding-top:1rem;">
             <div class="container">
-                <div class="section-head reveal" style="display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;max-width:none;flex-wrap:wrap">
+                <div class="reveal" style="display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.5rem;">
                     <div>
-                        <span class="eyebrow"><span class="dot"></span><span data-i18n="astro.g.eyebrow">Uygulama İçi Görünümler</span></span>
-                        <h2 class="h-1" data-i18n="astro.g.title">Sekiz ekranda <span class="grad-text">kozmik portren</span>.</h2>
+                        <span class="am-eyebrow" data-i18n="astro.g.eyebrow">Uygulama İçi Ekranlar</span>
+                        <h2 class="am-h2" style="margin-bottom:0;" data-i18n="astro.g.title">Altı ekranda <span class="grad-text">turkuaz portren</span>.</h2>
                     </div>
                     <div class="gallery-nav">
                         <button type="button" class="icon-btn" data-scroll="-1" aria-label="Önceki"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button>
                         <button type="button" class="icon-btn" data-scroll="1" aria-label="Sonraki"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></button>
                     </div>
                 </div>
-                <div class="gallery" id="galleryTrack">
-                    <a class="shot reveal" href="assets/astro-map/screens/01.png" data-lightbox="assets/astro-map/screens/01.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/01.png" alt="360° Natal Harita Çarkı" loading="lazy"></div><span>360° Natal Harita Çarkı</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/02.png" data-lightbox="assets/astro-map/screens/02.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/02.png" alt="Gezegen Yerleşimleri ve Asaletler" loading="lazy"></div><span>Gezegen Yerleşimleri &amp; Asaletler</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/03.png" data-lightbox="assets/astro-map/screens/03.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/03.png" alt="Kutsal Üçlü: Güneş, Ay ve Yükselen" loading="lazy"></div><span>Kutsal Üçlü: Güneş, Ay &amp; Yükselen</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/04.png" data-lightbox="assets/astro-map/screens/04.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/04.png" alt="12 Ev Yaşam Arenası" loading="lazy"></div><span>12 Ev Yaşam Arenası</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/05.png" data-lightbox="assets/astro-map/screens/05.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/05.png" alt="Açı Matrisi ve Geometrik Kalıplar" loading="lazy"></div><span>Açı Matrisi &amp; Geometrik Kalıplar</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/06.png" data-lightbox="assets/astro-map/screens/06.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/06.png" alt="Karmik Sentez ve Ay Düğümleri" loading="lazy"></div><span>Karmik Sentez &amp; Ay Düğümleri</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/07.png" data-lightbox="assets/astro-map/screens/07.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/07.png" alt="Uygulama İçi İnteraktif Çark" loading="lazy"></div><span>Uygulama İçi İnteraktif Çark</span></a>
-                    <a class="shot reveal" href="assets/astro-map/screens/08.png" data-lightbox="assets/astro-map/screens/08.png" data-group="astro"><div class="frame"><img src="assets/astro-map/screens/08.png" alt="7 Katmanlı Rapor ve 5 Gelenek" loading="lazy"></div><span>7 Katmanlı Rapor &amp; 5 Gelenek</span></a>
+                <div class="am-gallery" id="galleryTrack">
+                    <a class="am-shot reveal" data-screen-link="01" href="assets/astro-map/screens/01.png" data-lightbox="assets/astro-map/screens/01.png" data-group="astro"><div class="frame"><img data-screen="01" src="assets/astro-map/screens/01.png" alt="Turkuaz Natal Çark" loading="lazy"></div><span data-i18n="astro.g.s1">01 · Natal Çark &amp; 4 Ev Sistemi</span></a>
+                    <a class="am-shot reveal" data-screen-link="02" href="assets/astro-map/screens/02.png" data-lightbox="assets/astro-map/screens/02.png" data-group="astro"><div class="frame"><img data-screen="02" src="assets/astro-map/screens/02.png" alt="13 Gök Cismi ve Asaletler" loading="lazy"></div><span data-i18n="astro.g.s2">02 · 13 Gök Cismi &amp; Asalet</span></a>
+                    <a class="am-shot reveal" data-screen-link="03" href="assets/astro-map/screens/03.png" data-lightbox="assets/astro-map/screens/03.png" data-group="astro"><div class="frame"><img data-screen="03" src="assets/astro-map/screens/03.png" alt="Büyük Üçlü ve Element Dengesi" loading="lazy"></div><span data-i18n="astro.g.s3">03 · Büyük Üçlü &amp; Element %100</span></a>
+                    <a class="am-shot reveal" data-screen-link="04" href="assets/astro-map/screens/04.png" data-lightbox="assets/astro-map/screens/04.png" data-group="astro"><div class="frame"><img data-screen="04" src="assets/astro-map/screens/04.png" alt="12 Ev ve 7 Hermetik Lot" loading="lazy"></div><span data-i18n="astro.g.s4">04 · 12 Ev &amp; 7 Hermetik Lot</span></a>
+                    <a class="am-shot reveal" data-screen-link="05" href="assets/astro-map/screens/05.png" data-lightbox="assets/astro-map/screens/05.png" data-group="astro"><div class="frame"><img data-screen="05" src="assets/astro-map/screens/05.png" alt="Açı Matrisi ve Kalıplar" loading="lazy"></div><span data-i18n="astro.g.s5">05 · Açı Matrisi &amp; Kalıplar</span></a>
+                    <a class="am-shot reveal" data-screen-link="06" href="assets/astro-map/screens/06.png" data-lightbox="assets/astro-map/screens/06.png" data-group="astro"><div class="frame"><img data-screen="06" src="assets/astro-map/screens/06.png" alt="7 Katmanlı Rapor ve 9:16 Kart" loading="lazy"></div><span data-i18n="astro.g.s6">06 · 7 Katman &amp; 9:16 Kart</span></a>
                 </div>
             </div>
         </section>
 
-        <!-- PRIVACY STRIP -->
-        <section class="container" style="margin-bottom:clamp(3rem,6vw,5rem)">
-            <div class="card card-pad privacy-strip reveal" style="--accent:#34d399;--accent-2:#22d3ee">
-                <span class="icon-tile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <!-- HONEST PRIVACY & FREE MODEL + FINAL CTA -->
+        <section class="container" style="margin-bottom:clamp(3.5rem,6vw,5.5rem);">
+            <div class="am-privacy-strip reveal">
+                <span class="icon-tile" style="width:48px;height:48px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;background:rgba(45,212,191,0.12);border:1px solid rgba(45,212,191,0.4);color:var(--teal);">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+                </span>
                 <div>
-                    <h3 class="h-2" data-i18n="astro.p.title">Doğum verilerin cihazından hiç çıkmaz</h3>
-                    <p class="muted" style="margin-top:0.35rem" data-i18n="astro.p.body">Doğum Haritası: Astroloji (<code>com.yuzeracc.dogumharitasiapp</code>) hesap istemez ve doğum bilgilerini hiçbir sunucuya göndermez. Tüm hesaplamalar %100 cihaz içinde yapılır.</p>
+                    <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.25rem;margin:0;" data-i18n="astro.p.title">Doğum verilerin cihazında kalır; reklam izinleri şeffaftır</h3>
+                    <p style="margin-top:0.35rem;color:var(--text-2);font-size:0.95rem;line-height:1.55;" data-i18n="astro.p.body">Astro Map (<code>com.yuzeracc.dogumharitasiapp</code>) hesap gerektirmez ve doğum bilgilerini hiçbir sunucuya göndermez. Uygulama ücretsizdir, Google AdMob ile desteklenir ve UMP gizlilik tercihleri içerir.</p>
                 </div>
                 <a href="astro-map-privacy.html" class="btn btn-ghost btn-sm"><span data-i18n="pofi.p.cta">Gizlilik ve veri silme</span></a>
+            </div>
+
+            <div class="am-final-cta reveal">
+                <h2 data-i18n="astro.cta.title">Gökyüzü haritanı <span class="grad-text">şimdi çıkar</span>.</h2>
+                <p data-i18n="astro.cta.lead">Hesap yok, abonelik tuzağı yok. Çevrimdışı J2000.0 hesaplama, 4 ev sistemi ve ücretsiz 9:16 paylaşım kartı cebinde.</p>
+                <a class="am-store-badge" href="https://play.google.com/store/apps/details?id=com.yuzeracc.dogumharitasiapp" target="_blank" rel="noopener">
+                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm14.1 7.7l2.3 2.3a1 1 0 010 1.4l-2.3 2.3L15.4 13l2.3-3.5zm-3.2 3.2l2.3 2.3-10.9 6.3 8.6-8.6zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                    <span><small data-i18n="astro.hero.ctaSmall">Google Play'de Ücretsiz</small><strong data-i18n="astro.hero.ctaMain">Şimdi İndir</strong></span>
+                </a>
             </div>
         </section>
     </main>
@@ -260,7 +1210,7 @@
                 <div>
                     <h4 data-i18n="footer.legal">Yasal</h4>
                     <ul>
-                        <li><a href="astro-map-privacy.html">Doğum Haritası gizlilik</a></li>
+                        <li><a href="astro-map-privacy.html" data-i18n="footer.astroPrivacy">Doğum Haritası gizlilik</a></li>
                         <li><a href="astro-map-privacy.html#data-deletion" data-i18n="footer.deletion">Veri silme</a></li>
                         <li><a href="pastel-blast-privacy.html" data-i18n="footer.pofiPrivacy">Pofi Toybox gizlilik</a></li>
                         <li><a href="privacy-policy-fluxion.html" data-i18n="footer.fluxionPrivacy">FLUXION gizlilik</a></li>
@@ -285,12 +1235,359 @@
     <script src="i18n.js"></script>
     <script src="script.js"></script>
     <script>
+    (function () {
+        'use strict';
+
+        // -------------------------------------------------------------
+        // 1. Exact A. Einstein 1879-03-14 11:30 LMT, Ulm Chart Data
+        // -------------------------------------------------------------
+        var ZODIAC = [
+            { sym: '♈\uFE0E', el: 'fire',  tr: 'Koç',     en: 'Aries' },
+            { sym: '♉\uFE0E', el: 'earth', tr: 'Boğa',    en: 'Taurus' },
+            { sym: '♊\uFE0E', el: 'air',   tr: 'İkizler', en: 'Gemini' },
+            { sym: '♋\uFE0E', el: 'water', tr: 'Yengeç',  en: 'Cancer' },
+            { sym: '♌\uFE0E', el: 'fire',  tr: 'Aslan',   en: 'Leo' },
+            { sym: '♍\uFE0E', el: 'earth', tr: 'Başak',   en: 'Virgo' },
+            { sym: '♎\uFE0E', el: 'air',   tr: 'Terazi',  en: 'Libra' },
+            { sym: '♏\uFE0E', el: 'water', tr: 'Akrep',   en: 'Scorpio' },
+            { sym: '♐\uFE0E', el: 'fire',  tr: 'Yay',     en: 'Sagittarius' },
+            { sym: '♑\uFE0E', el: 'earth', tr: 'Oğlak',   en: 'Capricorn' },
+            { sym: '♒\uFE0E', el: 'air',   tr: 'Kova',    en: 'Aquarius' },
+            { sym: '♓\uFE0E', el: 'water', tr: 'Balık',   en: 'Pisces' }
+        ];
+        var EL_COLOR = { fire: '#FB7185', earth: '#2DD4BF', air: '#38BDF8', water: '#67E8F9' };
+        var ASP_COLOR = {
+            conjunction: '#14E3D4',
+            sextile: '#2DD4BF',
+            trine: '#38BDF8',
+            square: '#FB7185',
+            opposition: '#FB923C',
+            quincunx: '#E9C46A'
+        };
+
+        var ASC = 101.63; // Cancer 11°38'
+        var MC  = 343.80; // Pisces 13°48'
+        var CUSPS = [101.63, 123.17, 141.50, 163.80, 194.13, 236.70, 281.63, 303.17, 321.50, 343.80, 14.13, 56.70];
+
+        var PLANETS = [
+            { key: 'sun',     sym: '☉', lon: 353.50, tr: 'Güneş',   en: 'Sun',     score: '+3', cls: '',          dignityTr: 'Üçlü Yön.', dignityEn: 'Triplicity' },
+            { key: 'moon',    sym: '☽', lon: 254.53, tr: 'Ay',      en: 'Moon',    score: '+2', cls: '',          dignityTr: 'Sınır',     dignityEn: 'Bound' },
+            { key: 'mercury', sym: '☿', lon:   3.13, tr: 'Merkür',  en: 'Mercury', score: '0',  cls: 'is-neutral',dignityTr: 'Peregrin',  dignityEn: 'Peregrine' },
+            { key: 'venus',   sym: '♀', lon:  16.98, tr: 'Venüs',   en: 'Venus',   score: '-5', cls: 'is-neg',    dignityTr: 'Zarar',     dignityEn: 'Detriment' },
+            { key: 'mars',    sym: '♂', lon: 296.90, tr: 'Mars',    en: 'Mars',    score: '+4', cls: '',          dignityTr: 'Yücelim',   dignityEn: 'Exalted' },
+            { key: 'jupiter', sym: '♃', lon: 327.48, tr: 'Jüpiter', en: 'Jupiter', score: '+1', cls: '',          dignityTr: 'Dekan',     dignityEn: 'Decan' },
+            { key: 'saturn',  sym: '♄', lon:   4.19, tr: 'Satürn',  en: 'Saturn',  score: '-4', cls: 'is-neg',    dignityTr: 'Düşüş',     dignityEn: 'Fall' },
+            { key: 'uranus',  sym: '♅', lon: 151.28, tr: 'Uranüs ℞',en: 'Uranus ℞',score: 'MOD',cls: 'is-neutral',dignityTr: 'Modern',    dignityEn: 'Modern' },
+            { key: 'neptune', sym: '♆', lon:  37.87, tr: 'Neptün',  en: 'Neptune', score: 'MOD',cls: 'is-neutral',dignityTr: 'Modern',    dignityEn: 'Modern' },
+            { key: 'pluto',   sym: '♇', lon:  54.72, tr: 'Plüton',  en: 'Pluto',   score: 'MOD',cls: 'is-neutral',dignityTr: 'Modern',    dignityEn: 'Modern' }
+        ];
+
+        var ASPECT_DEFS = [
+            { key: 'conjunction', sym: '☌', angle: 0,   orb: 8, tr: 'Kavuşum', en: 'Conjunction' },
+            { key: 'sextile',     sym: '⚹', angle: 60,  orb: 5, tr: 'Sekstil', en: 'Sextile' },
+            { key: 'square',      sym: '□', angle: 90,  orb: 7, tr: 'Kare',    en: 'Square' },
+            { key: 'trine',       sym: '△', angle: 120, orb: 7, tr: 'Üçgen',   en: 'Trine' },
+            { key: 'quincunx',    sym: '⚻', angle: 150, orb: 3, tr: '150°',    en: 'Quincunx' },
+            { key: 'opposition',  sym: '☍', angle: 180, orb: 8, tr: 'Karşıt',  en: 'Opposition' }
+        ];
+
+        function norm(d) { return ((d % 360) + 360) % 360; }
+        function lonInfo(lon) {
+            var n = norm(lon), idx = Math.floor(n / 30), inS = n - idx * 30;
+            var d = Math.floor(inS), m = Math.round((inS - d) * 60);
+            if (m === 60) { d += 1; m = 0; }
+            return { idx: idx, z: ZODIAC[idx], d: d, m: m };
+        }
+        function getHouse(lon) {
+            var n = norm(lon);
+            for (var i = 0; i < 12; i++) {
+                if (norm(n - CUSPS[i]) < norm(CUSPS[(i + 1) % 12] - CUSPS[i])) return i + 1;
+            }
+            return 1;
+        }
+        function getLang() { return document.documentElement.lang === 'en' ? 'en' : 'tr'; }
+
+        PLANETS.forEach(function (p) { p.info = lonInfo(p.lon); p.house = getHouse(p.lon); });
+
+        var ASPECTS = [];
+        for (var i = 0; i < PLANETS.length; i++) {
+            for (var j = i + 1; j < PLANETS.length; j++) {
+                var diff = Math.abs(norm(PLANETS[i].lon) - norm(PLANETS[j].lon));
+                if (diff > 180) diff = 360 - diff;
+                for (var k = 0; k < ASPECT_DEFS.length; k++) {
+                    var def = ASPECT_DEFS[k];
+                    var orb = Math.abs(diff - def.angle);
+                    if (orb <= def.orb) {
+                        ASPECTS.push({ a: PLANETS[i], b: PLANETS[j], def: def, orb: orb });
+                        break;
+                    }
+                }
+            }
+        }
+
+        // Compute EXACT element percentages across 10 planets + ASC (sums strictly to 100%)
+        var elCounts = { fire: 0, earth: 0, air: 0, water: 0 };
+        PLANETS.forEach(function (p) { elCounts[p.info.z.el] += 1; });
+        elCounts[lonInfo(ASC).z.el] += 1;
+        var elList = Object.keys(elCounts).map(function (k) {
+            var exact = (elCounts[k] / 11) * 100;
+            return { k: k, count: elCounts[k], pct: Math.floor(exact), rem: exact - Math.floor(exact) };
+        });
+        var elRem = 100 - elList.reduce(function (s, x) { return s + x.pct; }, 0);
+        elList.slice().sort(function (a, b) { return b.rem - a.rem; }).forEach(function (x, idx) {
+            if (idx < elRem) x.pct += 1;
+        });
+        elList.sort(function (a, b) { return b.pct - a.pct; });
+
+        // -------------------------------------------------------------
+        // 2. Render Live Interactive SVG Turkuaz Natal Wheel
+        // -------------------------------------------------------------
+        var selectedKey = null;
+        var host = document.getElementById('liveWheelHost');
+        var hudTitle = document.getElementById('hudTitle');
+        var hudSub = document.getElementById('hudSub');
+        var hudScore = document.getElementById('hudScore');
+        var resetBtn = document.getElementById('wheelResetBtn');
+
+        function buildWheel() {
+            var cx = 220, cy = 220, rRim = 198, rSignIn = 168, rHouseIn = 144, rAsp = 92;
+            function pt(r, lon) {
+                var rad = ((180 + (lon - ASC)) * Math.PI) / 180;
+                return { x: cx + r * Math.cos(rad), y: cy - r * Math.sin(rad) };
+            }
+            var parts = [];
+            parts.push('<svg viewBox="-26 -16 492 472" xmlns="http://www.w3.org/2000/svg">');
+            parts.push('<defs>');
+            parts.push('<radialGradient id="amWG" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0E3847"/><stop offset="72%" stop-color="#08212C"/><stop offset="100%" stop-color="#04131A"/></radialGradient>');
+            parts.push('</defs>');
+            parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="' + (rRim + 6) + '" fill="none" stroke="#E9C46A" stroke-opacity="0.24" stroke-width="1"/>');
+            parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="' + rRim + '" fill="url(#amWG)" stroke="#14E3D4" stroke-opacity="0.72" stroke-width="1.8"/>');
+
+            // 12 zodiac wedges
+            for (var i = 0; i < 12; i++) {
+                var sLon = i * 30, eLon = (i + 1) * 30, mLon = i * 30 + 15;
+                var z = ZODIAC[i], col = EL_COLOR[z.el];
+                var p1 = pt(rRim, sLon), p2 = pt(rRim, eLon), p3 = pt(rSignIn, eLon), p4 = pt(rSignIn, sLon);
+                parts.push('<path d="M ' + p1.x.toFixed(1) + ' ' + p1.y.toFixed(1) + ' A ' + rRim + ' ' + rRim + ' 0 0 0 ' + p2.x.toFixed(1) + ' ' + p2.y.toFixed(1) + ' L ' + p3.x.toFixed(1) + ' ' + p3.y.toFixed(1) + ' A ' + rSignIn + ' ' + rSignIn + ' 0 0 1 ' + p4.x.toFixed(1) + ' ' + p4.y.toFixed(1) + ' Z" fill="' + col + '" fill-opacity="0.13" stroke="rgba(123,245,236,0.2)" stroke-width="0.9"/>');
+                var gp = pt((rRim + rSignIn) / 2, mLon);
+                parts.push('<text x="' + gp.x.toFixed(1) + '" y="' + (gp.y + 5.5).toFixed(1) + '" text-anchor="middle" font-family="Segoe UI Symbol, Apple Symbols, Noto Sans Symbols, sans-serif" font-size="16" font-weight="700" fill="' + col + '">' + z.sym + '</text>');
+            }
+
+            parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="' + rHouseIn + '" fill="none" stroke="rgba(123,245,236,0.2)" stroke-width="1"/>');
+            parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="' + rAsp + '" fill="#04131A" fill-opacity="0.92" stroke="#14E3D4" stroke-opacity="0.45" stroke-width="1.3"/>');
+            // Subtle İznik 8-point geometric star inside inner aspect circle
+            parts.push('<g fill="none" stroke="#14E3D4" stroke-opacity="0.16" stroke-width="0.8"><rect x="' + (cx - 64) + '" y="' + (cy - 64) + '" width="128" height="128"/><rect x="' + (cx - 64) + '" y="' + (cy - 64) + '" width="128" height="128" transform="rotate(45 ' + cx + ' ' + cy + ')"/></g>');
+
+            // House cusps & midpoints
+            for (var h = 0; h < 12; h++) {
+                var c = CUSPS[h], nc = CUSPS[(h + 1) % 12];
+                var mid = norm(c + norm(nc - c) / 2);
+                var isAx = h === 0 || h === 3 || h === 6 || h === 9;
+                var o = pt(rSignIn, c), inn = pt(rAsp, c), np = pt((rSignIn + rHouseIn) / 2, mid);
+                parts.push('<line x1="' + o.x.toFixed(1) + '" y1="' + o.y.toFixed(1) + '" x2="' + inn.x.toFixed(1) + '" y2="' + inn.y.toFixed(1) + '" stroke="' + (isAx ? '#14E3D4' : 'rgba(181,232,228,0.28)') + '" stroke-width="' + (isAx ? 1.8 : 0.9) + '"' + (isAx ? '' : ' stroke-dasharray="2.5,2.5"') + '/>');
+                parts.push('<text x="' + np.x.toFixed(1) + '" y="' + (np.y + 4).toFixed(1) + '" text-anchor="middle" font-size="10.5" font-weight="700" fill="' + (isAx ? '#7BF5EC' : '#B5E8E4') + '">' + (h + 1) + '</text>');
+            }
+
+            // Aspect chords
+            ASPECTS.forEach(function (a) {
+                var pa = pt(rAsp - 2, a.a.lon), pb = pt(rAsp - 2, a.b.lon);
+                var col = ASP_COLOR[a.def.key] || '#7CC4C0';
+                parts.push('<line class="am-aspect-line" data-a="' + a.a.key + '" data-b="' + a.b.key + '" x1="' + pa.x.toFixed(1) + '" y1="' + pa.y.toFixed(1) + '" x2="' + pb.x.toFixed(1) + '" y2="' + pb.y.toFixed(1) + '" stroke="' + col + '" stroke-width="1.35" stroke-opacity="0.78"' + (a.def.key === 'quincunx' ? ' stroke-dasharray="3,2.5"' : '') + '/>');
+            });
+
+            // Staggered interactive planet nodes
+            var sorted = PLANETS.slice().sort(function (x, y) { return x.lon - y.lon; });
+            var placed = [];
+            sorted.forEach(function (p) {
+                var track = 0;
+                for (var t = 0; t < placed.length; t++) {
+                    var d = Math.abs(norm(p.lon - placed[t].lon));
+                    if (d > 180) d = 360 - d;
+                    if (d < 10.5 && placed[t].track === track) track += 1;
+                }
+                placed.push({ lon: p.lon, track: track });
+                var r = Math.max(rAsp + 15, Math.min(rHouseIn - 15, 126 - track * 20));
+                var pos = pt(r, p.lon), col = EL_COLOR[p.info.z.el];
+                var isLum = p.key === 'sun' || p.key === 'moon';
+                parts.push('<g class="am-planet-node" tabindex="0" role="button" data-planet="' + p.key + '" aria-label="' + p.tr + '">');
+                parts.push('<circle class="node-ring" cx="' + pos.x.toFixed(1) + '" cy="' + pos.y.toFixed(1) + '" r="11.5" fill="#0D2F3D" stroke="' + (isLum ? '#14E3D4' : col) + '" stroke-width="' + (isLum ? 2 : 1.4) + '"/>');
+                parts.push('<text x="' + pos.x.toFixed(1) + '" y="' + (pos.y + 4.5).toFixed(1) + '" text-anchor="middle" font-size="12.5" font-weight="700" fill="' + (isLum ? '#7BF5EC' : '#F0FDFA') + '" pointer-events="none">' + p.sym + '</text>');
+                parts.push('</g>');
+            });
+
+            // Outside ASC / DSC / MC / IC pills
+            var pMc = pt(rRim, MC), pIc = pt(rRim, norm(MC + 180));
+            parts.push('<rect x="-24" y="208" width="40" height="24" rx="7" fill="#14E3D4"/><text x="-4" y="224" text-anchor="middle" font-size="10.5" font-weight="800" fill="#04131A">ASC</text>');
+            parts.push('<rect x="424" y="208" width="40" height="24" rx="7" fill="#0D2F3D" stroke="#14E3D4" stroke-width="1.4"/><text x="444" y="224" text-anchor="middle" font-size="10.5" font-weight="800" fill="#7BF5EC">DSC</text>');
+            parts.push('<rect x="' + (pMc.x - 19).toFixed(1) + '" y="' + (pMc.y - 26).toFixed(1) + '" width="38" height="20" rx="6" fill="#0D2F3D" stroke="#E9C46A" stroke-width="1.2"/><text x="' + pMc.x.toFixed(1) + '" y="' + (pMc.y - 12.5).toFixed(1) + '" text-anchor="middle" font-size="9.5" font-weight="700" fill="#E9C46A">MC</text>');
+            parts.push('<rect x="' + (pIc.x - 19).toFixed(1) + '" y="' + (pIc.y + 6).toFixed(1) + '" width="38" height="20" rx="6" fill="#0D2F3D" stroke="#E9C46A" stroke-width="1.2"/><text x="' + pIc.x.toFixed(1) + '" y="' + (pIc.y + 19.5).toFixed(1) + '" text-anchor="middle" font-size="9.5" font-weight="700" fill="#E9C46A">IC</text>');
+
+            parts.push('</svg>');
+            host.innerHTML = parts.join('');
+        }
+
+        function updateFocus(key) {
+            selectedKey = key;
+            var lang = getLang();
+            var lines = host.querySelectorAll('.am-aspect-line');
+            var nodes = host.querySelectorAll('.am-planet-node');
+
+            if (!key) {
+                lines.forEach(function (l) { l.style.opacity = '0.78'; l.setAttribute('stroke-width', '1.35'); });
+                nodes.forEach(function (n) { n.classList.remove('is-active'); });
+                resetBtn.hidden = true;
+                hudTitle.textContent = lang === 'en' ? 'Live Aspect Web — ' + ASPECTS.length + ' Exact Aspects' : 'Canlı Açı Ağı — ' + ASPECTS.length + ' Kesin Açı';
+                hudSub.textContent = lang === 'en' ? "ASC Cancer 11°38' · MC Pisces 13°48' · Diurnal Chart" : "ASC Yengeç 11°38' · MC Balık 13°48' · Gündüz Haritası";
+                hudScore.textContent = 'PLACIDUS';
+                hudScore.className = 'am-hud-score is-neutral';
+                return;
+            }
+
+            var p = PLANETS.find(function (x) { return x.key === key; });
+            if (!p) return;
+            var connected = 0;
+            lines.forEach(function (l) {
+                var hit = l.getAttribute('data-a') === key || l.getAttribute('data-b') === key;
+                l.style.opacity = hit ? '0.98' : '0.12';
+                l.setAttribute('stroke-width', hit ? '2.35' : '1.1');
+                if (hit) connected += 1;
+            });
+            nodes.forEach(function (n) {
+                n.classList.toggle('is-active', n.getAttribute('data-planet') === key);
+            });
+            resetBtn.hidden = false;
+            var degStr = String(p.info.d).padStart(2, '0') + '°' + String(p.info.m).padStart(2, '0') + "'";
+            hudTitle.textContent = p.sym + ' ' + (lang === 'en' ? p.en : p.tr) + ' · ' + p.info.z.sym + ' ' + (lang === 'en' ? p.info.z.en : p.info.z.tr) + ' ' + degStr;
+            hudSub.textContent = (lang === 'en' ? 'House ' + p.house + ' · ' + p.dignityEn + ' · ' + connected + ' aspects' : p.house + '. Ev · ' + p.dignityTr + ' · ' + connected + ' bağlı açı');
+            hudScore.textContent = (lang === 'en' ? 'SCORE ' : 'PUAN ') + p.score;
+            hudScore.className = 'am-hud-score' + (p.cls ? ' ' + p.cls : '');
+        }
+
+        buildWheel();
+        updateFocus(null);
+
+        host.addEventListener('pointerover', function (e) {
+            var g = e.target.closest('[data-planet]');
+            if (g) updateFocus(g.getAttribute('data-planet'));
+        });
+        host.addEventListener('click', function (e) {
+            var g = e.target.closest('[data-planet]');
+            if (!g) return;
+            var k = g.getAttribute('data-planet');
+            updateFocus(selectedKey === k ? null : k);
+        });
+        host.addEventListener('keydown', function (e) {
+            var g = e.target.closest('[data-planet]');
+            if (g && (e.key === 'Enter' || e.key === ' ')) {
+                e.preventDefault();
+                updateFocus(g.getAttribute('data-planet'));
+            }
+        });
+        resetBtn.addEventListener('click', function () { updateFocus(null); });
+
+        // -------------------------------------------------------------
+        // 3. Playground: Sade <-> Teknik + 4 İznik Share Card Skins
+        // -------------------------------------------------------------
+        var btnPlain = document.getElementById('btnModePlain');
+        var btnPro = document.getElementById('btnModePro');
+        var viewPlain = document.getElementById('modePlainView');
+        var viewPro = document.getElementById('modeProView');
+
+        function setMode(mode) {
+            var isPro = mode === 'pro';
+            btnPlain.classList.toggle('is-active', !isPro);
+            btnPlain.setAttribute('aria-pressed', String(!isPro));
+            btnPro.classList.toggle('is-active', isPro);
+            btnPro.setAttribute('aria-pressed', String(isPro));
+            viewPlain.hidden = isPro;
+            viewPro.hidden = !isPro;
+        }
+        btnPlain.addEventListener('click', function () { setMode('plain'); });
+        btnPro.addEventListener('click', function () { setMode('pro'); });
+
+        var SKINS = {
+            iznik:      { bg1: '#0D2F3D', bg2: '#04131A', border: 'rgba(20,227,212,0.62)',  accent: '#14E3D4', text: '#F0FDFA', muted: '#7CC4C0', tr: 'İznik Turkuazı',   en: 'İznik Turquoise' },
+            bosphorus:  { bg1: '#0C2B42', bg2: '#040F1C', border: 'rgba(56,189,248,0.62)',  accent: '#38BDF8', text: '#F0F9FF', muted: '#7DD3FC', tr: 'Boğaz Gecesi',     en: 'Bosphorus Night' },
+            cappadocia: { bg1: '#2A2215', bg2: '#0D1418', border: 'rgba(233,196,106,0.64)', accent: '#E9C46A', text: '#FFFBEB', muted: '#D6C49A', tr: 'Kapadokya Pirinç', en: 'Cappadocia Brass' },
+            aegean:     { bg1: '#0D3B47', bg2: '#051A24', border: 'rgba(103,232,249,0.62)', accent: '#67E8F9', text: '#ECFEFF', muted: '#8BE2EE', tr: 'Ege Şafağı',       en: 'Aegean Dawn' }
+        };
+        var activeSkin = 'iznik';
+        var cardPreview = document.getElementById('shareCardPreview');
+        var skinLabel = document.getElementById('shareSkinName');
+        var barsHost = document.getElementById('shareElBars');
+
+        function renderElBars() {
+            var lang = getLang();
+            var names = {
+                fire:  lang === 'en' ? 'Fire'  : 'Ateş',
+                earth: lang === 'en' ? 'Earth' : 'Toprak',
+                air:   lang === 'en' ? 'Air'   : 'Hava',
+                water: lang === 'en' ? 'Water' : 'Su'
+            };
+            barsHost.innerHTML = elList.map(function (x) {
+                return '<div class="am-el-row">' +
+                    '<span style="color:' + EL_COLOR[x.k] + '">' + names[x.k] + '</span>' +
+                    '<div class="am-el-track"><div class="am-el-fill" style="width:' + x.pct + '%;background:' + EL_COLOR[x.k] + '"></div></div>' +
+                    '<b>' + x.pct + '%</b></div>';
+            }).join('');
+        }
+
+        function applySkin(key) {
+            activeSkin = key;
+            var s = SKINS[key];
+            if (!s) return;
+            cardPreview.style.setProperty('--sc-bg1', s.bg1);
+            cardPreview.style.setProperty('--sc-bg2', s.bg2);
+            cardPreview.style.setProperty('--sc-border', s.border);
+            cardPreview.style.setProperty('--sc-accent', s.accent);
+            cardPreview.style.setProperty('--sc-text', s.text);
+            cardPreview.style.setProperty('--sc-muted', s.muted);
+            skinLabel.textContent = getLang() === 'en' ? s.en : s.tr;
+            document.querySelectorAll('.am-skin-btn').forEach(function (b) {
+                var on = b.getAttribute('data-skin') === key;
+                b.classList.toggle('is-active', on);
+                b.setAttribute('aria-pressed', String(on));
+            });
+        }
+        document.querySelectorAll('.am-skin-btn').forEach(function (b) {
+            b.addEventListener('click', function () { applySkin(b.getAttribute('data-skin')); });
+        });
+
+        // -------------------------------------------------------------
+        // 4. Auto-Localized 6-Screen Turkuaz Lightbox Gallery + Banner
+        // -------------------------------------------------------------
+        function syncLocalizedMedia(lang) {
+            var en = lang === 'en';
+            var prefix = en ? 'assets/astro-map/screens/en/' : 'assets/astro-map/screens/';
+            document.querySelectorAll('[data-screen]').forEach(function (img) {
+                img.src = prefix + img.getAttribute('data-screen') + '.png';
+            });
+            document.querySelectorAll('[data-screen-link]').forEach(function (a) {
+                var url = prefix + a.getAttribute('data-screen-link') + '.png';
+                a.setAttribute('href', url);
+                a.setAttribute('data-lightbox', url);
+            });
+            var fg = document.getElementById('featureGraphicImg');
+            if (fg) fg.src = en ? 'assets/astro-map/feature_graphic_en.png' : 'assets/astro-map/feature_graphic.png';
+            renderElBars();
+            applySkin(activeSkin);
+            updateFocus(selectedKey);
+        }
+
+        // Gallery scroll buttons
         document.addEventListener('click', function (e) {
             var b = e.target.closest('[data-scroll]');
             if (!b) return;
             var track = document.getElementById('galleryTrack');
-            track.scrollBy({ left: Number(b.getAttribute('data-scroll')) * track.clientWidth * 0.8, behavior: 'smooth' });
+            if (track) track.scrollBy({ left: Number(b.getAttribute('data-scroll')) * track.clientWidth * 0.8, behavior: 'smooth' });
         });
+
+        // Keep in sync whenever user clicks TR / EN
+        document.addEventListener('langchange', function (e) {
+            syncLocalizedMedia((e.detail && e.detail.lang) || getLang());
+        });
+        syncLocalizedMedia(getLang());
+    })();
     </script>
 </body>
 </html>
