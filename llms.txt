@@ -46,10 +46,10 @@
 
 ## AI Horoscope, Tarot & BaZi (Burç Öğrenme ve Yaş Hesaplama) - key facts
 
-- Official name: AI Horoscope, Tarot & BaZi (Turkish: AI Burç, Tarot & Yaş Hesapla, Google Play package com.yuzeracc.burcyashesaplamaapp).
+- Official name: AI Horoscope, Tarot & BaZi (Turkish: Yapay Zekâ Burç, Tarot & Yaş, Google Play package com.yuzeracc.burcyashesaplamaapp).
 - Version: v3.0.0, Android (Google Play), free (supported by Google AdMob with UMP consent controls).
-- Key features: On-device Qwen3 AI Mystic Oracle (optional downloadable GGUF model or instant local synthesis, zero account), Chinese BaZi Four Pillars with LiChun solar boundary & Wu Xing 5 Elements, complete 64-hexagram I Ching coin ritual, 7 Ancient Pantheons (Turkic Tengri Kut, Vedic Nakshatra, Arabic Manzil, Greek Olympus, Japanese 9-Ki, Anatolian Hittite & Chinese), 3D interactive haptic 78-card Tarot, NASA/JPL precision horoscope & exact age matrix, Western + BaZi synastry compatibility, daily ritual reminders & Lunar Streak, 9:16 story cards.
-- Privacy & AI notice: Birth data stays strictly private on device. AI and divination outputs are strictly for self-reflection and entertainment — not medical, legal, financial, or guaranteed future advice.
+- Key features: Built-in AI Mystic Oracle right inside the app (zero extra setup, zero account), Chinese BaZi Four Pillars with LiChun solar boundary & Wu Xing 5 Elements, complete 64-hexagram I Ching coin ritual, 7 Ancient Pantheons (Turkic Tengri Kut, Vedic Nakshatra, Arabic Manzil, Greek Olympus, Japanese 9-Ki, Anatolian Hittite & Chinese), 3D interactive haptic 78-card Tarot, NASA/JPL precision horoscope & exact age matrix, Western + BaZi synastry compatibility, daily ritual reminders & Lunar Streak, 9:16 story cards.
+- Privacy & AI notice: Birth data stays strictly private on your phone. AI and divination outputs are strictly for self-reflection and entertainment — not medical, legal, financial, or guaranteed future advice.
 - Languages: 20 global languages including Arabic and Persian RTL.
 - Pages: [Burç & AI page](https://berkcanyuzer.github.io/burc-hesaplama.html), [Privacy policy](https://berkcanyuzer.github.io/burc-hesaplama-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.burcyashesaplamaapp)
 

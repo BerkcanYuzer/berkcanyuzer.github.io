@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="meta-title">AI Burç, Tarot &amp; Yaş Hesapla — Cihaz İçi AI, BaZi &amp; I Ching | YuzerAcc</title>
-    <meta id="meta-desc" name="description" content="AI Burç, Tarot &amp; Yaş Hesapla v3.0.0 — cihaz içi Qwen3 AI Mistik Kahin, Çin BaZi &amp; Wu Xing, 64 heksagram I Ching, 7 kadim panteon, 3D Tarot, NASA/JPL hassasiyetli yaş sayacı ve 20 dil.">
+    <title id="meta-title">Yapay Zekâ Burç, Tarot &amp; Yaş Hesapla — BaZi, I Ching &amp; 7 Panteon | YuzerAcc</title>
+    <meta id="meta-desc" name="description" content="Yapay Zekâ Burç, Tarot &amp; Yaş v3.0.0 — doğrudan uygulamanın içindeki Yapay Zekâ kahin, Çin BaZi &amp; 5 Element, 64 heksagram I Ching, 7 kadim panteon, 3D Tarot ve hassas yaş sayacı. Ek kurulum yok, 20 dil.">
     <link rel="canonical" href="https://berkcanyuzer.github.io/burc-hesaplama.html">
     <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/burc-hesaplama.html?lang=tr">
     <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/burc-hesaplama.html?lang=en">
@@ -14,20 +14,20 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="YuzerAcc">
     <meta property="og:url" content="https://berkcanyuzer.github.io/burc-hesaplama.html">
-    <meta property="og:title" content="AI Burç, Tarot &amp; Yaş Hesapla — AI Horoscope, Tarot &amp; BaZi">
-    <meta property="og:description" content="Cihaz içi Qwen3 AI Mistik Kahin, BaZi Dört Sütun, 64 heksagram I Ching, 7 kadim panteon ve 3D Tarot. %100 gizli, hesap gerekmez.">
+    <meta property="og:title" content="Yapay Zekâ Burç, Tarot &amp; Yaş — AI Horoscope, Tarot &amp; BaZi">
+    <meta property="og:description" content="Doğrudan uygulama içinde çalışan Yapay Zekâ kahin, BaZi Dört Sütun, 64 heksagram I Ching, 7 kadim panteon ve 3D Tarot. Ek kurulum yok, hesap gerekmez.">
     <meta property="og:image" content="https://berkcanyuzer.github.io/assets/burc-hesaplama/feature-graphic-tr.png">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:locale:alternate" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AI Burç, Tarot &amp; Yaş Hesapla v3.0.0">
+    <meta name="twitter:title" content="Yapay Zekâ Burç, Tarot &amp; Yaş v3.0.0">
     <meta name="twitter:image" content="https://berkcanyuzer.github.io/assets/burc-hesaplama/feature-graphic-en.png">
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "AI Burç, Tarot & Yaş Hesapla (AI Horoscope, Tarot & BaZi)",
+      "name": "Yapay Zekâ Burç, Tarot & Yaş (AI Horoscope, Tarot & BaZi)",
       "alternateName": "Burç Öğrenme ve Yaş Hesaplama",
       "operatingSystem": "Android",
       "applicationCategory": "LifestyleApplication",
@@ -46,222 +46,642 @@
       },
       "installUrl": "https://play.google.com/store/apps/details?id=com.yuzeracc.burcyashesaplamaapp",
       "image": "https://berkcanyuzer.github.io/assets/burc-hesaplama/feature-graphic-en.png",
-      "description": "Private on-device Qwen3 AI Mystic Oracle, Chinese BaZi Four Pillars & Wu Xing, 64-hexagram I Ching, 7 Ancient Pantheons, 3D Tarot, NASA/JPL ephemeris, exact age matrix, daily ritual reminders, and 9:16 story cards."
+      "description": "Built-in AI Mystic Oracle, Chinese BaZi Four Pillars & Wu Xing 5 Elements, 64-hexagram I Ching, 7 Ancient Pantheons, 3D Tarot, NASA/JPL precision ephemeris, exact age counter, daily ritual reminders, and 9:16 story cards."
     }
     </script>
 
     <link rel="icon" type="image/png" href="assets/burc-hesaplama/icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
     <style>
-        /* Obsidian Velvet + Astral Gold + Celestial Cyan Theme */
-        :root, [data-theme="dark"] {
+        /* =========================================================
+           OBSIDIAN VELVET + ASTRAL GOLD + CELESTIAL CYAN
+           Warm Ivory Parchment light mode — ZERO purple bleed.
+           ========================================================= */
+        :root,
+        [data-theme="dark"] {
             --bg: #06050A;
-            --bg-elev: #0D0B18;
-            --surface: rgba(18, 15, 32, 0.78);
-            --surface-strong: rgba(28, 23, 48, 0.92);
+            --bg-elev: #0C0A15;
+            --surface: rgba(18, 15, 30, 0.78);
+            --surface-solid: #120F1E;
+            --surface-strong: rgba(26, 22, 42, 0.94);
             --border: rgba(245, 208, 97, 0.16);
             --border-strong: rgba(245, 208, 97, 0.42);
+            --cyan-border: rgba(56, 189, 248, 0.34);
             --text: #FDFBF7;
-            --text-2: #D4D4D8;
-            --text-3: #9CA3AF;
+            --text-2: #D8D4CA;
+            --text-3: #9B968B;
             --accent: #F5D061;
             --accent-2: #38BDF8;
             --accent-3: #D4AF37;
+            --wx-wood: #34D399;
+            --wx-fire: #FB7185;
+            --wx-earth: #FBBF24;
+            --wx-metal: #E2E8F0;
+            --wx-water: #38BDF8;
             --font-serif: 'Cormorant Garamond', Georgia, serif;
             --font-mono: 'JetBrains Mono', ui-monospace, monospace;
         }
         [data-theme="light"] {
-            --bg: #FAF8F2;
-            --bg-elev: #F2ECE0;
-            --surface: rgba(255, 255, 255, 0.92);
+            --bg: #FAF6EC;
+            --bg-elev: #F2EBDA;
+            --surface: rgba(255, 253, 247, 0.92);
+            --surface-solid: #FFFDF7;
             --surface-strong: #FFFFFF;
-            --border: rgba(154, 114, 20, 0.2);
-            --border-strong: rgba(154, 114, 20, 0.45);
-            --text: #161321;
-            --text-2: #3F3B4D;
-            --text-3: #646074;
+            --border: rgba(161, 114, 18, 0.18);
+            --border-strong: rgba(161, 114, 18, 0.46);
+            --cyan-border: rgba(2, 132, 199, 0.34);
+            --text: #181410;
+            --text-2: #4A4236;
+            --text-3: #706556;
             --accent: #A16207;
             --accent-2: #0284C7;
             --accent-3: #854D0E;
+            --wx-wood: #047857;
+            --wx-fire: #BE123C;
+            --wx-earth: #B45309;
+            --wx-metal: #475569;
+            --wx-water: #0369A1;
         }
+
         html, body {
             background: var(--bg);
             color: var(--text);
             font-family: 'Inter', -apple-system, sans-serif;
             overflow-x: hidden;
         }
+
+        /* Completely override shared site ambient (zero purple bleed!) */
+        .ambient::before,
+        .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border-radius: 0;
+            background:
+                radial-gradient(640px 500px at 84% 12%, rgba(245, 208, 97, 0.16), transparent 65%),
+                radial-gradient(560px 440px at 12% 58%, rgba(56, 189, 248, 0.13), transparent 65%),
+                radial-gradient(420px 360px at 56% 92%, rgba(212, 175, 55, 0.10), transparent 70%) !important;
+            filter: blur(28px);
+            opacity: 0.95;
+            animation: none;
+        }
+        [data-theme="light"] .ambient .blob { opacity: 0.38; }
+        .ambient .grid {
+            background-image:
+                linear-gradient(rgba(245, 208, 97, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(245, 208, 97, 0.04) 1px, transparent 1px) !important;
+            opacity: 0.5;
+        }
+        [data-theme="light"] .ambient .grid {
+            background-image:
+                linear-gradient(rgba(161, 114, 18, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(161, 114, 18, 0.05) 1px, transparent 1px) !important;
+        }
+
+        .navbar {
+            background: color-mix(in srgb, var(--bg) 82%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
         .grad-gold {
-            background: linear-gradient(135deg, #FFFFFF 0%, #FFF2BE 28%, #F5D061 68%, #38BDF8 100%);
+            background: linear-gradient(128deg, #FFFFFF 0%, #FFF2BD 30%, #F5D061 68%, #38BDF8 100%);
             -webkit-background-clip: text;
             background-clip: text;
+            -webkit-text-fill-color: transparent;
             color: transparent;
         }
         [data-theme="light"] .grad-gold {
-            background: linear-gradient(135deg, #78350F 0%, #A16207 55%, #0284C7 100%);
+            background: linear-gradient(128deg, #78350F 0%, #A16207 52%, #0284C7 100%);
             -webkit-background-clip: text;
             background-clip: text;
+            -webkit-text-fill-color: transparent;
             color: transparent;
         }
+
+        /* ================= HERO: ASTROLABE + GLASS PHONE ================= */
         .bh-hero {
             position: relative;
-            padding: calc(var(--nav-h) + 3.2rem) 0 4rem;
-            background:
-                radial-gradient(circle at 78% 18%, rgba(245, 208, 97, 0.16), transparent 46%),
-                radial-gradient(circle at 16% 62%, rgba(56, 189, 248, 0.14), transparent 44%),
-                linear-gradient(180deg, rgba(6, 5, 10, 0.96), var(--bg));
+            min-height: clamp(680px, 92svh, 920px);
+            display: flex;
+            align-items: center;
+            padding: calc(var(--nav-h) + 2.4rem) 0 4rem;
             border-bottom: 1px solid var(--border);
             overflow: hidden;
         }
-        [data-theme="light"] .bh-hero {
-            background:
-                radial-gradient(circle at 78% 18%, rgba(212, 175, 55, 0.14), transparent 46%),
-                radial-gradient(circle at 16% 62%, rgba(56, 189, 248, 0.1), transparent 44%),
-                var(--bg);
+        .bh-starfield {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                radial-gradient(2px 2px at 8% 18%, rgba(255,255,255,0.65), transparent),
+                radial-gradient(1.5px 1.5px at 22% 72%, rgba(245,208,97,0.7), transparent),
+                radial-gradient(2px 2px at 38% 14%, rgba(56,189,248,0.65), transparent),
+                radial-gradient(1.5px 1.5px at 64% 82%, rgba(255,255,255,0.5), transparent),
+                radial-gradient(2px 2px at 78% 24%, rgba(245,208,97,0.6), transparent),
+                radial-gradient(1.5px 1.5px at 92% 62%, rgba(56,189,248,0.6), transparent);
+            opacity: 0.9;
         }
+        [data-theme="light"] .bh-starfield { opacity: 0.16; }
+
+        .bh-astrolabe-bg {
+            position: absolute;
+            top: 50%;
+            right: -120px;
+            width: 680px;
+            height: 680px;
+            transform: translateY(-50%);
+            opacity: 0.22;
+            pointer-events: none;
+            animation: bhSpin 110s linear infinite;
+        }
+        [data-theme="light"] .bh-astrolabe-bg { opacity: 0.16; }
+        @keyframes bhSpin { to { transform: translateY(-50%) rotate(360deg); } }
+
         .bh-hero-grid {
+            position: relative;
+            z-index: 2;
             display: grid;
-            grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-            gap: clamp(2rem, 5vw, 4rem);
+            grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+            gap: clamp(2rem, 5vw, 4.2rem);
             align-items: center;
         }
         .bh-app-pill {
             display: inline-flex;
             align-items: center;
             gap: 0.85rem;
-            padding: 0.45rem 1.05rem 0.45rem 0.45rem;
-            border-radius: 18px;
+            padding: 0.48rem 1.1rem 0.48rem 0.48rem;
+            border-radius: 20px;
             background: var(--surface);
             border: 1px solid var(--border-strong);
-            margin-bottom: 1.4rem;
+            backdrop-filter: blur(14px);
+            margin-bottom: 1.5rem;
         }
-        .bh-app-pill img { width: 48px; height: 48px; border-radius: 12px; }
-        .bh-app-pill small { display: block; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
-        .bh-app-pill strong { font-size: 0.96rem; color: var(--text); }
+        .bh-app-pill img {
+            width: 50px;
+            height: 50px;
+            border-radius: 13px;
+            border: 1px solid rgba(245, 208, 97, 0.45);
+            flex-shrink: 0;
+        }
+        .bh-app-pill small {
+            display: block;
+            font-size: 0.7rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .bh-app-pill strong { font-size: 0.98rem; color: var(--text); }
+
         .bh-hero h1 {
             font-family: var(--font-serif);
-            font-size: clamp(2.5rem, 5.6vw, 4.7rem);
-            line-height: 1.02;
+            font-size: clamp(2.65rem, 6vw, 5rem);
+            line-height: 0.99;
             font-weight: 700;
+            letter-spacing: -0.02em;
             margin: 0;
         }
         .bh-lead {
-            margin: 1.35rem 0 1.9rem;
-            font-size: 1.06rem;
+            max-width: 550px;
+            margin: 1.4rem 0 1.9rem;
+            font-size: 1.07rem;
             line-height: 1.65;
             color: var(--text-2);
-            max-width: 560px;
         }
         .bh-play-btn {
             display: inline-flex;
             align-items: center;
             gap: 0.7rem;
-            padding: 0.85rem 1.5rem;
+            padding: 0.88rem 1.55rem;
             border-radius: 14px;
             background: linear-gradient(135deg, #F5D061 0%, #D4AF37 100%);
             color: #06050A;
             font-weight: 800;
             text-decoration: none;
-            box-shadow: 0 12px 32px rgba(245, 208, 97, 0.25);
-            transition: transform 0.2s ease;
+            box-shadow: 0 12px 34px rgba(245, 208, 97, 0.28);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-        .bh-play-btn:hover { transform: translateY(-2px); }
-        .bh-feature-art {
-            width: 100%;
-            border-radius: 22px;
-            border: 1px solid var(--border-strong);
-            box-shadow: 0 28px 80px -20px rgba(0, 0, 0, 0.85), 0 0 40px rgba(245, 208, 97, 0.12);
-            display: block;
+        .bh-play-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 18px 42px rgba(245, 208, 97, 0.38);
         }
-        .bh-stats {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 1rem;
-            margin-top: 2.2rem;
+        .bh-trust-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.55rem;
+            margin-top: 1.75rem;
         }
-        .bh-stat {
-            padding: 1rem 1.15rem;
-            border-radius: 16px;
+        .bh-trust-chip {
+            padding: 0.44rem 0.9rem;
+            border-radius: 999px;
             background: var(--surface);
             border: 1px solid var(--border);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-2);
         }
-        .bh-stat strong { display: block; font-family: var(--font-mono); font-size: 1.25rem; color: var(--accent); }
-        .bh-stat span { font-size: 0.82rem; color: var(--text-3); }
-        .bh-features-grid {
+
+        /* Hero Glass Phone Mockup */
+        .bh-hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        .bh-phone-frame {
+            position: relative;
+            width: min(310px, 84vw);
+            padding: 10px;
+            border-radius: 42px;
+            background: linear-gradient(145deg, rgba(245, 208, 97, 0.52), rgba(56, 189, 248, 0.18), rgba(255, 255, 255, 0.08));
+            box-shadow:
+                0 38px 90px -16px rgba(0, 0, 0, 0.85),
+                0 0 60px -12px rgba(245, 208, 97, 0.22);
+            transition: transform 0.5s var(--ease);
+        }
+        .bh-phone-frame:hover { transform: translateY(-6px); }
+        .bh-phone-inner {
+            border-radius: 33px;
+            overflow: hidden;
+            background: #06050A;
+            aspect-ratio: 430 / 932;
+        }
+        .bh-phone-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+        .section[id] { scroll-margin-top: 88px; }
+        .bh-float-chip {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            padding: 0.68rem 0.95rem;
+            border-radius: 16px;
+            background: var(--surface-strong);
+            border: 1px solid var(--border-strong);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+            font-size: 0.8rem;
+            z-index: 4;
+            animation: bhFloat 6s ease-in-out infinite;
+        }
+        .bh-float-chip strong { display: block; color: var(--text); font-size: 0.84rem; }
+        .bh-float-chip span { color: var(--text-3); font-size: 0.72rem; }
+        .bh-fc-1 { top: 14%; left: -118px; border-color: rgba(245, 208, 97, 0.45); }
+        .bh-fc-2 { bottom: 12%; right: -96px; border-color: var(--cyan-border); animation-delay: -2.6s; }
+        @media (max-width: 1240px) {
+            .bh-fc-1, .bh-fc-2 { display: none; }
+        }
+        @keyframes bhFloat { 50% { transform: translateY(-8px); } }
+
+        /* ================= INTERACTIVE PLAYGROUND ================= */
+        .bh-playground-grid {
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+            gap: 1.5rem;
+            align-items: stretch;
+        }
+        .bh-panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 26px;
+            padding: clamp(1.3rem, 3vw, 2rem);
+            backdrop-filter: blur(16px);
+            display: flex;
+            flex-direction: column;
             gap: 1.2rem;
         }
-        .bh-card {
-            padding: 1.5rem;
+        .bh-panel-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+        .bh-panel-head h3 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            margin: 0;
+        }
+        .bh-badge-live {
+            padding: 0.3rem 0.72rem;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            background: rgba(245, 208, 97, 0.14);
+            color: var(--accent);
+            border: 1px solid var(--border-strong);
+        }
+        .bh-lens-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+        .bh-lens-btn {
+            padding: 0.5rem 0.92rem;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: var(--bg-elev);
+            color: var(--text-2);
+            font-size: 0.84rem;
+            font-weight: 700;
+            transition: all 0.2s ease;
+        }
+        .bh-lens-btn:hover { border-color: var(--border-strong); color: var(--text); }
+        .bh-lens-btn.is-active {
+            background: linear-gradient(135deg, #F5D061 0%, #D4AF37 100%);
+            color: #06050A;
+            border-color: #F5D061;
+        }
+        .bh-reading-card {
+            background: var(--bg-elev);
+            border: 1px solid var(--border-strong);
             border-radius: 20px;
+            padding: 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            flex: 1;
+        }
+        .bh-reading-tone {
+            display: inline-flex;
+            width: fit-content;
+            padding: 0.22rem 0.65rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            background: rgba(56, 189, 248, 0.14);
+            color: var(--accent-2);
+            border: 1px solid var(--cyan-border);
+        }
+        .bh-reading-card h4 {
+            font-family: var(--font-serif);
+            font-size: 1.65rem;
+            line-height: 1.12;
+            margin: 0;
+            color: var(--text);
+        }
+        .bh-reading-body {
+            font-size: 0.96rem;
+            line-height: 1.65;
+            color: var(--text-2);
+            margin: 0;
+        }
+        .bh-prompt-box {
+            padding: 0.82rem 1rem;
+            border-radius: 14px;
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid var(--cyan-border);
+            font-size: 0.88rem;
+            font-style: italic;
+            color: var(--text);
+        }
+        .bh-proof-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+        .bh-proof-chip {
+            padding: 0.34rem 0.76rem;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            background: var(--surface-strong);
+            border: 1px solid var(--border);
+            color: var(--accent);
+            transition: border-color 0.2s ease, transform 0.16s ease;
+        }
+        .bh-proof-chip:hover,
+        .bh-proof-chip.is-selected {
+            border-color: var(--accent-2);
+            color: var(--accent-2);
+            transform: translateY(-1px);
+        }
+        .bh-proof-detail {
+            padding: 0.7rem 0.95rem;
+            border-radius: 12px;
+            background: var(--surface-strong);
+            border: 1px solid var(--border);
+            font-size: 0.83rem;
+            color: var(--text-2);
+        }
+
+        /* Side stack: Wu Xing 5-Element Wheel + 3D Tarot Mini-Card */
+        .bh-side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .bh-wx-layout {
+            display: grid;
+            grid-template-columns: 164px minmax(0, 1fr);
+            gap: 1rem;
+            align-items: center;
+        }
+        .bh-wx-wheel { width: 164px; height: 164px; }
+        .bh-wx-node { cursor: pointer; transition: transform 0.2s ease; }
+        .bh-wx-info h4 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+        .bh-wx-info p { margin: 0 0 0.6rem; font-size: 0.88rem; line-height: 1.5; color: var(--text-2); }
+        .bh-wx-meta {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            padding: 0.24rem 0.62rem;
+            border-radius: 999px;
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        /* Interactive 3D Tarot Flip Card */
+        .bh-tarot-stage {
+            perspective: 1100px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .bh-tarot-inner {
+            position: relative;
+            width: 100%;
+            height: 210px;
+            transform-style: preserve-3d;
+            transition: transform 0.72s cubic-bezier(0.34, 1.38, 0.56, 1);
+        }
+        .bh-tarot-stage.is-flipped .bh-tarot-inner { transform: rotateY(180deg); }
+        .bh-tarot-face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 20px;
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 0.45rem;
+            border: 1.5px solid var(--border-strong);
+        }
+        .bh-tarot-back {
+            background:
+                radial-gradient(circle at 50% 42%, rgba(245, 208, 97, 0.22), transparent 62%),
+                linear-gradient(155deg, #171228 0%, #090710 100%);
+            color: #F5D061;
+        }
+        .bh-tarot-front {
+            transform: rotateY(180deg);
+            background:
+                radial-gradient(circle at 50% 18%, rgba(56, 189, 248, 0.18), transparent 58%),
+                linear-gradient(160deg, var(--bg-elev) 0%, var(--surface-solid) 100%);
+            color: var(--text);
+        }
+        .bh-tarot-glyph {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.65rem;
+            border: 1px solid rgba(245, 208, 97, 0.5);
+            background: rgba(245, 208, 97, 0.12);
+        }
+
+        /* ================= 6 REAL PHONE MOCKUP GALLERY ================= */
+        .bh-phones-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.65rem;
+        }
+        .bh-shot-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.9rem;
+            text-decoration: none;
+        }
+        .bh-shot-bezel {
+            width: 100%;
+            max-width: 280px;
+            padding: 8px;
+            border-radius: 34px;
+            background: linear-gradient(145deg, rgba(245, 208, 97, 0.42), rgba(56, 189, 248, 0.18), rgba(255, 255, 255, 0.08));
+            box-shadow: 0 24px 56px -14px rgba(0, 0, 0, 0.72);
+            transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+        }
+        .bh-shot-card:hover .bh-shot-bezel {
+            transform: translateY(-6px);
+            box-shadow: 0 32px 68px -12px rgba(245, 208, 97, 0.24);
+        }
+        .bh-shot-screen {
+            border-radius: 27px;
+            overflow: hidden;
+            background: #06050A;
+            aspect-ratio: 430 / 932;
+        }
+        .bh-shot-screen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+        .bh-shot-caption strong { display: block; text-align: center; font-size: 0.98rem; color: var(--text); }
+        .bh-shot-caption span { display: block; text-align: center; font-size: 0.82rem; color: var(--text-3); }
+
+        /* ================= FEATURE BENTO & PANTHEONS ================= */
+        .bh-bento {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+        .bh-tile {
+            grid-column: span 2;
+            padding: 1.6rem;
+            border-radius: 22px;
             background: var(--surface);
             border: 1px solid var(--border);
             transition: border-color 0.2s ease, transform 0.2s ease;
         }
-        .bh-card:hover { border-color: var(--border-strong); transform: translateY(-3px); }
-        .bh-card .ico { font-size: 1.75rem; margin-bottom: 0.75rem; display: block; }
-        .bh-card h3 { font-size: 1.08rem; margin: 0 0 0.5rem; color: var(--text); }
-        .bh-card p { font-size: 0.92rem; line-height: 1.55; color: var(--text-2); margin: 0; }
-        .bh-gallery {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 1.15rem;
-        }
-        .bh-shot {
-            border-radius: 20px;
-            overflow: hidden;
+        .bh-tile.is-wide { grid-column: span 3; }
+        .bh-tile:hover { border-color: var(--border-strong); transform: translateY(-3px); }
+        .bh-tile .ico { font-size: 1.85rem; display: block; margin-bottom: 0.75rem; }
+        .bh-tile h3 { font-size: 1.14rem; margin: 0 0 0.5rem; color: var(--text); }
+        .bh-tile p { margin: 0; font-size: 0.93rem; line-height: 1.6; color: var(--text-2); }
+
+        .bh-pantheons-wrap {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            border-radius: 22px;
+            background: var(--surface);
             border: 1px solid var(--border);
-            background: #06050A;
         }
-        .bh-shot img { width: 100%; height: auto; display: block; }
         .bh-pantheons {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.65rem;
-            margin-top: 1.2rem;
+            gap: 0.6rem;
+            margin-top: 0.9rem;
         }
         .bh-pill {
-            padding: 0.5rem 0.95rem;
+            padding: 0.48rem 0.95rem;
             border-radius: 999px;
-            background: var(--surface);
+            background: var(--bg-elev);
             border: 1px solid var(--border);
-            font-size: 0.88rem;
+            font-size: 0.87rem;
             font-weight: 600;
             color: var(--text);
         }
+
+        /* ================= FAQ & POLICY ================= */
         .bh-policy-box {
-            padding: 1.6rem;
-            border-radius: 20px;
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(245, 208, 97, 0.06));
-            border: 1px solid rgba(56, 189, 248, 0.35);
+            padding: 1.75rem;
+            border-radius: 22px;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(245, 208, 97, 0.07));
+            border: 1px solid var(--cyan-border);
             display: grid;
-            gap: 0.75rem;
+            gap: 0.8rem;
         }
         .bh-faq { display: grid; gap: 0.85rem; }
         .bh-faq details {
-            border-radius: 16px;
+            border-radius: 18px;
             background: var(--surface);
             border: 1px solid var(--border);
-            padding: 1rem 1.25rem;
+            padding: 1.05rem 1.35rem;
         }
-        .bh-faq summary { cursor: pointer; font-weight: 700; color: var(--text); font-size: 0.98rem; }
-        .bh-faq p { margin: 0.7rem 0 0; color: var(--text-2); font-size: 0.93rem; line-height: 1.55; }
-        .lang-block[hidden] { display: none !important; }
-        @media (max-width: 920px) {
-            .bh-hero-grid { grid-template-columns: 1fr; }
-            .bh-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .bh-features-grid, .bh-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .bh-faq summary { cursor: pointer; font-weight: 700; color: var(--text); font-size: 1rem; }
+        .bh-faq p { margin: 0.72rem 0 0; color: var(--text-2); font-size: 0.94rem; line-height: 1.6; }
+
+        @media (max-width: 960px) {
+            .bh-hero-grid,
+            .bh-playground-grid { grid-template-columns: 1fr; }
+            .bh-fc-1, .bh-fc-2 { display: none; }
+            .bh-phones-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .bh-tile, .bh-tile.is-wide { grid-column: span 3; }
         }
-        @media (max-width: 560px) {
-            .bh-features-grid, .bh-gallery { grid-template-columns: 1fr; }
+        @media (max-width: 600px) {
+            .bh-phones-grid { grid-template-columns: 1fr; }
+            .bh-tile, .bh-tile.is-wide { grid-column: span 6; }
+            .bh-wx-layout { grid-template-columns: 1fr; justify-items: center; text-align: center; }
         }
     </style>
 </head>
 <body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
     <nav class="navbar" aria-label="Ana menü">
         <div class="nav-inner">
             <a href="index.html" class="brand">
@@ -269,16 +689,17 @@
                 <span>Yuzer<span class="acc">Acc</span></span>
             </a>
             <ul class="nav-links">
+                <li><a href="#playground" data-tr="Canlı Önizleme" data-en="Live Preview">Canlı Önizleme</a></li>
+                <li><a href="#screens" data-tr="Ekranlar" data-en="Screens">Ekranlar</a></li>
                 <li><a href="#features" data-tr="Özellikler" data-en="Features">Özellikler</a></li>
-                <li><a href="#gallery" data-tr="Ekran Görüntüleri" data-en="Screenshots">Ekran Görüntüleri</a></li>
                 <li><a href="#faq">FAQ</a></li>
                 <li><a href="burc-hesaplama-privacy.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a></li>
                 <li><a href="index.html#apps" data-tr="Tüm Uygulamalar" data-en="All Apps">Tüm Uygulamalar</a></li>
             </ul>
             <div class="nav-tools">
                 <div class="lang-switch" role="group" aria-label="Dil / Language">
-                    <button type="button" data-bh-lang="tr" aria-pressed="true">TR</button>
-                    <button type="button" data-bh-lang="en" aria-pressed="false">EN</button>
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
                 </div>
                 <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir"></button>
                 <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -287,86 +708,240 @@
     </nav>
 
     <main>
-        <section class="bh-hero">
-            <div class="container">
-                <div class="bh-hero-grid">
-                    <div>
-                        <div class="bh-app-pill">
-                            <img src="assets/burc-hesaplama/icon.png" alt="AI Burç, Tarot & Yaş Hesapla" width="48" height="48">
-                            <div>
-                                <small>v3.0.0 · ANDROID · 20 <span data-tr="DİL" data-en="LANGUAGES">DİL</span></small>
-                                <strong data-tr="AI Burç, Tarot &amp; Yaş Hesapla" data-en="AI Horoscope, Tarot &amp; BaZi">AI Burç, Tarot &amp; Yaş Hesapla</strong>
-                            </div>
-                        </div>
-                        <h1>
-                            <span class="grad-gold" data-tr="Cihaz İçi AI Kahin," data-en="On-Device AI Oracle,">Cihaz İçi AI Kahin,</span><br>
-                            <span data-tr="BaZi, I Ching &amp; 3D Tarot." data-en="BaZi, I Ching &amp; 3D Tarot.">BaZi, I Ching &amp; 3D Tarot.</span>
-                        </h1>
-                        <p class="bh-lead" data-tr="Doğum anınızdan bugüne geçen her dakikayı NASA/JPL astronomi hassasiyetiyle hesaplayın; Çin BaZi Dört Sütun, 64 heksagramlı I Ching, 7 kadim panteon ve %100 gizli cihaz içi Qwen3 AI senteziyle kendinizi keşfedin. Hesap açma zorunluluğu yok." data-en="Track every minute since birth with NASA/JPL precision, then explore Chinese BaZi Four Pillars, 64-hexagram I Ching, 7 ancient pantheons, and a 100% private on-device Qwen3 AI oracle. Zero account required.">
-                            Doğum anınızdan bugüne geçen her dakikayı NASA/JPL astronomi hassasiyetiyle hesaplayın; Çin BaZi Dört Sütun, 64 heksagramlı I Ching, 7 kadim panteon ve %100 gizli cihaz içi Qwen3 AI senteziyle kendinizi keşfedin. Hesap açma zorunluluğu yok.
-                        </p>
-                        <div class="btn-row">
-                            <a class="bh-play-btn" href="https://play.google.com/store/apps/details?id=com.yuzeracc.burcyashesaplamaapp" target="_blank" rel="noopener">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
-                                <span data-tr="Google Play'de İndir" data-en="Get it on Google Play">Google Play'de İndir</span>
-                            </a>
-                            <a class="btn btn-ghost" href="burc-hesaplama-privacy.html" data-tr="Gizlilik &amp; AI Politikası" data-en="Privacy &amp; AI Policy">Gizlilik &amp; AI Politikası</a>
-                        </div>
-                        <div class="bh-stats">
-                            <div class="bh-stat"><strong>Qwen3 AI</strong><span data-tr="Cihaz içi &amp; çevrimdışı" data-en="On-device &amp; offline">Cihaz içi &amp; çevrimdışı</span></div>
-                            <div class="bh-stat"><strong>64</strong><span data-tr="I Ching heksagram" data-en="I Ching hexagrams">I Ching heksagram</span></div>
-                            <div class="bh-stat"><strong>7</strong><span data-tr="Kadim panteon" data-en="Ancient pantheons">Kadim panteon</span></div>
-                            <div class="bh-stat"><strong>20</strong><span data-tr="Yerel dil + RTL" data-en="Locales + RTL">Yerel dil + RTL</span></div>
+        <!-- ================= HERO ================= -->
+        <section class="bh-hero" id="top">
+            <div class="bh-starfield" aria-hidden="true"></div>
+            <!-- Animated SVG 12-Zodiac & 5-Element Astrolabe Ring -->
+            <svg class="bh-astrolabe-bg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="300" cy="300" r="286" stroke="#F5D061" stroke-width="1.2" stroke-dasharray="6 10"/>
+                <circle cx="300" cy="300" r="248" stroke="#38BDF8" stroke-width="1"/>
+                <circle cx="300" cy="300" r="200" stroke="#F5D061" stroke-opacity="0.65" stroke-width="1"/>
+                <polygon points="300,32 542,208 450,492 150,492 58,208" stroke="#F5D061" stroke-opacity="0.45" stroke-width="1" fill="none"/>
+                <polygon points="300,568 58,392 150,108 450,108 542,392" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1" fill="none"/>
+                <circle cx="300" cy="300" r="76" stroke="#F5D061" stroke-width="1.4" stroke-dasharray="3 6"/>
+                <circle cx="300" cy="14" r="5" fill="#F5D061"/>
+                <circle cx="586" cy="300" r="4" fill="#38BDF8"/>
+                <circle cx="300" cy="586" r="5" fill="#F5D061"/>
+                <circle cx="14" cy="300" r="4" fill="#38BDF8"/>
+            </svg>
+
+            <div class="container bh-hero-grid">
+                <div>
+                    <div class="bh-app-pill">
+                        <img src="assets/burc-hesaplama/icon.png" alt="Yapay Zekâ Burç, Tarot & Yaş" width="50" height="50">
+                        <div>
+                            <small data-tr="v3.0.0 · ANDROID · 20 DİL" data-en="v3.0.0 · ANDROID · 20 LANGUAGES">v3.0.0 · ANDROID · 20 DİL</small>
+                            <strong data-tr="Yapay Zekâ Burç, Tarot &amp; Yaş" data-en="AI Horoscope, Tarot &amp; BaZi">Yapay Zekâ Burç, Tarot &amp; Yaş</strong>
                         </div>
                     </div>
-                    <div>
-                        <img id="hero-fg" class="bh-feature-art" src="assets/burc-hesaplama/feature-graphic-tr.png" alt="AI Burç, Tarot & Yaş Hesapla v3.0.0 Feature Graphic" width="1024" height="500">
+                    <h1>
+                        <span class="grad-gold" data-tr="Dahili Yapay Zekâ Kahin," data-en="Built-In AI Oracle,">Dahili Yapay Zekâ Kahin,</span><br>
+                        <span data-tr="BaZi, I Ching &amp; 3D Tarot." data-en="BaZi, I Ching &amp; 3D Tarot.">BaZi, I Ching &amp; 3D Tarot.</span>
+                    </h1>
+                    <p class="bh-lead" data-tr="Ek kurulum ve hesap gerekmeden doğrudan uygulamanın içinde çalışan Yapay Zekâ ile doğum haritanızı, Çin BaZi dört sütununuzu, 64 heksagramlı I Ching atışınızı, 7 kadim panteonunuzu ve tam yaşınızı tek dokunuşla keşfedin." data-en="Built right into the app with zero extra setup or account required: explore your birth chart, Chinese BaZi Four Pillars, 64-hexagram I Ching cast, 7 ancient pantheons, 3D Tarot, and exact age down to the minute.">
+                        Ek kurulum ve hesap gerekmeden doğrudan uygulamanın içinde çalışan Yapay Zekâ ile doğum haritanızı, Çin BaZi dört sütununuzu, 64 heksagramlı I Ching atışınızı, 7 kadim panteonunuzu ve tam yaşınızı tek dokunuşla keşfedin.
+                    </p>
+                    <div class="btn-row">
+                        <a class="bh-play-btn" href="https://play.google.com/store/apps/details?id=com.yuzeracc.burcyashesaplamaapp" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span data-tr="Google Play'de İndir" data-en="Get it on Google Play">Google Play'de İndir</span>
+                        </a>
+                        <a class="btn btn-ghost" href="#playground" data-tr="Canlı Önizlemeyi Dene" data-en="Try Live Preview">Canlı Önizlemeyi Dene</a>
+                    </div>
+                    <div class="bh-trust-strip">
+                        <span class="bh-trust-chip" data-tr="20 Dil · RTL Destekli" data-en="20 Languages · RTL">20 Dil · RTL Destekli</span>
+                        <span class="bh-trust-chip" data-tr="Dahili Yapay Zekâ" data-en="Built-In AI">Dahili Yapay Zekâ</span>
+                        <span class="bh-trust-chip" data-tr="7 Kadim Panteon" data-en="7 Ancient Pantheons">7 Kadim Panteon</span>
+                        <span class="bh-trust-chip" data-tr="64 I Ching Heksagram" data-en="64 I Ching Hexagrams">64 I Ching Heksagram</span>
+                        <span class="bh-trust-chip" data-tr="3D Tarot" data-en="3D Tarot">3D Tarot</span>
+                    </div>
+                </div>
+
+                <div class="bh-hero-visual">
+                    <div class="bh-float-chip bh-fc-1">
+                        <span style="font-size:1.35rem">✨</span>
+                        <div>
+                            <strong data-tr="Dahili Yapay Zekâ" data-en="Built-In AI Oracle">Dahili Yapay Zekâ</strong>
+                            <span data-tr="Ek kurulum &amp; hesap yok" data-en="No extra setup or account">Ek kurulum &amp; hesap yok</span>
+                        </div>
+                    </div>
+                    <div class="bh-phone-frame">
+                        <div class="bh-phone-inner">
+                            <img src="assets/burc-hesaplama/screens/01.png" alt="Yapay Zekâ Burç, Tarot & Yaş ana ekranı" loading="eager">
+                        </div>
+                    </div>
+                    <div class="bh-float-chip bh-fc-2">
+                        <span style="font-size:1.35rem">䷯</span>
+                        <div>
+                            <strong data-tr="BaZi · I Ching · 7 Panteon" data-en="BaZi · I Ching · 7 Pantheons">BaZi · I Ching · 7 Panteon</strong>
+                            <span data-tr="Verileriniz telefonunuzda kalır" data-en="Birth data stays on your phone">Verileriniz telefonunuzda kalır</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="section" id="features">
+        <!-- ================= INTERACTIVE PLAYGROUND ================= -->
+        <section class="section" id="playground">
             <div class="container">
                 <div class="section-head">
-                    <span class="eyebrow"><span class="dot"></span><span data-tr="v3.0.0 Yenilikleri" data-en="What's New in v3.0.0">v3.0.0 Yenilikleri</span></span>
-                    <h2 class="h-1" data-tr="Doğu-Batı bilgeliği, <span class='grad-gold'>cihaz içi AI</span> ile bir arada." data-en="East-West wisdom unified with <span class='grad-gold'>on-device AI</span>.">Doğu-Batı bilgeliği, <span class="grad-gold">cihaz içi AI</span> ile bir arada.</h2>
+                    <span class="eyebrow"><span class="dot"></span><span data-tr="Canlı Yapay Zekâ &amp; Kozmik Önizleme" data-en="Live AI &amp; Cosmic Preview">Canlı Yapay Zekâ &amp; Kozmik Önizleme</span></span>
+                    <h2 class="h-1" data-tr="Uygulamanın ruhunu <span class='grad-gold'>burada deneyimle</span>." data-en="Feel the cosmic sanctuary <span class='grad-gold'>right here</span>.">Uygulamanın ruhunu <span class="grad-gold">burada deneyimle</span>.</h2>
+                    <p class="lead" style="margin-top:0.85rem" data-tr="4 farklı Yapay Zekâ merceğini değiştir, kanıt etiketlerine tıkla, 5 element çarkını keşfet ve 3D Tarot kartını çevir." data-en="Switch between the 4 AI lenses, tap evidence chips, explore the 5-element Wu Xing wheel, and flip the 3D Tarot card.">4 farklı Yapay Zekâ merceğini değiştir, kanıt etiketlerine tıkla, 5 element çarkını keşfet ve 3D Tarot kartını çevir.</p>
                 </div>
-                <div class="bh-features-grid">
-                    <div class="bh-card">
-                        <span class="ico">🧠</span>
-                        <h3 data-tr="Cihaz İçi AI Mistik Kahin" data-en="On-Device AI Mystic Oracle">Cihaz İçi AI Mistik Kahin</h3>
-                        <p data-tr="İndirilebilir Qwen3 yerel AI modeliyle (351 MB / 964 MB) tamamen internetsiz çalışır ya da anlık yerel sentez motorunu kullanır. Doğum verileriniz telefonunuzdan çıkmaz." data-en="Runs offline via downloadable Qwen3 local GGUF models (351 MB / 964 MB) or instant local synthesis. Your birth data never leaves your phone.">İndirilebilir Qwen3 yerel AI modeliyle (351 MB / 964 MB) tamamen internetsiz çalışır ya da anlık yerel sentez motorunu kullanır. Doğum verileriniz telefonunuzdan çıkmaz.</p>
+
+                <div class="bh-playground-grid">
+                    <!-- 4-Lens Interactive Oracle -->
+                    <div class="bh-panel">
+                        <div class="bh-panel-head">
+                            <h3 data-tr="Yapay Zekâ Mistik Kahin" data-en="AI Mystic Oracle">Yapay Zekâ Mistik Kahin</h3>
+                            <span class="bh-badge-live" data-tr="Örnek Okuma · 4 Mercek" data-en="Sample Reading · 4 Lenses">Örnek Okuma · 4 Mercek</span>
+                        </div>
+                        <div class="bh-lens-row" role="tablist" aria-label="Kozmik Mercekler">
+                            <button type="button" class="bh-lens-btn is-active" data-lens="daily_synthesis" role="tab" aria-selected="true" data-tr="Günlük Sentez" data-en="Daily Synthesis">Günlük Sentez</button>
+                            <button type="button" class="bh-lens-btn" data-lens="pantheon_bazi" role="tab" aria-selected="false" data-tr="Panteon &amp; BaZi" data-en="Pantheon &amp; BaZi">Panteon &amp; BaZi</button>
+                            <button type="button" class="bh-lens-btn" data-lens="tarot_iching" role="tab" aria-selected="false" data-tr="Tarot &amp; I Ching" data-en="Tarot &amp; I Ching">Tarot &amp; I Ching</button>
+                            <button type="button" class="bh-lens-btn" data-lens="love_career" role="tab" aria-selected="false" data-tr="Aşk &amp; Kariyer" data-en="Love &amp; Career">Aşk &amp; Kariyer</button>
+                        </div>
+
+                        <div class="bh-reading-card">
+                            <span class="bh-reading-tone" id="bhToneTag">NETLİK</span>
+                            <h4 id="bhReadHeadline">Sakin odakla bugünün ritmini kendin kur</h4>
+                            <p class="bh-reading-body" id="bhReadBody"></p>
+                            <div class="bh-prompt-box" id="bhReadPrompt"></div>
+                            <div class="bh-proof-row" id="bhProofRow"></div>
+                            <div class="bh-proof-detail" id="bhProofDetail"></div>
+                        </div>
                     </div>
-                    <div class="bh-card">
+
+                    <!-- Side Column: Wu Xing Wheel + 3D Tarot Mini-Card -->
+                    <div class="bh-side-stack">
+                        <!-- 5 Elements Wu Xing Interactive Wheel -->
+                        <div class="bh-panel">
+                            <div class="bh-panel-head">
+                                <h3 data-tr="Wu Xing · 5 Element Çarkı" data-en="Wu Xing · 5 Elements Wheel">Wu Xing · 5 Element Çarkı</h3>
+                                <span class="bh-badge-live" data-tr="Dokun &amp; İncele" data-en="Tap to Explore">Dokun &amp; İncele</span>
+                            </div>
+                            <div class="bh-wx-layout">
+                                <svg class="bh-wx-wheel" viewBox="0 0 180 180" id="wxWheel" aria-label="5 Element Wheel">
+                                    <circle cx="90" cy="90" r="66" fill="none" stroke="rgba(245,208,97,0.28)" stroke-width="1.2" stroke-dasharray="4 5"/>
+                                    <polygon points="90,24 152,69 128,143 52,143 28,69" fill="none" stroke="rgba(56,189,248,0.28)" stroke-width="1"/>
+                                    <g class="bh-wx-node" data-wx="wood"><circle cx="90" cy="24" r="20" fill="rgba(52,211,153,0.18)" stroke="#34D399" stroke-width="2"/><text x="90" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#34D399">木</text></g>
+                                    <g class="bh-wx-node" data-wx="fire"><circle cx="152" cy="69" r="20" fill="rgba(251,113,133,0.18)" stroke="#FB7185" stroke-width="2"/><text x="152" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#FB7185">火</text></g>
+                                    <g class="bh-wx-node" data-wx="earth"><circle cx="128" cy="143" r="20" fill="rgba(251,191,36,0.18)" stroke="#FBBF24" stroke-width="2"/><text x="128" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#FBBF24">土</text></g>
+                                    <g class="bh-wx-node" data-wx="metal"><circle cx="52" cy="143" r="20" fill="rgba(226,232,240,0.16)" stroke="#E2E8F0" stroke-width="2"/><text x="52" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#E2E8F0">金</text></g>
+                                    <g class="bh-wx-node" data-wx="water"><circle cx="28" cy="69" r="20" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="2"/><text x="28" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#38BDF8">水</text></g>
+                                    <text x="90" y="95" text-anchor="middle" font-size="11" font-weight="700" fill="#F5D061">五行</text>
+                                </svg>
+                                <div class="bh-wx-info">
+                                    <h4 id="wxName" style="color:#34D399">Ahşap (Wood) · 木</h4>
+                                    <p id="wxDesc"></p>
+                                    <span class="bh-wx-meta" id="wxMeta"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Click-to-Flip 3D Tarot Card -->
+                        <div class="bh-panel">
+                            <div class="bh-panel-head">
+                                <h3 data-tr="3D Tarot Kartını Çevir" data-en="Flip the 3D Tarot Card">3D Tarot Kartını Çevir</h3>
+                                <span class="bh-badge-live" data-tr="Tıkla &amp; Çevir" data-en="Click to Flip">Tıkla &amp; Çevir</span>
+                            </div>
+                            <div class="bh-tarot-stage" id="bhTarotCard" role="button" tabindex="0" aria-pressed="false" aria-label="Tarot kartını çevir">
+                                <div class="bh-tarot-inner">
+                                    <div class="bh-tarot-face bh-tarot-back">
+                                        <div class="bh-tarot-glyph">✦</div>
+                                        <strong style="font-family:var(--font-serif);font-size:1.35rem;letter-spacing:0.06em" data-tr="BÜYÜK ARKANA · XVII" data-en="MAJOR ARCANA · XVII">BÜYÜK ARKANA · XVII</strong>
+                                        <span style="font-size:0.8rem;color:#D8D4CA" data-tr="Kartı açmak için dokun" data-en="Tap to reveal the card">Kartı açmak için dokun</span>
+                                    </div>
+                                    <div class="bh-tarot-face bh-tarot-front">
+                                        <div class="bh-tarot-glyph" style="border-color:rgba(56,189,248,0.55);background:rgba(56,189,248,0.14)">⭐</div>
+                                        <strong style="font-family:var(--font-serif);font-size:1.45rem" data-tr="Yıldız (The Star)" data-en="The Star">Yıldız (The Star)</strong>
+                                        <p style="margin:0;font-size:0.85rem;color:var(--text-2);line-height:1.45" data-tr="Berraklık, yenilenme ve sakin umut. Gürültüyü azaltıp kalıcı olan niyetine odaklanma günü." data-en="Clarity, renewal, and calm hope. Quiet the noise and nurture one lasting intention.">Berraklık, yenilenme ve sakin umut. Gürültüyü azaltıp kalıcı olan niyetine odaklanma günü.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 6 REAL APP SCREENS SHOWCASE ================= -->
+        <section class="section" id="screens" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-tr="Uygulama Ekranları" data-en="Inside the App">Uygulama Ekranları</span></span>
+                    <h2 class="h-1" data-tr="Obsidian &amp; Altın <span class='grad-gold'>6 gerçek ekran</span>." data-en="Obsidian &amp; Gold <span class='grad-gold'>6 real screens</span>.">Obsidian &amp; Altın <span class="grad-gold">6 gerçek ekran</span>.</h2>
+                </div>
+
+                <div class="bh-phones-grid">
+                    <a class="bh-shot-card" href="assets/burc-hesaplama/screens/01.png" data-lightbox="assets/burc-hesaplama/screens/01.png" data-group="screens" aria-label="Yapay Zekâ Kahin ekranı">
+                        <div class="bh-shot-bezel"><div class="bh-shot-screen"><img src="assets/burc-hesaplama/screens/01.png" alt="Yapay Zekâ Kahin Ana Ekran" loading="lazy"></div></div>
+                        <div class="bh-shot-caption"><strong data-tr="1. Yapay Zekâ Kahin" data-en="1. AI Mystic Oracle">1. Yapay Zekâ Kahin</strong><span data-tr="4 mercek, kanıt etiketleri &amp; seri" data-en="4 lenses, proof badges &amp; streak">4 mercek, kanıt etiketleri &amp; seri</span></div>
+                    </a>
+                    <a class="bh-shot-card" href="assets/burc-hesaplama/screens/02.png" data-lightbox="assets/burc-hesaplama/screens/02.png" data-group="screens" aria-label="Doğum haritası ve yaş ekranı">
+                        <div class="bh-shot-bezel"><div class="bh-shot-screen"><img src="assets/burc-hesaplama/screens/02.png" alt="Doğum Haritası ve Yaş Matrisi" loading="lazy"></div></div>
+                        <div class="bh-shot-caption"><strong data-tr="2. Burç &amp; Yaş Matrisi" data-en="2. Natal &amp; Exact Age">2. Burç &amp; Yaş Matrisi</strong><span data-tr="Güneş, Ay, Yükselen &amp; BaZi" data-en="Sun, Moon, Rising &amp; BaZi">Güneş, Ay, Yükselen &amp; BaZi</span></div>
+                    </a>
+                    <a class="bh-shot-card" href="assets/burc-hesaplama/screens/03.png" data-lightbox="assets/burc-hesaplama/screens/03.png" data-group="screens" aria-label="Aşk ve BaZi sinastri ekranı">
+                        <div class="bh-shot-bezel"><div class="bh-shot-screen"><img src="assets/burc-hesaplama/screens/03.png" alt="Aşk ve BaZi Sinastri Uyumu" loading="lazy"></div></div>
+                        <div class="bh-shot-caption"><strong data-tr="3. Aşk &amp; BaZi Sinastri" data-en="3. Love &amp; BaZi Match">3. Aşk &amp; BaZi Sinastri</strong><span data-tr="Çift kadran &amp; element uyumu" data-en="Dual dial &amp; element harmony">Çift kadran &amp; element uyumu</span></div>
+                    </a>
+                    <a class="bh-shot-card" href="assets/burc-hesaplama/screens/04.png" data-lightbox="assets/burc-hesaplama/screens/04.png" data-group="screens" aria-label="3D Tarot ekranı">
+                        <div class="bh-shot-bezel"><div class="bh-shot-screen"><img src="assets/burc-hesaplama/screens/04.png" alt="3D İnteraktif Tarot" loading="lazy"></div></div>
+                        <div class="bh-shot-caption"><strong data-tr="4. 3D Tarot Altarı" data-en="4. 3D Tarot Altar">4. 3D Tarot Altarı</strong><span data-tr="78 kart &amp; dokunsal çevirme" data-en="78 cards &amp; haptic flip">78 kart &amp; dokunsal çevirme</span></div>
+                    </a>
+                    <a class="bh-shot-card" href="assets/burc-hesaplama/screens/05.png" data-lightbox="assets/burc-hesaplama/screens/05.png" data-group="screens" aria-label="64 Heksagram I Ching ekranı">
+                        <div class="bh-shot-bezel"><div class="bh-shot-screen"><img src="assets/burc-hesaplama/screens/05.png" alt="64 Heksagram I Ching" loading="lazy"></div></div>
+                        <div class="bh-shot-caption"><strong data-tr="5. 64 Heksagram I Ching" data-en="5. 64-Hexagram I Ching">5. 64 Heksagram I Ching</strong><span data-tr="Sikke atışı &amp; dönüşüm çizgisi" data-en="Coin cast &amp; changing lines">Sikke atışı &amp; dönüşüm çizgisi</span></div>
+                    </a>
+                    <a class="bh-shot-card" href="assets/burc-hesaplama/screens/06.png" data-lightbox="assets/burc-hesaplama/screens/06.png" data-group="screens" aria-label="9:16 Hikâye Kartı ekranı">
+                        <div class="bh-shot-bezel"><div class="bh-shot-screen"><img src="assets/burc-hesaplama/screens/06.png" alt="9:16 Paylaşım Kartı" loading="lazy"></div></div>
+                        <div class="bh-shot-caption"><strong data-tr="6. 9:16 Hikâye Kartı" data-en="6. 9:16 Story Card">6. 9:16 Hikâye Kartı</strong><span data-tr="Instagram &amp; WhatsApp hazır" data-en="Ready for Stories &amp; Reels">Instagram &amp; WhatsApp hazır</span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURE PILLARS BENTO ================= -->
+        <section class="section" id="features" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-tr="Özellik Mimarisi" data-en="Feature Pillars">Özellik Mimarisi</span></span>
+                    <h2 class="h-1" data-tr="Her gün açmak isteyeceğin <span class='grad-gold'>kozmik araçlar</span>." data-en="Cosmic tools crafted for <span class='grad-gold'>daily reflection</span>.">Her gün açmak isteyeceğin <span class="grad-gold">kozmik araçlar</span>.</h2>
+                </div>
+
+                <div class="bh-bento">
+                    <div class="bh-tile is-wide">
+                        <span class="ico">✨</span>
+                        <h3 data-tr="Dahili Yapay Zekâ Kahin (Ek Kurulum Yok)" data-en="Built-In AI Oracle (Zero Setup)">Dahili Yapay Zekâ Kahin (Ek Kurulum Yok)</h3>
+                        <p data-tr="Doğrudan uygulamanın içine gömülü Yapay Zekâ; doğum haritanızı, tarot kartınızı, BaZi yapınızı ve I Ching heksagramınızı tek bir akıcı yorumda birleştirir. Hesap açma veya ekstra dosya kurma zorunluluğu yoktur." data-en="Embedded directly inside the app, the AI blends your birth chart, Tarot draw, BaZi pillars, and I Ching hexagram into one grounded reflection — no account and no external downloads required.">Doğrudan uygulamanın içine gömülü Yapay Zekâ; doğum haritanızı, tarot kartınızı, BaZi yapınızı ve I Ching heksagramınızı tek bir akıcı yorumda birleştirir. Hesap açma veya ekstra dosya kurma zorunluluğu yoktur.</p>
+                    </div>
+                    <div class="bh-tile is-wide">
                         <span class="ico">☯️</span>
-                        <h3 data-tr="Çin BaZi &amp; Wu Xing 5 Element" data-en="Chinese BaZi &amp; Wu Xing">Çin BaZi &amp; Wu Xing 5 Element</h3>
-                        <p data-tr="LiChun güneş yılı sınırına duyarlı Yıl, Ay, Gün ve Saat sütunları, Gün Efendisi (Day Master) ve Ahşap-Ateş-Toprak-Metal-Su element dengesi." data-en="Four Pillars of Destiny with LiChun solar boundary, Day Master trait synthesis, and balanced Wood/Fire/Earth/Metal/Water distributions.">LiChun güneş yılı sınırına duyarlı Yıl, Ay, Gün ve Saat sütunları, Gün Efendisi (Day Master) ve Ahşap-Ateş-Toprak-Metal-Su element dengesi.</p>
+                        <h3 data-tr="Çin BaZi &amp; 64 Heksagram I Ching" data-en="Chinese BaZi &amp; 64-Hexagram I Ching">Çin BaZi &amp; 64 Heksagram I Ching</h3>
+                        <p data-tr="LiChun güneş yılı sınırına duyarlı Dört Sütun, Wu Xing 5 Element dengesi ve Kral Wen sırasındaki 64 tam heksagramlı sikke atış ritüeliyle Doğu bilgeliği elinizin altında." data-en="Four Pillars of Destiny with LiChun solar boundary, Wu Xing 5-element balance bars, and the complete canonical 64-hexagram I Ching coin-casting ritual.">LiChun güneş yılı sınırına duyarlı Dört Sütun, Wu Xing 5 Element dengesi ve Kral Wen sırasındaki 64 tam heksagramlı sikke atış ritüeliyle Doğu bilgeliği elinizin altında.</p>
                     </div>
-                    <div class="bh-card">
-                        <span class="ico">🪙</span>
-                        <h3 data-tr="64 Heksagram I Ching" data-en="64-Hexagram I Ching">64 Heksagram I Ching</h3>
-                        <p data-tr="Kral Wen sırasına göre 64 tam heksagram (䷀–䷿), üç sikke atış ritüeli, dönüşen çizgiler ve birincil-dönüşüm heksagram yorumu." data-en="Complete canonical King Wen 64 hexagrams (䷀–䷿), interactive 3-coin toss ritual, changing lines, and primary-to-relating readings.">Kral Wen sırasına göre 64 tam heksagram (䷀–䷿), üç sikke atış ritüeli, dönüşen çizgiler ve birincil-dönüşüm heksagram yorumu.</p>
-                    </div>
-                    <div class="bh-card">
+                    <div class="bh-tile">
                         <span class="ico">🃏</span>
-                        <h3 data-tr="3D İnteraktif 78 Kart Tarot" data-en="3D Interactive 78-Card Tarot">3D İnteraktif 78 Kart Tarot</h3>
-                        <p data-tr="Haptik titreşimli 3D kart çevirme animasyonu, Büyük &amp; Küçük Arkana düz/ters yorumlama ve Tarot + I Ching derin AI sentezi." data-en="Tactile haptic 3D card flip animation, full Major &amp; Minor Arcana upright/reversed readings, and deep Tarot + I Ching AI synthesis.">Haptik titreşimli 3D kart çevirme animasyonu, Büyük &amp; Küçük Arkana düz/ters yorumlama ve Tarot + I Ching derin AI sentezi.</p>
+                        <h3 data-tr="3D Tarot &amp; Günlük Ritüel" data-en="3D Tarot &amp; Daily Rituals">3D Tarot &amp; Günlük Ritüel</h3>
+                        <p data-tr="78 kartlık deste, dokunsal 3D dönüş, isteğe bağlı sabah/öğle/akşam hatırlatıcıları ve günlük giriş serisi." data-en="Full 78-card deck, tactile 3D flip animation, optional daily reminders, and Lunar Streak tracking.">78 kartlık deste, dokunsal 3D dönüş, isteğe bağlı sabah/öğle/akşam hatırlatıcıları ve günlük giriş serisi.</p>
                     </div>
-                    <div class="bh-card">
+                    <div class="bh-tile">
                         <span class="ico">🛰️</span>
-                        <h3 data-tr="NASA/JPL Efemeris &amp; Yaş Matrisi" data-en="NASA/JPL Ephemeris &amp; Exact Age">NASA/JPL Efemeris &amp; Yaş Matrisi</h3>
-                        <p data-tr="astronomy-engine tabanlı Güneş, Ay ve Yükselen burç hesabı, gün/saat/dakika yaşam sayacı, canlı Ay evreleri ve Babil gezegen saatleri." data-en="astronomy-engine Sun, Moon, and Rising signs, live lifetime counter, next birthday countdown, Moon phases, and planetary hours.">astronomy-engine tabanlı Güneş, Ay ve Yükselen burç hesabı, gün/saat/dakika yaşam sayacı, canlı Ay evreleri ve Babil gezegen saatleri.</p>
+                        <h3 data-tr="Hassas Burç &amp; Yaş Sayacı" data-en="Exact Age &amp; Ephemeris">Hassas Burç &amp; Yaş Sayacı</h3>
+                        <p data-tr="NASA/JPL standartlı Güneş, Ay ve Yükselen hesabı; yaşadığınız gün, saat ve dakika sayacı." data-en="NASA/JPL-grade Sun, Moon, and Rising sign math plus your live days, hours, and minutes lived.">NASA/JPL standartlı Güneş, Ay ve Yükselen hesabı; yaşadığınız gün, saat ve dakika sayacı.</p>
                     </div>
-                    <div class="bh-card">
-                        <span class="ico">🔔</span>
-                        <h3 data-tr="Günlük Ritüel &amp; Ay Serisi" data-en="Daily Rituals &amp; Lunar Streak">Günlük Ritüel &amp; Ay Serisi</h3>
-                        <p data-tr="İsteğe bağlı Sabah (08:30), Öğle (12:30) ve Akşam (20:30) hatırlatıcıları, Ay serisi takibi ve 9:16 Obsidian &amp; Altın paylaşım kartları." data-en="Optional Morning (08:30), Noon (12:30), and Evening (20:30) reminders, Lunar Streak tracking, and Obsidian &amp; Gold 9:16 story cards.">İsteğe bağlı Sabah (08:30), Öğle (12:30) ve Akşam (20:30) hatırlatıcıları, Ay serisi takibi ve 9:16 Obsidian &amp; Altın paylaşım kartları.</p>
+                    <div class="bh-tile">
+                        <span class="ico">📸</span>
+                        <h3 data-tr="9:16 Hikâye Kartları" data-en="9:16 Story Cards">9:16 Hikâye Kartları</h3>
+                        <p data-tr="Obsidian &amp; Altın tasarımlı kartları tek dokunuşla Instagram Stories, TikTok ve WhatsApp'ta paylaşın." data-en="Export Obsidian &amp; Gold editorial story cards optimized for Instagram Stories, TikTok, and WhatsApp.">Obsidian &amp; Altın tasarımlı kartları tek dokunuşla Instagram Stories, TikTok ve WhatsApp'ta paylaşın.</p>
                     </div>
                 </div>
 
-                <div style="margin-top:2rem">
-                    <h3 style="margin:0 0 0.6rem;font-size:1.05rem;color:var(--accent)" data-tr="7 Kadim Uygarlık Panteonu" data-en="7 Ancient Civilizational Pantheons">7 Kadim Uygarlık Panteonu</h3>
+                <div class="bh-pantheons-wrap">
+                    <strong style="color:var(--accent);font-size:1rem" data-tr="7 Kadim Uygarlık Panteonu Tek Ekranda" data-en="7 Ancient Civilizational Pantheons Unified">7 Kadim Uygarlık Panteonu Tek Ekranda</strong>
                     <div class="bh-pantheons">
                         <span class="bh-pill">🐺 Türk Tengri Kut</span>
                         <span class="bh-pill">🪷 Vedik Nakshatra (Jyotish)</span>
@@ -380,43 +955,20 @@
             </div>
         </section>
 
-        <section class="section" id="gallery" style="padding-top:0">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow"><span class="dot"></span><span data-tr="Mağaza Görselleri" data-en="Showcase">Mağaza Görselleri</span></span>
-                    <h2 class="h-1" data-tr="Obsidian &amp; Altın <span class='grad-gold'>arayüz deneyimi</span>." data-en="Obsidian &amp; Gold <span class='grad-gold'>celestial interface</span>.">Obsidian &amp; Altın <span class="grad-gold">arayüz deneyimi</span>.</h2>
-                </div>
-                <div class="bh-gallery" id="gallery-tr">
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/01_ai_oracle_tr.png" alt="AI Mistik Kahin" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/02_natal_ephemeris_tr.png" alt="Burç ve Yaş Matrisi" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/03_synastry_bazi_tr.png" alt="Aşk ve BaZi Sinastri" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/04_tarot_3d_tr.png" alt="3D İnteraktif Tarot" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/05_iching_pantheons_tr.png" alt="I Ching ve 7 Panteon" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/06_share_story_tr.png" alt="9:16 Hikaye Kartı" loading="lazy"></div>
-                </div>
-                <div class="bh-gallery lang-block" id="gallery-en" hidden>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/01_ai_oracle_en.png" alt="AI Mystic Oracle" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/02_natal_ephemeris_en.png" alt="Chart and Exact Age" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/03_synastry_bazi_en.png" alt="Love and BaZi Synastry" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/04_tarot_3d_en.png" alt="3D Haptic Tarot" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/05_iching_pantheons_en.png" alt="I Ching and 7 Pantheons" loading="lazy"></div>
-                    <div class="bh-shot"><img src="assets/burc-hesaplama/screens/06_share_story_en.png" alt="9:16 Viral Story Cards" loading="lazy"></div>
-                </div>
-            </div>
-        </section>
-
+        <!-- ================= PRIVACY NOTICE ================= -->
         <section class="section" style="padding-top:0">
             <div class="container">
                 <div class="bh-policy-box">
-                    <strong style="color:var(--accent-2);font-size:1.05rem" data-tr="🔒 Gizlilik &amp; Şeffaf AI Bildirimi" data-en="🔒 Privacy &amp; Transparent AI Notice">🔒 Gizlilik &amp; Şeffaf AI Bildirimi</strong>
-                    <p style="margin:0;color:var(--text-2);line-height:1.6;font-size:0.95rem" data-tr="Doğum tarihiniz, saatiniz ve konum verileriniz yalnızca cihazınızda işlenir ve saklanır; hesap açmanız gerekmez. Uygulamadaki AI, astroloji, tarot, BaZi ve I Ching yorumları yalnızca kişisel farkındalık, yansıma ve eğlence amaçlıdır — tıbbi, hukuki, finansal tavsiye veya kesin gelecek garantisi değildir. Ücretsiz sürüm Google AdMob reklamları ile desteklenir." data-en="Your birth date, time, and location stay strictly on your device with no account required. All AI, astrology, tarot, BaZi, and I Ching outputs are for self-reflection and entertainment only — NOT medical, legal, financial, or guaranteed destiny advice. The free app is supported by Google AdMob ads.">
-                        Doğum tarihiniz, saatiniz ve konum verileriniz yalnızca cihazınızda işlenir ve saklanır; hesap açmanız gerekmez. Uygulamadaki AI, astroloji, tarot, BaZi ve I Ching yorumları yalnızca kişisel farkındalık, yansıma ve eğlence amaçlıdır — tıbbi, hukuki, finansal tavsiye veya kesin gelecek garantisi değildir. Ücretsiz sürüm Google AdMob reklamları ile desteklenir.
+                    <strong style="color:var(--accent-2);font-size:1.08rem" data-tr="🔒 Gizlilik &amp; Şeffaf Yapay Zekâ Bildirimi" data-en="🔒 Privacy &amp; Transparent AI Notice">🔒 Gizlilik &amp; Şeffaf Yapay Zekâ Bildirimi</strong>
+                    <p style="margin:0;color:var(--text-2);line-height:1.65;font-size:0.95rem" data-tr="Doğum tarihiniz, saatiniz ve konum verileriniz yalnızca kendi telefonunuzda saklanır; hesap açmanız gerekmez. Uygulamadaki Yapay Zekâ, astroloji, tarot, BaZi ve I Ching yorumları yalnızca kişisel farkındalık, yansıma ve eğlence amaçlıdır — tıbbi, hukuki, finansal tavsiye veya kesin gelecek garantisi değildir. Ücretsiz sürüm Google AdMob reklamları ile desteklenir." data-en="Your birth date, time, and location stay strictly on your phone with no account required. All AI, astrology, tarot, BaZi, and I Ching outputs are for self-reflection and entertainment only — NOT medical, legal, financial, or guaranteed future advice. The free app is supported by Google AdMob ads.">
+                        Doğum tarihiniz, saatiniz ve konum verileriniz yalnızca kendi telefonunuzda saklanır; hesap açmanız gerekmez. Uygulamadaki Yapay Zekâ, astroloji, tarot, BaZi ve I Ching yorumları yalnızca kişisel farkındalık, yansıma ve eğlence amaçlıdır — tıbbi, hukuki, finansal tavsiye veya kesin gelecek garantisi değildir. Ücretsiz sürüm Google AdMob reklamları ile desteklenir.
                     </p>
                     <div><a href="burc-hesaplama-privacy.html" style="color:var(--accent);font-weight:700" data-tr="Tam Gizlilik Politikası ve Veri Silme Talimatları &rarr;" data-en="Read Full Privacy Policy &amp; Data Deletion Instructions &rarr;">Tam Gizlilik Politikası ve Veri Silme Talimatları &rarr;</a></div>
                 </div>
             </div>
         </section>
 
+        <!-- ================= CONSUMER-FRIENDLY FAQ ================= -->
         <section class="section" id="faq" style="padding-top:0">
             <div class="container">
                 <div class="section-head">
@@ -425,20 +977,20 @@
                 </div>
                 <div class="bh-faq">
                     <details>
-                        <summary data-tr="Cihaz içi AI nasıl çalışır ve internet gerekir mi?" data-en="How does the on-device AI work and do I need internet?">Cihaz içi AI nasıl çalışır ve internet gerekir mi?</summary>
-                        <p data-tr="İsteğe bağlı Qwen3 yerel GGUF modelini bir kez indirdikten sonra tüm AI sentezleri telefonunuzda internetsiz çalışır. Model indirmek istemezseniz anlık yerel sentez motoru her zaman çevrimdışı hazırdır." data-en="After a one-time download of the optional Qwen3 GGUF model, readings run completely offline on your phone. Without downloading, the instant local synthesis engine works offline immediately.">İsteğe bağlı Qwen3 yerel GGUF modelini bir kez indirdikten sonra tüm AI sentezleri telefonunuzda internetsiz çalışır. Model indirmek istemezseniz anlık yerel sentez motoru her zaman çevrimdışı hazırdır.</p>
+                        <summary data-tr="Yapay Zekâ kahin için ekstra kurulum veya hesap gerekiyor mu?" data-en="Do I need an account or extra setup for the AI Oracle?">Yapay Zekâ kahin için ekstra kurulum veya hesap gerekiyor mu?</summary>
+                        <p data-tr="Hayır. Yapay Zekâ doğrudan uygulamanın içine dahildir. Uygulamayı yükleyip doğum bilgilerinizi girdiğiniz anda herhangi bir ek işlem yapmadan kişisel yorumlarınıza ulaşabilirsiniz." data-en="No. The AI Oracle is built directly into the app. Once you install the app and enter your birth details, your personalized reflections are ready immediately with zero extra setup.">Hayır. Yapay Zekâ doğrudan uygulamanın içine dahildir. Uygulamayı yükleyip doğum bilgilerinizi girdiğiniz anda herhangi bir ek işlem yapmadan kişisel yorumlarınıza ulaşabilirsiniz.</p>
                     </details>
                     <details>
                         <summary data-tr="Doğum bilgilerim sunuculara gönderiliyor mu?" data-en="Is my birth data sent to any server?">Doğum bilgilerim sunuculara gönderiliyor mu?</summary>
-                        <p data-tr="Hayır. Hesap oluşturma yoktur; doğum tarihiniz, saatiniz, şehir koordinatlarınız ve günlük ritüel kayıtlarınız yalnızca cihazınızın korumalı yerel deposunda tutulur." data-en="No. There is no account system; your birth date, time, coordinates, and ritual streak stay exclusively in local on-device storage.">Hayır. Hesap oluşturma yoktur; doğum tarihiniz, saatiniz, şehir koordinatlarınız ve günlük ritüel kayıtlarınız yalnızca cihazınızın korumalı yerel deposunda tutulur.</p>
+                        <p data-tr="Hayır. Doğum tarihiniz, saatiniz, seçtiğiniz şehir ve günlük ritüel seriniz yalnızca kendi telefonunuzda güvenle saklanır; hiçbir sunucuya yüklenmez." data-en="No. Your birth date, time, city coordinates, and daily ritual streak stay strictly on your own phone and are never uploaded to external servers.">Hayır. Doğum tarihiniz, saatiniz, seçtiğiniz şehir ve günlük ritüel seriniz yalnızca kendi telefonunuzda güvenle saklanır; hiçbir sunucuya yüklenmez.</p>
                     </details>
                     <details>
-                        <summary data-tr="AI ve astroloji yorumları profesyonel tavsiye yerine geçer mi?" data-en="Are AI or astrology readings professional advice?">AI ve astroloji yorumları profesyonel tavsiye yerine geçer mi?</summary>
-                        <p data-tr="Kesinlikle hayır. Tüm içerikler yalnızca kişisel farkındalık, sembolik yansıma ve eğlence amaçlıdır; tıbbi, hukuki, finansal tavsiye veya kesin gelecek garantisi taşımaz." data-en="No. All insights are strictly for self-reflection and entertainment — never medical, legal, financial, or guaranteed future advice.">Kesinlikle hayır. Tüm içerikler yalnızca kişisel farkındalık, sembolik yansıma ve eğlence amaçlıdır; tıbbi, hukuki, finansal tavsiye veya kesin gelecek garantisi taşımaz.</p>
+                        <summary data-tr="Yorumlar profesyonel tavsiye yerine geçer mi?" data-en="Are readings professional advice?">Yorumlar profesyonel tavsiye yerine geçer mi?</summary>
+                        <p data-tr="Kesinlikle hayır. Yapay Zekâ, astroloji, tarot, BaZi ve I Ching içerikleri yalnızca kişisel farkındalık, yansıma ve eğlence amaçlıdır; tıbbi, hukuki veya finansal tavsiye değildir." data-en="No. All AI, astrology, tarot, BaZi, and I Ching outputs are strictly for self-reflection and entertainment — never medical, legal, or financial advice.">Kesinlikle hayır. Yapay Zekâ, astroloji, tarot, BaZi ve I Ching içerikleri yalnızca kişisel farkındalık, yansıma ve eğlence amaçlıdır; tıbbi, hukuki veya finansal tavsiye değildir.</p>
                     </details>
                     <details>
                         <summary data-tr="Hangi diller destekleniyor?" data-en="Which languages are supported?">Hangi diller destekleniyor?</summary>
-                        <p data-tr="Türkçe ve İngilizce başta olmak üzere Arapça ve Farsça RTL desteğiyle toplam 20 dünya dili desteklenir." data-en="20 global languages including Turkish, English, Spanish, Portuguese, German, French, Italian, Russian, Arabic (RTL), Persian (RTL), Hindi, Japanese, Korean, Chinese, and more.">Türkçe ve İngilizce başta olmak üzere Arapça ve Farsça RTL desteğiyle toplam 20 dünya dili desteklenir.</p>
+                        <p data-tr="Türkçe ve İngilizce başta olmak üzere Arapça ve Farsça RTL desteğiyle birlikte toplam 20 dünya dili desteklenir." data-en="20 global languages including Turkish, English, Spanish, Portuguese, German, French, Italian, Russian, Arabic (RTL), Persian (RTL), Hindi, Japanese, Korean, Chinese, and more.">Türkçe ve İngilizce başta olmak üzere Arapça ve Farsça RTL desteğiyle birlikte toplam 20 dünya dili desteklenir.</p>
                     </details>
                 </div>
             </div>
@@ -456,41 +1008,206 @@
 
     <script src="script.js"></script>
     <script>
-      (function () {
-        function setLang(lang) {
-          var isEn = lang === 'en';
-          document.documentElement.lang = isEn ? 'en' : 'tr';
-          document.querySelectorAll('[data-bh-lang]').forEach(function (btn) {
-            btn.setAttribute('aria-pressed', btn.getAttribute('data-bh-lang') === (isEn ? 'en' : 'tr') ? 'true' : 'false');
-          });
-          document.querySelectorAll('[data-tr][data-en]').forEach(function (el) {
-            el.innerHTML = el.getAttribute(isEn ? 'data-en' : 'data-tr');
-          });
-          var heroFg = document.getElementById('hero-fg');
-          if (heroFg) heroFg.src = isEn ? 'assets/burc-hesaplama/feature-graphic-en.png' : 'assets/burc-hesaplama/feature-graphic-tr.png';
-          var gTr = document.getElementById('gallery-tr');
-          var gEn = document.getElementById('gallery-en');
-          if (gTr && gEn) {
-            gTr.hidden = isEn;
-            gEn.hidden = !isEn;
-          }
-          document.getElementById('meta-title').textContent = isEn
-            ? 'AI Horoscope, Tarot & BaZi — On-Device AI, I Ching & Exact Age | YuzerAcc'
-            : 'AI Burç, Tarot & Yaş Hesapla — Cihaz İçi AI, BaZi & I Ching | YuzerAcc';
-          document.getElementById('meta-desc').setAttribute('content', isEn
-            ? 'AI Horoscope, Tarot & BaZi v3.0.0 — private on-device Qwen3 AI Oracle, Chinese BaZi & Wu Xing, 64-hexagram I Ching, 7 ancient pantheons, 3D Tarot, NASA/JPL ephemeris and 20 languages.'
-            : 'AI Burç, Tarot & Yaş Hesapla v3.0.0 — cihaz içi Qwen3 AI Mistik Kahin, Çin BaZi & Wu Xing, 64 heksagram I Ching, 7 kadim panteon, 3D Tarot, NASA/JPL hassasiyetli yaş sayacı ve 20 dil.');
+    (function () {
+        var activeLens = 'daily_synthesis';
+        var activeProof = 0;
+        var activeWx = 'wood';
+
+        var LENSES = {
+            daily_synthesis: {
+                tone: { tr: 'NETLİK', en: 'CLARITY' },
+                headline: { tr: 'Sakin odakla bugünün ritmini kendin kur', en: 'Set today’s rhythm with calm focus' },
+                body: {
+                    tr: 'Boğa burcunun sabırlı doğası ve 壬 Ren (Yang Su) yapın, hızlanma isteğiyle sadeleşme ihtiyacını aynı anda uyandırıyor. Bugün dikkatini tek bir anlamlı önceliğe toplamak ve zamanlamaya saygı duymak zihnini ferahlatır.',
+                    en: 'Steady Taurus energy and your 壬 Ren (Yang Water) nature awaken both momentum and a need for simplicity. Anchoring your attention on one meaningful priority keeps the day clear and balanced.'
+                },
+                prompt: {
+                    tr: '“Bugün tek bir önceliği seçip geri kalanına nazikçe erteleme izni verebilir misin?”',
+                    en: '“Can you choose one clear priority today and gently defer the rest?”'
+                },
+                proofs: [
+                    { label: { tr: '☉ Güneş · Boğa', en: '☉ Sun · Taurus' }, detail: { tr: 'Toprak elementi istikrarlı ve somut adımları destekler.', en: 'Earth element favors steady, tangible progress.' } },
+                    { label: { tr: '壬 Ren (Yang Su)', en: '壬 Ren (Yang Water)' }, detail: { tr: 'BaZi Gün Efendisi: akışkanlık, sezgi ve uyumlu liderlik.', en: 'BaZi Day Master: adaptability, insight, and calm flow.' } },
+                    { label: { tr: '䷯ #48 Kuyu', en: '䷯ #48 The Well' }, detail: { tr: 'I Ching: kaynaklarını koru, sürdürülebilir tempoyu seç.', en: 'I Ching: tend your roots and choose a sustainable pace.' } }
+                ]
+            },
+            pantheon_bazi: {
+                tone: { tr: 'DENGE', en: 'BALANCE' },
+                headline: { tr: 'Dört Sütun ve 7 Panteon aynı mesajda buluşuyor', en: 'Four Pillars & 7 Pantheons converge on balance' },
+                body: {
+                    tr: 'Bars (Pars / Kaplan) mirası cesur ama ölçülü kalmayı hatırlatırken, BaZi element dağılımın Ateş yönünün güçlü ve Metal yönünün dengeleyici olduğunu gösteriyor. Günlük rutininde sade kurallar koymak enerjini korur.',
+                    en: 'Your Turkic Tengri Bars heritage encourages measured courage, while your Wu Xing chart shows warm Fire balanced by grounding Metal. Simple structure protects your clarity.'
+                },
+                prompt: {
+                    tr: '“Bugün enerjini dağıtan tek bir alışkanlığı sadeleştirmek nasıl hissettirir?”',
+                    en: '“How would it feel to simplify one habit that scatters your energy?”'
+                },
+                proofs: [
+                    { label: { tr: '🐺 Tengri · Bars', en: '🐺 Tengri · Leopard' }, detail: { tr: '12 Hayvanlı Türk Takvimi: odak ve kararlılık arketipi.', en: '12-Animal Turkic Calendar: focused, resolute archetype.' } },
+                    { label: { tr: '五行 Metal Dengesi', en: '五行 Metal Support' }, detail: { tr: 'Destekleyici element: net sınırlar ve düzenli nefes.', en: 'Favorable element: clear boundaries and structured calm.' } },
+                    { label: { tr: '🪷 Vedik Nakshatra', en: '🪷 Vedic Nakshatra' }, detail: { tr: 'Ay konağı: yaratıcı sabır ve içsel bilgelik.', en: 'Lunar mansion: patient craft and quiet reflection.' } }
+                ]
+            },
+            tarot_iching: {
+                tone: { tr: 'SEZGİ', en: 'INTUITION' },
+                headline: { tr: 'Yıldız kartı ve Kuyu heksagramı sabrı işaret ediyor', en: 'The Star and The Well point toward patience' },
+                body: {
+                    tr: 'Büyük Arkana XVII Yıldız, gürültünün ardından gelen berraklığı temsil eder. I Ching #48 Kuyu ile yan yana geldiğinde, aceleyle karar vermek yerine küçük ve güvenilir bir kaynağı beslemenin daha kalıcı olduğunu fısıldar.',
+                    en: 'Major Arcana XVII The Star speaks of quiet clarity after noise. Paired with I Ching #48 The Well, it invites you to nourish reliable foundations instead of rushing a leap.'
+                },
+                prompt: {
+                    tr: '“Son günlerde senden habersiz büyüyen küçük olumlu işaret hangisi?”',
+                    en: '“What quiet positive signal has been growing without your notice?”'
+                },
+                proofs: [
+                    { label: { tr: '⭐ XVII Yıldız', en: '⭐ XVII The Star' }, detail: { tr: 'Büyük Arkana: umut, yenilenme ve sakin güven.', en: 'Major Arcana: calm hope, clarity, and renewal.' } },
+                    { label: { tr: '䷯ → ䷪ Dönüşüm', en: '䷯ → ䷪ Shift' }, detail: { tr: 'Sabırla dolan enerji net bir karara evrilir.', en: 'Steady preparation ripens into decisive clarity.' } }
+                ]
+            },
+            love_career: {
+                tone: { tr: 'UYUM', en: 'HARMONY' },
+                headline: { tr: 'İletişimde açıklık, hedefte tek yönlü odak', en: 'Open warmth in love, singular focus in work' },
+                body: {
+                    tr: 'İlişkilerde savunmacı olmak yerine duygunu kısa ve net cümlelerle paylaşmak bağı yumuşatır. İş tarafında ise aynı anda üç yeni kapı açmak yerine mevcut bir işi tertemiz bitirmek verimini yükseltir.',
+                    en: 'In relationships, gentle honesty eases tension far faster than speculation. In work, finishing one open thread cleanly builds stronger momentum than juggling three.'
+                },
+                prompt: {
+                    tr: '“Bugün takdirini açıkça ifade edebileceğin bir kişi kim olabilir?”',
+                    en: '“Who is one person you can offer simple appreciation to today?”'
+                },
+                proofs: [
+                    { label: { tr: '♀ Venüs Açısı', en: '♀ Venus Aspect' }, detail: { tr: 'Sıcaklık ve karşılıklı dinleme ritmi yüksek.', en: 'Favors warmth, patience, and mutual listening.' } },
+                    { label: { tr: '☯️ Wu Xing Uyumu', en: '☯️ Wu Xing Sync' }, detail: { tr: 'Su ve Ahşap dengesi yapıcı diyaloğu besler.', en: 'Water & Wood balance encourages constructive dialogue.' } }
+                ]
+            }
+        };
+
+        var WX = {
+            wood: {
+                color: '#34D399',
+                name: { tr: 'Ahşap (Wood) · 木', en: 'Wood · 木' },
+                desc: { tr: 'Büyüme, esneklik ve yeni başlangıç enerjisini temsil eder. Yaratıcı planlar için ilham verir.', en: 'Represents growth, renewal, and flexible vision — ideal for starting creative plans.' },
+                meta: { tr: 'Mevsim: İlkbahar · Yön: Doğu', en: 'Season: Spring · Direction: East' }
+            },
+            fire: {
+                color: '#FB7185',
+                name: { tr: 'Ateş (Fire) · 火', en: 'Fire · 火' },
+                desc: { tr: 'Sıcaklık, görünürlük ve yaşam sevincini besler. Paylaşılan heyecanı büyütür.', en: 'Carries warmth, expression, and vitality — sparks connection and visibility.' },
+                meta: { tr: 'Mevsim: Yaz · Yön: Güney', en: 'Season: Summer · Direction: South' }
+            },
+            earth: {
+                color: '#FBBF24',
+                name: { tr: 'Toprak (Earth) · 土', en: 'Earth · 土' },
+                desc: { tr: 'Köklenme, sabır ve güven duygusunu taşır. Diğer dört elementin merkezinde denge kurar.', en: 'Anchors patience, trust, and stability at the center of the other four elements.' },
+                meta: { tr: 'Mevsim: Dönüşüm · Merkez', en: 'Season: Transition · Center' }
+            },
+            metal: {
+                color: '#E2E8F0',
+                name: { tr: 'Metal · 金', en: 'Metal · 金' },
+                desc: { tr: 'Berraklık, sınır koyma ve sadeleştirme gücü verir. Fazlalıkları ayıklamaya yardım eder.', en: 'Brings clarity, clean boundaries, and refinement — helps simplify what matters.' },
+                meta: { tr: 'Mevsim: Sonbahar · Yön: Batı', en: 'Season: Autumn · Direction: West' }
+            },
+            water: {
+                color: '#38BDF8',
+                name: { tr: 'Su (Water) · 水', en: 'Water · 水' },
+                desc: { tr: 'Derinlik, sezgi ve akışkan uyumu simgeler. Dinlenmeyi ve içsel dinlemeyi destekler.', en: 'Reflects intuition, depth, and calm adaptability — restores quiet focus.' },
+                meta: { tr: 'Mevsim: Kış · Yön: Kuzey', en: 'Season: Winter · Direction: North' }
+            }
+        };
+
+        function getLang() {
+            return document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'tr';
         }
-        document.querySelectorAll('[data-bh-lang]').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            var next = btn.getAttribute('data-bh-lang');
-            setLang(next);
-            try { history.replaceState(null, '', '?lang=' + next); } catch (e) {}
-          });
+
+        function renderLens() {
+            var lang = getLang();
+            var data = LENSES[activeLens];
+            if (!data) return;
+            document.getElementById('bhToneTag').textContent = data.tone[lang];
+            document.getElementById('bhReadHeadline').textContent = data.headline[lang];
+            document.getElementById('bhReadBody').textContent = data.body[lang];
+            document.getElementById('bhReadPrompt').textContent = data.prompt[lang];
+
+            var row = document.getElementById('bhProofRow');
+            row.innerHTML = data.proofs.map(function (p, i) {
+                return '<button type="button" class="bh-proof-chip' + (i === activeProof ? ' is-selected' : '') + '" data-proof="' + i + '">' + p.label[lang] + '</button>';
+            }).join('');
+            var chosen = data.proofs[activeProof] || data.proofs[0];
+            document.getElementById('bhProofDetail').textContent = chosen.detail[lang];
+        }
+
+        function renderWx() {
+            var lang = getLang();
+            var item = WX[activeWx];
+            if (!item) return;
+            var elName = document.getElementById('wxName');
+            elName.textContent = item.name[lang];
+            elName.style.color = item.color;
+            document.getElementById('wxDesc').textContent = item.desc[lang];
+            document.getElementById('wxMeta').textContent = item.meta[lang];
+        }
+
+        function syncStaticLang(lang) {
+            var isEn = lang === 'en';
+            document.querySelectorAll('[data-tr][data-en]').forEach(function (el) {
+                el.innerHTML = el.getAttribute(isEn ? 'data-en' : 'data-tr');
+            });
+            document.getElementById('meta-title').textContent = isEn
+                ? 'AI Horoscope, Tarot & BaZi — Built-In AI, I Ching & 7 Pantheons | YuzerAcc'
+                : 'Yapay Zekâ Burç, Tarot & Yaş Hesapla — BaZi, I Ching & 7 Panteon | YuzerAcc';
+            document.getElementById('meta-desc').setAttribute('content', isEn
+                ? 'AI Horoscope, Tarot & BaZi v3.0.0 — built-in AI Mystic Oracle, Chinese BaZi & Wu Xing, 64-hexagram I Ching, 7 ancient pantheons, 3D Tarot, and exact age counter.'
+                : 'Yapay Zekâ Burç, Tarot & Yaş v3.0.0 — doğrudan uygulamanın içindeki Yapay Zekâ kahin, Çin BaZi & 5 Element, 64 heksagram I Ching, 7 kadim panteon, 3D Tarot ve hassas yaş sayacı.');
+            renderLens();
+            renderWx();
+        }
+
+        document.querySelectorAll('.bh-lens-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                activeLens = btn.getAttribute('data-lens');
+                activeProof = 0;
+                document.querySelectorAll('.bh-lens-btn').forEach(function (b) {
+                    var on = b === btn;
+                    b.classList.toggle('is-active', on);
+                    b.setAttribute('aria-selected', String(on));
+                });
+                renderLens();
+            });
         });
-        var params = new URLSearchParams(location.search);
-        if (params.get('lang') === 'en') setLang('en');
-      })();
+
+        document.getElementById('bhProofRow').addEventListener('click', function (e) {
+            var btn = e.target.closest('[data-proof]');
+            if (!btn) return;
+            activeProof = Number(btn.getAttribute('data-proof')) || 0;
+            renderLens();
+        });
+
+        document.getElementById('wxWheel').addEventListener('click', function (e) {
+            var node = e.target.closest('[data-wx]');
+            if (!node) return;
+            activeWx = node.getAttribute('data-wx');
+            renderWx();
+        });
+
+        var tarotCard = document.getElementById('bhTarotCard');
+        function flipTarot() {
+            var flipped = tarotCard.classList.toggle('is-flipped');
+            tarotCard.setAttribute('aria-pressed', String(flipped));
+        }
+        tarotCard.addEventListener('click', flipTarot);
+        tarotCard.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                flipTarot();
+            }
+        });
+
+        document.addEventListener('langchange', function (e) {
+            syncStaticLang((e.detail && e.detail.lang) || getLang());
+        });
+
+        syncStaticLang(getLang());
+    })();
     </script>
 </body>
 </html>
