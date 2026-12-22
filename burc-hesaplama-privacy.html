@@ -166,8 +166,8 @@
 
                     <h2 id="tr-ads">2. Google AdMob, İzinler ve Güvenlik</h2>
                     <ul>
-                        <li><strong>AdMob Uygulama Kimliği:</strong> <code>ca-app-pub-6333700435006231~6688146320</code>. AEA/BK ve gerekli bölgelerde UMP rıza ekranı kullanılır.</li>
-                        <li><strong>İzinler:</strong> <code>INTERNET</code> (reklam gösterimi), <code>POST_NOTIFICATIONS</code> ve <code>RECEIVE_BOOT_COMPLETED</code> (isteğe bağlı günlük ritüel bildirimleri), <code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code> (isteğe bağlı şehir seçimi), <code>AD_ID</code>.</li>
+                        <li><strong>Google AdMob &amp; Rıza Yönetimi:</strong> AEA/BK ve gerekli bölgelerde kullanıcı rıza ekranı (UMP) üzerinden reklam tercihlerinizi yönetebilirsiniz.</li>
+                        <li><strong>İzinler:</strong> İnternet bağlantısı (reklam gösterimi), isteğe bağlı bildirim izni (günlük ritüel hatırlatıcıları), isteğe bağlı konum izni (şehir seçimi) ve reklam kimliği.</li>
                         <li><strong>Güvenlik:</strong> Ağ iletişimi HTTPS/TLS ile şifrelenir; kişisel profil verileriniz Android uygulamanın korumalı alanında saklanır.</li>
                     </ul>
 
@@ -196,8 +196,8 @@
                     <h3>Summary of Data Processing</h3>
                     <ul>
                         <li><strong>Zero Account Required:</strong> Birth dates, times, optional coordinates, streak counters, and notification preferences are stored strictly locally on your phone (<code>AsyncStorage</code>).</li>
-                        <li><strong>Optional Notifications:</strong> Morning/Noon/Evening reminders are scheduled locally via <code>expo-notifications</code> (<code>POST_NOTIFICATIONS</code> / <code>RECEIVE_BOOT_COMPLETED</code>).</li>
-                        <li><strong>Advertising (Google AdMob &amp; Unity Mediation):</strong> The free version uses Google Mobile Ads SDK (<code>ca-app-pub-6333700435006231~6688146320</code>) with UMP consent support. Google may process Advertising ID (AAID), approximate region, and diagnostics per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+                        <li><strong>Optional Notifications:</strong> Morning/Noon/Evening reminders are scheduled directly on your phone only if you enable them.</li>
+                        <li><strong>Advertising (Google AdMob &amp; Unity Mediation):</strong> The free version uses Google Mobile Ads with user consent support (UMP). Google may process Advertising ID (AAID), approximate region, and diagnostics per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
                     </ul>
 
                     <div class="callout" id="en-deletion">
