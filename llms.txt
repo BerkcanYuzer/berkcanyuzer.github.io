@@ -37,10 +37,10 @@
 
 ## Astro Map: Birth Chart & Natal - key facts
 
-- Official name: Astro Map: Birth Chart & Natal (Turkish: Doğum Haritası: Burç & Çark, Google Play package com.yuzeracc.dogumharitasiapp).
-- Platform: Android (Google Play), free with no account and no subscription. Supported by Google AdMob with UMP consent/privacy controls; optional rewarded ad unlocks Layers 4–7 and 5 Ancient Traditions permanently per profile.
-- Engine & features (on-device, v2.2.0, R8-optimized): astronomy-engine J2000.0, 606 world cities across 247 countries, 4 house systems (Placidus, Whole Sign, Equal, Porphyry), Mean/True Node toggle, 13 celestial bodies, interactive 360° Turkish Turquoise ("Turkuaz") SVG astrolabe wheel with constellation aspect focus, Plain/Pro ("Sade/Teknik") reading mode toggle, 5-layer essential dignities, 7 Hermetic Lots, 7-layer synthesis report, 5 ancient traditions (Vedic Jyotish, Chinese BaZi Year Pillar with Lichun, Maya Tzolk'in, Celtic Tree, Kabbalah), saved local profiles, and free 9:16 share card with 4 İznik ceramic skins.
-- Privacy: Birth date, time, and coordinates are processed and stored strictly on-device.
+- Official name: Astro Map: AI Birth Chart (Turkish: Doğum Haritası: AI Astroloji, Google Play package com.yuzeracc.dogumharitasiapp).
+- Platform: Android (Google Play), free to start with built-in Astro Map AI (no extra setup, no account, no subscription required for daily reading). Supported by Google AdMob with UMP consent/privacy controls; optional subscriptions unlock ad-free calm, deeper astrological data layers, 5 Ancient Traditions, and the Observatory Ultra voice.
+- Engine & features (v2.6.0, R8-optimized): astronomy-engine J2000.0, built-in Astro Map AI, 606 world cities across 247 countries, 4 house systems (Placidus, Whole Sign, Equal, Porphyry), Mean/True Node toggle, 13 celestial bodies, interactive 360° Turkish Turquoise ("Turkuaz") SVG astrolabe wheel with constellation aspect focus, Plain/Pro ("Sade/Teknik") reading mode toggle, 5-layer essential dignities, 7 Hermetic Lots, 7-layer synthesis report, 5 ancient traditions (Vedic Jyotish, Chinese BaZi Year Pillar with Lichun, Maya Tzolk'in, Celtic Tree, Kabbalah), saved profiles, and free 9:16 share card with 4 İznik ceramic skins.
+- Privacy: Birth date, time, coordinates, and Astro Map AI reflections stay on your phone and are never uploaded to any cloud server.
 - Languages: Full Turkish & English experience; 10 UI language packs ready with RTL support for Arabic and Persian.
 - Pages: [Astro Map page](https://berkcanyuzer.github.io/astro-map.html), [Privacy policy](https://berkcanyuzer.github.io/astro-map-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.dogumharitasiapp)
 
