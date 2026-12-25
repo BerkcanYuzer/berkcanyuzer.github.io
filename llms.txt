@@ -71,6 +71,15 @@
 - Languages: 20 global languages including Arabic and Persian RTL.
 - Pages: [Spandelo page](https://berkcanyuzer.github.io/spandelo.html), [Privacy policy, Terms & data deletion](https://berkcanyuzer.github.io/spandelo-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.spandelo)
 
+## Tarqeno - key facts
+
+- Official name: Tarqeno (Google Play package com.yuzeracc.tarqeno).
+- Version: v1.0.0, Android (Google Play), free (supported by standalone Google AdMob with UMP consent controls; optional RevenueCat Pro Annual/Monthly/Lifetime unlock).
+- Key features: 100% offline B2B tax, Net/Gross, mixed dual-rate (e.g., 10% + 8%), rounding mode (Half-Up/Floor/Ceil), 3-way margin/markup/break-even discount solver, Skonto early-payment cash-discount math formula, locale-safe number parsing, 10 free saved quotes, and 9:16 estimate cards ("Price Estimate / Quote Breakdown — Not a legal invoice").
+- Compliance & disclaimer: Pre-loaded regional presets are editable starting references (Last reviewed Dec 2026). Informational math tool only — not affiliated with any government/tax authority and not tax, accounting, legal, or financial advice. All data stays strictly local on device with zero account required. Audience: 13+.
+- Languages: 20 global languages including Arabic and Persian RTL.
+- Pages: [Tarqeno page](https://berkcanyuzer.github.io/tarqeno.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/tarqeno-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.tarqeno)
+
 ## Optional
 
-- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
+- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)

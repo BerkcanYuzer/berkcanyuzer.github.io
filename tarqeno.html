@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="tq.meta.title">Tarqeno — B2B Vergi, Marj &amp; Skonto Teklif Hesaplayıcı | YuzerAcc</title>
+    <meta name="description" data-i18n-content="tq.meta.desc" content="Tarqeno; %100 çevrimdışı çalışan, hesapsız B2B fatura vergisi, çift oran, kâr marjı, Skonto nakit iskontosu ve müşteri teklif özeti hesaplayıcısı. 20 dil ve düzenlenebilir bölgesel şablonlar.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/tarqeno.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/tarqeno.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/tarqeno.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/tarqeno.html">
+    <meta name="theme-color" content="#F6F7F5">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/tarqeno.html">
+    <meta property="og:title" data-i18n-content="tq.meta.title" content="Tarqeno — B2B Vergi, Marj &amp; Skonto Teklif Hesaplayıcı | YuzerAcc">
+    <meta property="og:description" data-i18n-content="tq.meta.og" content="Net↔Brüt vergi, çift oran, marj/kâr payı ve Skonto hesaplamalarını tek ekranda yapın. %100 çevrimdışı, 20 dil, hesap gerekmez.">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/assets/tarqeno/feature-graphic.png">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://berkcanyuzer.github.io/assets/tarqeno/feature-graphic.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Tarqeno",
+      "operatingSystem": "Android",
+      "applicationCategory": "BusinessApplication",
+      "softwareVersion": "1.0.0",
+      "inLanguage": ["tr", "en", "es", "pt", "de", "fr", "it", "ru", "ar", "hi", "ja", "ko", "zh", "id", "nl", "pl", "az", "uk", "fa", "el"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": {
+        "@type": "Organization",
+        "name": "YuzerAcc",
+        "url": "https://berkcanyuzer.github.io/",
+        "email": "yuzeracc@gmail.com"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.yuzeracc.tarqeno",
+      "image": "https://berkcanyuzer.github.io/assets/tarqeno/feature-graphic.png",
+      "description": "Offline B2B tax, dual-rate quote breakdown, margin/markup, break-even discount, and Skonto cash-discount equivalent calculator across 20 languages."
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="assets/tarqeno/play-icon-512.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== Crisp Swiss Ledger Studio — Stone Ledger / Deep Ledger ===== */
+        :root,
+        [data-theme="light"] {
+            --bg: #F6F7F5;
+            --bg-elev: #ECEFED;
+            --surface: #FFFFFF;
+            --surface-strong: #E4EAE6;
+            --border: rgba(20, 25, 31, 0.10);
+            --border-strong: rgba(20, 108, 83, 0.30);
+            --text: #14191F;
+            --text-2: #424B54;
+            --text-3: #5C6670;
+            --accent: #146C53;
+            --accent-2: #A46C18;
+        }
+        [data-theme="dark"] {
+            --bg: #0F1419;
+            --bg-elev: #182028;
+            --surface: #182028;
+            --surface-strong: #222C36;
+            --border: rgba(235, 242, 239, 0.10);
+            --border-strong: rgba(52, 179, 138, 0.34);
+            --text: #EEF3F0;
+            --text-2: #B4C0BA;
+            --text-3: #899790;
+            --accent: #34B38A;
+            --accent-2: #D4A24A;
+        }
+        html, body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background:
+                radial-gradient(620px 460px at 84% 12%, rgba(20, 108, 83, 0.12), transparent 65%),
+                radial-gradient(520px 420px at 14% 66%, rgba(164, 108, 24, 0.08), transparent 65%) !important;
+        }
+        .grad-emerald {
+            background: linear-gradient(125deg, #0E4F3D 0%, #146C53 58%, #A46C18 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        [data-theme="dark"] .grad-emerald {
+            background: linear-gradient(125deg, #6CE0B8 0%, #34B38A 58%, #D4A24A 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        .tq-hero { padding: calc(var(--nav-h) + 3rem) 0 4rem; border-bottom: 1px solid var(--border); }
+        .tq-hero-grid {
+            display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: clamp(2rem, 5vw, 4rem); align-items: center;
+        }
+        .tq-pill {
+            display: inline-flex; align-items: center; gap: 0.85rem;
+            padding: 0.45rem 1.05rem 0.45rem 0.45rem;
+            border-radius: 16px; background: var(--surface); border: 1px solid var(--border-strong);
+            margin-bottom: 1.5rem;
+        }
+        .tq-pill img { width: 46px; height: 46px; border-radius: 12px; }
+        .tq-pill small { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+        .tq-pill strong { font-size: 0.98rem; color: var(--text); }
+        .tq-btn-primary { background: var(--accent); color: #FFFFFF !important; font-weight: 700; border: none; }
+        [data-theme="dark"] .tq-btn-primary { color: #081C15 !important; }
+        .tq-calc {
+            background: var(--surface); border: 1px solid var(--border-strong);
+            border-radius: 20px; padding: 1.5rem;
+            box-shadow: 0 22px 54px -26px rgba(20, 25, 31, 0.22);
+        }
+        .tq-calc-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 0.75rem; margin-bottom: 1rem; }
+        .tq-badge-date { font-size: 0.72rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 999px; background: var(--bg-elev); border: 1px solid var(--border); color: var(--accent-2); }
+        .tq-field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.9rem; }
+        .tq-field label { display: block; font-size: 0.76rem; font-weight: 600; color: var(--text-3); margin-bottom: 0.3rem; }
+        .tq-field input, .tq-field select {
+            width: 100%; padding: 0.6rem 0.75rem; border-radius: 10px;
+            border: 1px solid var(--border-strong); background: var(--bg); color: var(--text);
+            font-size: 0.95rem; font-weight: 600; font-variant-numeric: tabular-nums;
+        }
+        .tq-ledger-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.45rem 0; font-size: 0.9rem; border-bottom: 1px dashed var(--border); font-variant-numeric: tabular-nums; }
+        .tq-ledger-row.total { border-bottom: none; border-top: 2px solid var(--text); margin-top: 0.4rem; padding-top: 0.65rem; font-size: 1.15rem; font-weight: 700; color: var(--accent); }
+        .tq-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.25rem; }
+        .tq-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem; }
+        .tq-stat strong { font-family: var(--font-display); font-size: 1.6rem; display: block; color: var(--text); }
+        .tq-stat span { font-size: 0.82rem; color: var(--text-3); }
+        .tq-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .tq-banner-img { width: 100%; border-radius: 20px; border: 1px solid var(--border-strong); display: block; }
+        .tq-disclaimer {
+            margin-top: 2rem; padding: 1.15rem 1.35rem; border-radius: 14px;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            font-size: 0.86rem; color: var(--text-2); line-height: 1.6;
+        }
+        @media (max-width: 920px) {
+            .tq-hero-grid { grid-template-columns: 1fr; }
+            .tq-grid-3 { grid-template-columns: 1fr; }
+            .tq-stats { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü" data-i18n-aria="nav.aria">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features" data-i18n="tq.nav.features">Özellikler</a></li>
+                <li><a href="#presets" data-i18n="tq.nav.presets">Bölgesel Modlar</a></li>
+                <li><a href="#plans" data-i18n="tq.nav.plans">Ücretsiz &amp; Pro</a></li>
+                <li><a href="tarqeno-privacy.html" data-i18n="tq.nav.privacy">Gizlilik</a></li>
+                <li><a href="index.html#apps" data-i18n="nav.allApps">Tüm uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <div class="lang-switch" role="group" aria-label="Dil / Language">
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir" data-i18n-aria="nav.theme"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false" data-i18n-aria="nav.menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="tq-hero">
+            <div class="container tq-hero-grid">
+                <div>
+                    <div class="tq-pill">
+                        <img src="assets/tarqeno/play-icon-512.png" alt="Tarqeno" width="46" height="46">
+                        <div>
+                            <small data-i18n="tq.kicker">v1.0.0 · %100 Çevrimdışı · 20 Dil</small>
+                            <strong>Tarqeno</strong>
+                        </div>
+                    </div>
+                    <h1 class="h-display" data-i18n="tq.hero.title">Teklif, vergi ve marjı <span class="grad-emerald">saniyesinde</span> hesapla.</h1>
+                    <p class="lead" style="margin:1.35rem 0 1.9rem" data-i18n="tq.hero.lead">KOBİ'ler, serbest çalışanlar ve satış ekipleri için Net↔Brüt vergi, çift oran, kâr marjı, başabaş iskonto ve Skonto erken ödeme hesaplayıcısı. Hesap yok, bulut yok — tamamen çevrimdışı.</p>
+                    <div class="btn-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.tarqeno" target="_blank" rel="noopener" class="btn tq-btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span data-i18n="tq.hero.cta">Google Play'de İncele</span>
+                        </a>
+                        <a href="tarqeno-privacy.html" class="btn btn-ghost">
+                            <span data-i18n="tq.hero.privacy">Gizlilik Politikası</span>
+                        </a>
+                    </div>
+                    <div class="chip-row" style="margin-top:1.5rem">
+                        <span class="chip" data-i18n="tq.chip.1">Düzenlenebilir Oranlar</span>
+                        <span class="chip" data-i18n="tq.chip.2">Çift Oran &amp; Skonto</span>
+                        <span class="chip" data-i18n="tq.chip.3">9:16 Teklif Özeti</span>
+                        <span class="chip" data-i18n="tq.chip.4">AR / FA RTL</span>
+                    </div>
+                </div>
+
+                <!-- LIVE LEDGER PREVIEW -->
+                <div class="tq-calc" aria-label="Tarqeno canlı hesaplama önizlemesi">
+                    <div class="tq-calc-head">
+                        <strong style="font-size:0.95rem" data-i18n="tq.demo.title">Fiyat Tahmini / Teklif Özeti</strong>
+                        <span class="tq-badge-date" data-i18n="tq.demo.stamp">Last reviewed Dec 2026</span>
+                    </div>
+                    <div class="tq-field-row">
+                        <div class="tq-field">
+                            <label for="tq-net" data-i18n="tq.demo.net">Net Tutar</label>
+                            <input type="number" id="tq-net" value="1000" min="0" max="999999999" step="10">
+                        </div>
+                        <div class="tq-field">
+                            <label for="tq-rate" data-i18n="tq.demo.rate">Vergi Oranı (%)</label>
+                            <select id="tq-rate">
+                                <option value="20" selected>20% (TR / UK ref.)</option>
+                                <option value="19">19% (DE ref.)</option>
+                                <option value="15">15% (SA ref.)</option>
+                                <option value="10">10% (JP std ref.)</option>
+                                <option value="8">8% (JP red. ref.)</option>
+                                <option value="5">5% (AE ref.)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="tq-field-row">
+                        <div class="tq-field">
+                            <label for="tq-disc" data-i18n="tq.demo.disc">Skonto / İskonto (%)</label>
+                            <input type="number" id="tq-disc" value="2" min="0" max="50" step="0.5">
+                        </div>
+                        <div class="tq-field">
+                            <label for="tq-days" data-i18n="tq.demo.days">Net Vade Farkı (gün)</label>
+                            <input type="number" id="tq-days" value="20" min="1" max="365" step="1">
+                        </div>
+                    </div>
+                    <div class="tq-ledger-row"><span data-i18n="tq.demo.rNet">Net</span><strong id="tq-out-net">1,000.00</strong></div>
+                    <div class="tq-ledger-row"><span data-i18n="tq.demo.rTax">Vergi Tutarı</span><strong id="tq-out-tax">200.00</strong></div>
+                    <div class="tq-ledger-row"><span data-i18n="tq.demo.rSaved">Nakit İskonto Kazancı</span><strong id="tq-out-saved" style="color:var(--accent-2)">24.00</strong></div>
+                    <div class="tq-ledger-row"><span data-i18n="tq.demo.rEq">Yıllık Nakit İskonto Eşdeğeri (Matematik Formülü)</span><strong id="tq-out-eq">37.24%</strong></div>
+                    <div class="tq-ledger-row total"><span data-i18n="tq.demo.rTotal">Ödenecek Tahmin</span><strong id="tq-out-total">1,176.00</strong></div>
+                    <p style="font-size:0.72rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="tq.demo.foot">Yasal fatura değildir; tüm referans oranlar düzenlenebilirdir. Güncel yerel oranları kontrol edin.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="tq-stats">
+                    <div class="tq-stat"><strong>&lt; 1s</strong><span data-i18n="tq.s1">anında hesap makinesi açılışı</span></div>
+                    <div class="tq-stat"><strong>20</strong><span data-i18n="tq.s2">yerelleştirilmiş dil &amp; RTL</span></div>
+                    <div class="tq-stat"><strong>100%</strong><span data-i18n="tq.s3">yerel çevrimdışı kayıt (hesap yok)</span></div>
+                    <div class="tq-stat"><strong>64-bit</strong><span data-i18n="tq.s4">sapmasız mikro-birim hassasiyeti</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="tq.f.eye">İsviçre Defter Hassasiyeti</span></span>
+                    <h2 class="h-1" data-i18n="tq.f.title">Her teklifte net <span class="grad-emerald">rakamlar ve marjlar</span>.</h2>
+                </div>
+                <div class="tq-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.f1.t">Net ↔ Brüt, Çift Oran &amp; Yuvarlama</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.f1.b">Tek veya karma çift oranlı vergi (ör. %10 + %8), isteğe bağlı matematiksel pay/payda ayrıştırması ve görünür Half-Up / Floor / Ceil yuvarlama modu.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.f2.t">3 Yönlü Marj &amp; Başabaş Çözücü</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.f2.b">Maliyet + Kâr Payı, Maliyet + Marj veya Maliyet + Satış Fiyatı. İskonto sonrası aynı kârı korumak için gereken satış artışı ve genel kesinti oranı hesabı.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.f3.t">Skonto &amp; Erken Ödeme Matematiği</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.f3.b">2/10 Net 30 gibi erken ödeme şartları için nakit tasarrufu, vergi dahil toplam ve yıllık nakit iskonto eşdeğeri formülü.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.f4.t">Yerel Sayı Ayrıştırma</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.f4.b">1.250,50 (AB/TR) ve 1,250.50 (ABD/JP/KR/AR) biçimlerini hatasız okur; sıfır kayan nokta hatası için tam sayı mikro-birim aritmetiği kullanır.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.f5.t">9:16 Teklif Özeti Kartı</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.f5.b">Müşterilerinize göndermek üzere “Fiyat Tahmini / Teklif Özeti — Yasal fatura değildir” etiketli temiz paylaşım kartı ve tek dokunuşla metin kopyalama.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.f6.t">Kayıtlı Teklifler &amp; Dışa Aktarma</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.f6.b">Ücretsiz 10 kayıtlı teklif yuvası, Pro ile sınırsız arşiv, yerel CSV/JSON dışa aktarma ve tek dokunuşla tüm yerel verileri silme.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER / PRESETS -->
+        <section class="section" id="presets" style="padding-top:0">
+            <div class="container">
+                <img class="tq-banner-img" src="assets/tarqeno/feature-graphic.png" alt="Tarqeno Google Play Banner" loading="lazy">
+                <div class="tq-grid-3" style="margin-top:1.5rem">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.r1.t">Avrupa &amp; Türkiye</h3>
+                        <p class="muted" style="margin-top:0.45rem" data-i18n="tq.r1.b">DE %19/%7 + Skonto, Birleşik Krallık %20, AB özel oranları ve TR %20/%10/%1 + isteğe bağlı pay/payda hesabı.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.r2.t">Japonya &amp; Kore</h3>
+                        <p class="muted" style="margin-top:0.45rem" data-i18n="tq.r2.b">JP %10 standart + %8 indirimli karma çift oran ve tam sayı yuvarlama; KR genel B2B marj ve teklif şablonları.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.r3.t">Körfez &amp; ABD</h3>
+                        <p class="muted" style="margin-top:0.45rem" data-i18n="tq.r3.b">SA %15, AE %5, QA özel şablonlar (tam Arapça RTL) ve ABD eyalet bazlı tamamen düzenlenebilir oran girişi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS -->
+        <section class="section" id="plans" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="tq.p.eye">Şeffaf Model</span></span>
+                    <h2 class="h-1" data-i18n="tq.p.title">Temel hesap araçları <span class="grad-emerald">her zaman ücretsiz</span>.</h2>
+                </div>
+                <div class="tq-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.p1.t">Ücretsiz</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.p1.b">Tüm vergi, çift oran, marj ve Skonto hesaplayıcıları ile 10 kayıtlı teklif yuvası ücretsizdir. Bağımsız Google AdMob reklamları (ilgili bölgelerde UMP rıza yönetimiyle) ve isteğe bağlı ödüllü rapor açılımları içerir.</p>
+                    </div>
+                    <div class="card card-pad" style="border-color:var(--border-strong);display:flex;flex-direction:column;gap:0.7rem">
+                        <div style="display:flex;align-items:center;gap:0.85rem">
+                            <img src="assets/tarqeno/pro-ledger-crest.webp" alt="Tarqeno Pro" width="48" height="48" style="border-radius:12px">
+                            <h3 class="h-2">Tarqeno Pro</h3>
+                        </div>
+                        <p class="muted" data-i18n="tq.p2.b">Tüm reklamları kaldırır; sınırsız kayıtlı teklif, yerel CSV/JSON dışa aktarma, gelişmiş çoklu senaryo raporu ve tüm 5 temayı (Stone Ledger, Deep Ledger, Zurich Ivory, Kyoto Ink, Sandstone Gulf) açar.</p>
+                        <p style="font-size:0.84rem;color:var(--text-3);margin:0" data-i18n="tq.p2.price">Yıllık ($19.99 · 7 gün deneme) · Aylık ($2.99) · Tek Seferlik Ömür Boyu ($29.99) — Google Play bölgesel fiyatlandırması geçerlidir.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="tq.p3.t">Gizlilik &amp; Veri Silme</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="tq.p3.b">Tüm kayıtlı teklifleriniz ve oran şablonlarınız yalnızca cihazınızda saklanır. Ayarlar → Tüm Verileri Sil ile her şeyi anında temizleyebilirsiniz.</p>
+                        <a href="tarqeno-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem" data-i18n="tq.p3.cta">Gizlilik &amp; Veri Silme</a>
+                    </div>
+                </div>
+
+                <div class="tq-disclaimer" data-i18n="tq.disclaimer">
+                    <strong>Bilgilendirme &amp; Sorumluluk Reddi:</strong> Tarqeno yalnızca bilgilendirme amaçlı bir matematiksel fiyat, marj ve vergi tahmini hesaplayıcısıdır. Hiçbir devlet veya vergi kurumuna bağlı değildir; yasal fatura, muhasebe, vergi beyanı, kredi veya finansal danışmanlık hizmeti vermez. Önceden yüklenen bölgesel oran şablonları yalnızca referans amaçlıdır (<em>Last reviewed Dec 2026</em>) ve kullanıcı tarafından tamamen düzenlenebilir — işlem öncesi geçerli yerel oranları mutlaka resmi kaynaklardan veya yetkili mali müşavirinizden doğrulayın.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="tarqeno-privacy.html">Privacy Policy</a> · <a href="tarqeno-privacy.html#data-deletion">Data Deletion</a> · <a href="tarqeno-privacy.html#terms">Terms</a></span>
+                <span><a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+    (function () {
+        var netEl = document.getElementById('tq-net');
+        var rateEl = document.getElementById('tq-rate');
+        var discEl = document.getElementById('tq-disc');
+        var daysEl = document.getElementById('tq-days');
+        function fmt(n) {
+            return Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+        function calc() {
+            var net = Math.max(0, Math.min(999999999, parseFloat(netEl.value) || 0));
+            var r = Math.max(0, Math.min(100, parseFloat(rateEl.value) || 0)) / 100;
+            var d = Math.max(0, Math.min(99, parseFloat(discEl.value) || 0)) / 100;
+            var deltaDays = Math.max(1, Math.min(365, parseFloat(daysEl.value) || 1));
+            var tax = net * r;
+            var gross = net + tax;
+            var saved = gross * d;
+            var eq = d > 0 ? (d / (1 - d)) * (365 / deltaDays) * 100 : 0;
+            document.getElementById('tq-out-net').textContent = fmt(net);
+            document.getElementById('tq-out-tax').textContent = fmt(tax);
+            document.getElementById('tq-out-saved').textContent = fmt(saved);
+            document.getElementById('tq-out-eq').textContent = eq.toFixed(2) + '%';
+            document.getElementById('tq-out-total').textContent = fmt(gross - saved);
+        }
+        [netEl, rateEl, discEl, daysEl].forEach(function (el) { el.addEventListener('input', calc); el.addEventListener('change', calc); });
+        calc();
+    })();
+    </script>
+</body>
+</html>
