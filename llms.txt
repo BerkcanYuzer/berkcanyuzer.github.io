@@ -98,6 +98,15 @@
 - Languages: 20 global languages including Arabic and Persian RTL.
 - Pages: [Metqaro page](https://berkcanyuzer.github.io/metqaro.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/metqaro-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.metqaro)
 
+## Vekloro: Shift Hours & Overtime - key facts
+
+- Official name: Vekloro: Shift Hours & Overtime (Google Play package com.yuzeracc.vekloro).
+- Version: v1.0.0, Android (Google Play), free (supported by standalone Google AdMob with UMP non-personalized fallback; optional RevenueCat Pro `vekloro_pro` 16 budget-tier/period plans from $0.99/wk to $249.99/yr / TR ₺5/hafta to ₺4.999,99/yıl).
+- Key features: 100% offline shift timesheet, manual/punch clock-in/out, unpaid break deduction, overnight rollover, editable overtime (1.5x/2x) & night/weekend differential rules, multi-job/client tags, Gulf Sat/Sun/Mon week start, CSV/JSON/text export, and 9:16 Weekly Worklog Summary Card.
+- Disclaimer & privacy: Informational estimate only — not an official payroll, tax, legal, or employer record. Zero GPS, zero background location, zero geofencing, zero accounts, zero LLM. Audience: 13+.
+- Languages: 20 global languages including Arabic and Persian RTL.
+- Pages: [Vekloro page](https://berkcanyuzer.github.io/vekloro.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/vekloro-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.vekloro)
+
 ## Optional
 
-- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Metqaro, Palkero, Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
+- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Vekloro, Metqaro, Palkero, Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)

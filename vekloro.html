@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="vk.meta.title">Vekloro — Vardiya Saatleri, Fazla Mesai &amp; Ücret Hesaplayıcı | YuzerAcc</title>
+    <meta name="description" data-i18n-content="vk.meta.desc" content="Vekloro: Shift Hours &amp; Overtime — %100 çevrimdışı çalışan, GPS ve hesap gerektirmeyen çalışma saati, vardiya puantajı, mola düşümü, fazla mesai (1.5×/2×) ve saatlik ücret tahmin hesaplayıcısı. 20 dil ve RTL desteği.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/vekloro.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/vekloro.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/vekloro.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/vekloro.html">
+    <meta name="theme-color" content="#FAFBFD">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/vekloro.html">
+    <meta property="og:title" data-i18n-content="vk.meta.title" content="Vekloro: Shift Hours &amp; Overtime — YuzerAcc">
+    <meta property="og:description" data-i18n-content="vk.meta.og" content="GPS ve hesap olmadan vardiya saatlerinizi, molanızı, fazla mesainizi (1.5×/2×) ve brüt tahmininizi saniyeler içinde hesaplayın. %100 çevrimdışı, 20 dil.">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/assets/vekloro/feature-graphic.png">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://berkcanyuzer.github.io/assets/vekloro/feature-graphic.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Vekloro: Shift Hours & Overtime",
+      "operatingSystem": "Android",
+      "applicationCategory": "BusinessApplication",
+      "softwareVersion": "1.0.0",
+      "inLanguage": ["tr", "en", "es", "pt", "de", "fr", "it", "ru", "ar", "hi", "ja", "ko", "zh", "id", "nl", "pl", "az", "uk", "fa", "el"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": {
+        "@type": "Organization",
+        "name": "YuzerAcc",
+        "url": "https://berkcanyuzer.github.io/",
+        "email": "yuzeracc@gmail.com"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.yuzeracc.vekloro",
+      "image": "https://berkcanyuzer.github.io/assets/vekloro/feature-graphic.png",
+      "description": "Offline shift timesheet, unpaid break deduction, overnight rollover, editable overtime (1.5x/2x) & billable rate estimator across 20 languages. Zero GPS, zero accounts."
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="app-icons/vekloro.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== Precision Timecard / Crisp Chrono Ledger ===== */
+        :root,
+        [data-theme="light"] {
+            --bg: #FAFBFD;
+            --bg-elev: #EEF2F7;
+            --surface: #FFFFFF;
+            --surface-strong: #E2E8F0;
+            --border: rgba(24, 34, 48, 0.10);
+            --border-strong: rgba(30, 58, 95, 0.28);
+            --text: #182230;
+            --text-2: #3F4E63;
+            --text-3: #5B6B80;
+            --accent: #1E3A5F;
+            --ot: #B45309;
+            --diff: #5B3E8C;
+            --gross: #0D7A67;
+        }
+        [data-theme="dark"] {
+            --bg: #0E1218;
+            --bg-elev: #161C26;
+            --surface: #161C26;
+            --surface-strong: #222B3A;
+            --border: rgba(241, 245, 249, 0.10);
+            --border-strong: rgba(147, 197, 253, 0.28);
+            --text: #F1F5F9;
+            --text-2: #B8C4D4;
+            --text-3: #8C9BAE;
+            --accent: #60A5FA;
+            --ot: #F59E0B;
+            --diff: #C4B5FD;
+            --gross: #2DD4BF;
+        }
+        html, body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background:
+                radial-gradient(620px 460px at 84% 12%, rgba(30, 58, 95, 0.12), transparent 65%),
+                radial-gradient(520px 420px at 14% 66%, rgba(180, 83, 9, 0.08), transparent 65%) !important;
+        }
+        .grad-chrono {
+            background: linear-gradient(125deg, #1E3A5F 0%, #B45309 58%, #0D7A67 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        [data-theme="dark"] .grad-chrono {
+            background: linear-gradient(125deg, #93C5FD 0%, #F59E0B 58%, #2DD4BF 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        .vk-hero { padding: calc(var(--nav-h) + 3rem) 0 4rem; border-bottom: 1px solid var(--border); }
+        .vk-hero-grid {
+            display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: clamp(2rem, 5vw, 4rem); align-items: center;
+        }
+        .vk-pill {
+            display: inline-flex; align-items: center; gap: 0.85rem;
+            padding: 0.45rem 1.05rem 0.45rem 0.45rem;
+            border-radius: 16px; background: var(--surface); border: 1px solid var(--border-strong);
+            margin-bottom: 1.5rem;
+        }
+        .vk-pill img { width: 46px; height: 46px; border-radius: 12px; }
+        .vk-pill small { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+        .vk-pill strong { font-size: 0.98rem; color: var(--text); }
+        .vk-btn-primary { background: var(--accent); color: #FFFFFF !important; font-weight: 700; border: none; }
+        [data-theme="dark"] .vk-btn-primary { color: #0E1218 !important; }
+        .vk-calc {
+            background: var(--surface); border: 1px solid var(--border-strong);
+            border-radius: 20px; padding: 1.5rem;
+            box-shadow: 0 22px 54px -26px rgba(24, 34, 48, 0.20);
+        }
+        .vk-calc-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 0.7rem; margin-bottom: 1rem; }
+        .vk-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin-bottom: 0.8rem; }
+        .vk-field label { display: block; font-size: 0.73rem; font-weight: 600; color: var(--text-3); margin-bottom: 0.28rem; }
+        .vk-field input {
+            width: 100%; padding: 0.56rem 0.65rem; border-radius: 10px;
+            border: 1px solid var(--border-strong); background: var(--bg); color: var(--text);
+            font-size: 0.9rem; font-weight: 600; font-variant-numeric: tabular-nums;
+        }
+        .vk-timeline { display: flex; height: 14px; border-radius: 999px; overflow: hidden; background: var(--bg-elev); margin: 0.75rem 0 0.45rem; }
+        .vk-legend { display: flex; gap: 0.85rem; flex-wrap: wrap; font-size: 0.74rem; color: var(--text-3); margin-bottom: 0.7rem; }
+        .vk-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+        .vk-dot { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+        .vk-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.4rem 0; font-size: 0.9rem; border-bottom: 1px dashed var(--border); font-variant-numeric: tabular-nums; }
+        .vk-row.total { border-bottom: none; border-top: 2px solid var(--text); margin-top: 0.35rem; padding-top: 0.6rem; font-size: 1.12rem; font-weight: 700; color: var(--gross); }
+        .vk-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.25rem; }
+        .vk-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem; }
+        .vk-stat strong { font-family: var(--font-display); font-size: 1.6rem; display: block; color: var(--text); }
+        .vk-stat span { font-size: 0.82rem; color: var(--text-3); }
+        .vk-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .vk-banner-img { width: 100%; border-radius: 20px; border: 1px solid var(--border-strong); display: block; }
+        .vk-disclaimer {
+            margin-top: 2rem; padding: 1.15rem 1.35rem; border-radius: 14px;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            font-size: 0.86rem; color: var(--text-2); line-height: 1.6;
+        }
+        @media (max-width: 920px) {
+            .vk-hero-grid { grid-template-columns: 1fr; }
+            .vk-grid-3 { grid-template-columns: 1fr; }
+            .vk-stats { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü" data-i18n-aria="nav.aria">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features" data-i18n="vk.nav.features">Özellikler</a></li>
+                <li><a href="#privacy-first" data-i18n="vk.nav.privacyFirst">GPS Yok / Yerel</a></li>
+                <li><a href="#plans" data-i18n="vk.nav.plans">Ücretsiz &amp; Pro</a></li>
+                <li><a href="vekloro-privacy.html" data-i18n="vk.nav.privacy">Gizlilik</a></li>
+                <li><a href="index.html#apps" data-i18n="nav.allApps">Tüm uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <div class="lang-switch" role="group" aria-label="Dil / Language">
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir" data-i18n-aria="nav.theme"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false" data-i18n-aria="nav.menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="vk-hero">
+            <div class="container vk-hero-grid">
+                <div>
+                    <div class="vk-pill">
+                        <img src="app-icons/vekloro.png" alt="Vekloro" width="46" height="46">
+                        <div>
+                            <small data-i18n="vk.kicker">v1.0.0 · %100 Çevrimdışı · 20 Dil</small>
+                            <strong>Vekloro: Shift Hours &amp; Overtime</strong>
+                        </div>
+                    </div>
+                    <h1 class="h-display" data-i18n="vk.hero.title">Vardiya, mesai ve ücreti <span class="grad-chrono">net olarak</span> takip et.</h1>
+                    <p class="lead" style="margin:1.35rem 0 1.9rem" data-i18n="vk.hero.lead">Çalışma saatleri, ücretsiz mola düşümü, gece vardiyası geçişi, düzenlenebilir fazla mesai (1.5×/2×) çarpanları ve saatlik brüt ücret tahmin aracı. GPS yok, hesap yok, bulut yok.</p>
+                    <div class="btn-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.vekloro" target="_blank" rel="noopener" class="btn vk-btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span data-i18n="vk.hero.cta">Google Play'de İncele</span>
+                        </a>
+                        <a href="vekloro-privacy.html" class="btn btn-ghost">
+                            <span data-i18n="vk.hero.privacy">Gizlilik Politikası</span>
+                        </a>
+                    </div>
+                    <div class="chip-row" style="margin-top:1.5rem">
+                        <span class="chip" data-i18n="vk.chip.1">GPS &amp; Konum Yok</span>
+                        <span class="chip" data-i18n="vk.chip.2">1.5× / 2× Mesai</span>
+                        <span class="chip" data-i18n="vk.chip.3">9:16 Haftalık Kart</span>
+                        <span class="chip" data-i18n="vk.chip.4">AR / FA RTL</span>
+                    </div>
+                </div>
+
+                <!-- LIVE SHIFT ESTIMATOR -->
+                <div class="vk-calc" aria-label="Vekloro canlı vardiya önizlemesi">
+                    <div class="vk-calc-head">
+                        <strong style="font-size:0.94rem" data-i18n="vk.demo.title">Haftalık Vardiya &amp; Mesai Önizlemesi</strong>
+                    </div>
+                    <div class="vk-grid-2">
+                        <div class="vk-field"><label for="vk-reg" data-i18n="vk.demo.reg">Haftalık Normal Sınır (saat)</label><input type="number" id="vk-reg" value="40" min="1" max="100" step="0.5"></div>
+                        <div class="vk-field"><label for="vk-hrs" data-i18n="vk.demo.hrs">Toplam Çalışma (saat)</label><input type="number" id="vk-hrs" value="49" min="0" max="168" step="0.5"></div>
+                    </div>
+                    <div class="vk-grid-2">
+                        <div class="vk-field"><label for="vk-brk" data-i18n="vk.demo.brk">Ücretsiz Mola (saat)</label><input type="number" id="vk-brk" value="2.5" min="0" max="40" step="0.5"></div>
+                        <div class="vk-field"><label for="vk-rate" data-i18n="vk.demo.rate">Saatlik Ücret ($)</label><input type="number" id="vk-rate" value="25" min="0" step="1"></div>
+                    </div>
+                    <div class="vk-timeline" aria-label="Proportional shift breakdown">
+                        <div id="vk-bar-reg" style="background:var(--accent);width:76%"></div>
+                        <div id="vk-bar-ot" style="background:var(--ot);width:14%"></div>
+                        <div id="vk-bar-brk" style="background:var(--text-3);opacity:0.4;width:10%"></div>
+                    </div>
+                    <div class="vk-legend">
+                        <span><i class="vk-dot" style="background:var(--accent)"></i><span data-i18n="vk.l.reg">Normal</span></span>
+                        <span><i class="vk-dot" style="background:var(--ot)"></i><span data-i18n="vk.l.ot">Mesai (1.5×)</span></span>
+                        <span><i class="vk-dot" style="background:var(--text-3);opacity:0.45"></i><span data-i18n="vk.l.brk">Mola</span></span>
+                    </div>
+                    <div class="vk-row"><span data-i18n="vk.demo.rNet">Net Çalışma</span><strong id="vk-out-net">46.50 h</strong></div>
+                    <div class="vk-row"><span data-i18n="vk.demo.rOt">Fazla Mesai</span><strong id="vk-out-ot" style="color:var(--ot)">6.50 h</strong></div>
+                    <div class="vk-row total"><span data-i18n="vk.demo.rGross">Tahmini Brüt</span><strong id="vk-out-gross">$1,243.75</strong></div>
+                    <p style="font-size:0.72rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="vk.demo.foot">Informational estimate only — not an official payroll, tax, legal, or employer record.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="vk-stats">
+                    <div class="vk-stat"><strong>0</strong><span data-i18n="vk.s1">GPS / konum izni veya hesap</span></div>
+                    <div class="vk-stat"><strong>20</strong><span data-i18n="vk.s2">yerelleştirilmiş dil &amp; RTL</span></div>
+                    <div class="vk-stat"><strong>100%</strong><span data-i18n="vk.s3">çevrimdışı yerel puantaj</span></div>
+                    <div class="vk-stat"><strong>1.5×/2×</strong><span data-i18n="vk.s4">düzenlenebilir mesai kuralları</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="vk.f.eye">Hassas Zaman Kartı</span></span>
+                    <h2 class="h-1" data-i18n="vk.f.title">Vardiya ve mesai takibi için <span class="grad-chrono">temiz ve hızlı araç</span>.</h2>
+                </div>
+                <div class="vk-grid-3">
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.f1.t">Hızlı Giriş/Çıkış &amp; Gece Vardiyası</h3><p class="muted" style="margin-top:0.5rem" data-i18n="vk.f1.b">Tek dokunuşla başlat/durdur veya manuel saat girişi; 22:00→06:30 gibi gece vardiyalarında otomatik gün geçişi ve ücretsiz mola düşümü.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.f2.t">Düzenlenebilir Mesai &amp; Fark Kuralları</h3><p class="muted" style="margin-top:0.5rem" data-i18n="vk.f2.b">Haftalık/günlük normal saat sınırı, 1.5×/2× fazla mesai çarpanları, gece/hafta sonu yüzdeleri ve Cmt/Paz/Pzt hafta başlangıcı tamamen düzenlenebilir.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.f3.t">Çoklu Müşteri / İş Etiketleri</h3><p class="muted" style="margin-top:0.5rem" data-i18n="vk.f3.b">Farklı iş veya müşteriler için ayrı saatlik ücretler tanımlayın, haftalık zaman çizelgesinde filtreleyin.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.f4.t">Ondalık (8.50h) &amp; Saat (8h 30m)</h3><p class="muted" style="margin-top:0.5rem" data-i18n="vk.f4.b">12h/24h saat biçimi ve ondalık veya saat-dakika gösterimi arasında anında geçiş.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.f5.t">9:16 Haftalık Özet Kartı</h3><p class="muted" style="margin-top:0.5rem" data-i18n="vk.f5.b">Normal, fazla mesai, mola ve tahmini brüt özetinizi çevrimdışı 9:16 kart veya düz metin olarak paylaşın.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.f6.t">CSV / JSON Dışa Aktarma</h3><p class="muted" style="margin-top:0.5rem" data-i18n="vk.f6.b">Kayıtlı vardiyalarınızı yerel dosya olarak dışa aktarın ve istediğiniz an Ayarlar'dan tek dokunuşla silin.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER / PRIVACY-FIRST -->
+        <section class="section" id="privacy-first" style="padding-top:0">
+            <div class="container">
+                <img class="vk-banner-img" src="assets/vekloro/feature-graphic.png" alt="Vekloro Google Play Banner" loading="lazy">
+                <div class="vk-grid-3" style="margin-top:1.5rem">
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.pr1.t">GPS ve Konum Takibi Yok</h3><p class="muted" style="margin-top:0.45rem" data-i18n="vk.pr1.b">Konum veya arka plan izleme izni istenmez; tüm vardiya girişleri tamamen manuel veya yerel sayaçlıdır.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.pr2.t">Hesap ve Bulut Yok</h3><p class="muted" style="margin-top:0.45rem" data-i18n="vk.pr2.b">Kayıtlı vardiyalarınız yalnızca cihazınızda saklanır; hiçbir sunucuya yüklenmez.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.pr3.t">5 Yüksek Kontrastlı Tema</h3><p class="muted" style="margin-top:0.45rem" data-i18n="vk.pr3.b">Chrono Paper, Night Shift (koyu), Agency Ivory, Kyoto Desk ve Gulf Horizon temaları.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS -->
+        <section class="section" id="plans" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="vk.p.eye">Şeffaf Model</span></span>
+                    <h2 class="h-1" data-i18n="vk.p.title">Temel puantaj <span class="grad-chrono">her zaman ücretsiz</span>.</h2>
+                </div>
+                <div class="vk-grid-3">
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.p1.t">Ücretsiz</h3><p class="muted" style="margin-top:0.65rem" data-i18n="vk.p1.b">Günlük/haftalık tek iş puantajı, mola düşümü, 1.5×/2× mesai ve brüt tahmin ücretsizdir. Bağımsız Google AdMob reklamları (UMP kişiselleştirilmemiş geri dönüş desteğiyle) içerir; Ayarlar sekmesinde reklam yoktur.</p></div>
+                    <div class="card card-pad" style="border-color:var(--border-strong)"><h3 class="h-2">Vekloro Pro</h3><p class="muted" style="margin-top:0.65rem" data-i18n="vk.p2.b">Tüm reklamları kaldırır; çoklu müşteri/iş etiketleri, aylık ve özel tarih aralığı geçmişi, CSV/JSON dışa aktarma, özel mesai kuralları ve 5 temayı açar.</p><p style="font-size:0.84rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="vk.p2.price">Esnek 16 bütçe/dönem planı (<code>vekloro_pro</code>): TR ₺5/hafta → ₺4.999,99/yıl · ABD $0.99/wk → $249.99/yr (RevenueCat / Google Play fiyatlandırması).</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="vk.p3.t">Gizlilik &amp; Veri Silme</h3><p class="muted" style="margin-top:0.65rem" data-i18n="vk.p3.b">Tüm vardiya kayıtlarınız yalnızca cihazınızda saklanır. Ayarlar → Tüm Yerel Verileri Sil ile her şeyi anında temizleyebilirsiniz.</p><a href="vekloro-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem" data-i18n="vk.p3.cta">Gizlilik &amp; Veri Silme</a></div>
+                </div>
+
+                <div class="vk-disclaimer" data-i18n="vk.disclaimer">
+                    <strong>Bilgilendirme &amp; Sorumluluk Reddi:</strong> Informational estimate only — not an official payroll, tax, legal, or employer record. Vekloro yalnızca kişisel çalışma saati ve tahmini brüt ücret takibi için bir hesaplama aracıdır; resmi bordro, vergi kesintisi, yasal uygunluk veya işveren kaydı yerine geçmez.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="vekloro-privacy.html">Privacy Policy</a> · <a href="vekloro-privacy.html#data-deletion">Data Deletion</a> · <a href="vekloro-privacy.html#terms">Terms</a></span>
+                <span><a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+    (function () {
+        var ids = ['vk-reg', 'vk-hrs', 'vk-brk', 'vk-rate'];
+        function calc() {
+            var regLim = Math.max(0, parseFloat(document.getElementById('vk-reg').value) || 0);
+            var total = Math.max(0, parseFloat(document.getElementById('vk-hrs').value) || 0);
+            var brk = Math.max(0, parseFloat(document.getElementById('vk-brk').value) || 0);
+            var rate = Math.max(0, parseFloat(document.getElementById('vk-rate').value) || 0);
+            var net = Math.max(0, total - brk);
+            var reg = Math.min(net, regLim);
+            var ot = Math.max(0, net - regLim);
+            var gross = reg * rate + ot * rate * 1.5;
+            var denom = Math.max(0.01, reg + ot + brk);
+            document.getElementById('vk-out-net').textContent = net.toFixed(2) + ' h';
+            document.getElementById('vk-out-ot').textContent = ot.toFixed(2) + ' h';
+            document.getElementById('vk-out-gross').textContent = '$' + gross.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            document.getElementById('vk-bar-reg').style.width = ((reg / denom) * 100).toFixed(1) + '%';
+            document.getElementById('vk-bar-ot').style.width = ((ot / denom) * 100).toFixed(1) + '%';
+            document.getElementById('vk-bar-brk').style.width = ((brk / denom) * 100).toFixed(1) + '%';
+        }
+        ids.forEach(function (id) {
+            var el = document.getElementById(id);
+            el.addEventListener('input', calc);
+            el.addEventListener('change', calc);
+        });
+        calc();
+    })();
+    </script>
+</body>
+</html>
