@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="mq.meta.title">Metqaro — Malzeme Metrajı, Fire Payı &amp; Teklif Hesaplayıcı | YuzerAcc</title>
+    <meta name="description" data-i18n-content="mq.meta.desc" content="Metqaro; ustalar ve yükleniciler için %100 çevrimdışı çalışan fayans, boya, beton, parke, alçıpan ve duvar kâğıdı metrajı, fire payı ve iş teklif tahmin hesaplayıcısı. 20 dil ve RTL desteği.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/metqaro.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/metqaro.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/metqaro.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/metqaro.html">
+    <meta name="theme-color" content="#F7F6F2">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/metqaro.html">
+    <meta property="og:title" data-i18n-content="mq.meta.title" content="Metqaro — Malzeme Metrajı, Fire Payı &amp; Teklif Hesaplayıcı | YuzerAcc">
+    <meta property="og:description" data-i18n-content="mq.meta.og" content="6 iş kolunda boşluk düşümü, fire payı, paket yuvarlama ve Metrik↔İmperiyal dönüşümle saniyeler içinde malzeme tahmini çıkarın. %100 çevrimdışı, 20 dil.">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/assets/metqaro/feature-graphic.png">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://berkcanyuzer.github.io/assets/metqaro/feature-graphic.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Metqaro",
+      "operatingSystem": "Android",
+      "applicationCategory": "BusinessApplication",
+      "softwareVersion": "1.0.0",
+      "inLanguage": ["tr", "en", "es", "pt", "de", "fr", "it", "ru", "ar", "hi", "ja", "ko", "zh", "id", "nl", "pl", "az", "uk", "fa", "el"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": {
+        "@type": "Organization",
+        "name": "YuzerAcc",
+        "url": "https://berkcanyuzer.github.io/",
+        "email": "yuzeracc@gmail.com"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.yuzeracc.metqaro",
+      "image": "https://berkcanyuzer.github.io/assets/metqaro/feature-graphic.png",
+      "description": "Offline trades & contractor material takeoff, openings deduction, waste allowance, pack/bag rounding, Metric/Imperial switcher, and job quote estimator across 20 languages."
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="app-icons/metqaro.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== Architectural Blueprint / Craftsman Studio ===== */
+        :root,
+        [data-theme="light"] {
+            --bg: #F7F6F2;
+            --bg-elev: #ECEAE3;
+            --surface: #FFFFFF;
+            --surface-strong: #E2DFD6;
+            --border: rgba(30, 36, 43, 0.10);
+            --border-strong: rgba(38, 75, 99, 0.28);
+            --text: #1E242B;
+            --text-2: #444E58;
+            --text-3: #5E6873;
+            --accent: #C2410C;
+            --steel: #264B63;
+            --ochre: #9A5A08;
+        }
+        [data-theme="dark"] {
+            --bg: #12161A;
+            --bg-elev: #1B2228;
+            --surface: #1B2228;
+            --surface-strong: #263038;
+            --border: rgba(241, 245, 249, 0.10);
+            --border-strong: rgba(96, 165, 250, 0.30);
+            --text: #F1F5F9;
+            --text-2: #B6C2CE;
+            --text-3: #8D9BA8;
+            --accent: #FB923C;
+            --steel: #7DD3FC;
+            --ochre: #FBBF24;
+        }
+        html, body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background:
+                radial-gradient(620px 460px at 84% 12%, rgba(194, 65, 12, 0.10), transparent 65%),
+                radial-gradient(520px 420px at 14% 66%, rgba(38, 75, 99, 0.10), transparent 65%) !important;
+        }
+        .grad-craft {
+            background: linear-gradient(125deg, #264B63 0%, #C2410C 58%, #9A5A08 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        [data-theme="dark"] .grad-craft {
+            background: linear-gradient(125deg, #7DD3FC 0%, #FB923C 58%, #FBBF24 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        .mq-hero { padding: calc(var(--nav-h) + 3rem) 0 4rem; border-bottom: 1px solid var(--border); }
+        .mq-hero-grid {
+            display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: clamp(2rem, 5vw, 4rem); align-items: center;
+        }
+        .mq-pill {
+            display: inline-flex; align-items: center; gap: 0.85rem;
+            padding: 0.45rem 1.05rem 0.45rem 0.45rem;
+            border-radius: 16px; background: var(--surface); border: 1px solid var(--border-strong);
+            margin-bottom: 1.5rem;
+        }
+        .mq-pill img { width: 46px; height: 46px; border-radius: 12px; }
+        .mq-pill small { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--steel); }
+        .mq-pill strong { font-size: 0.98rem; color: var(--text); }
+        .mq-btn-primary { background: var(--accent); color: #FFFFFF !important; font-weight: 700; border: none; }
+        [data-theme="dark"] .mq-btn-primary { color: #12161A !important; }
+        .mq-calc {
+            background: var(--surface); border: 1px solid var(--border-strong);
+            border-radius: 20px; padding: 1.5rem;
+            box-shadow: 0 22px 54px -26px rgba(30, 36, 43, 0.20);
+        }
+        .mq-calc-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; border-bottom: 2px solid var(--steel); padding-bottom: 0.7rem; margin-bottom: 1rem; }
+        .mq-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin-bottom: 0.8rem; }
+        .mq-grid-3i { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin-bottom: 0.8rem; }
+        .mq-field label { display: block; font-size: 0.73rem; font-weight: 600; color: var(--text-3); margin-bottom: 0.28rem; }
+        .mq-field input, .mq-field select {
+            width: 100%; padding: 0.56rem 0.65rem; border-radius: 10px;
+            border: 1px solid var(--border-strong); background: var(--bg); color: var(--text);
+            font-size: 0.9rem; font-weight: 600; font-variant-numeric: tabular-nums;
+        }
+        .mq-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.42rem 0; font-size: 0.9rem; border-bottom: 1px dashed var(--border); font-variant-numeric: tabular-nums; }
+        .mq-row.total { border-bottom: none; border-top: 2px solid var(--text); margin-top: 0.35rem; padding-top: 0.6rem; font-size: 1.12rem; font-weight: 700; color: var(--accent); }
+        .mq-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.25rem; }
+        .mq-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem; }
+        .mq-stat strong { font-family: var(--font-display); font-size: 1.6rem; display: block; color: var(--text); }
+        .mq-stat span { font-size: 0.82rem; color: var(--text-3); }
+        .mq-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .mq-banner-img { width: 100%; border-radius: 20px; border: 1px solid var(--border-strong); display: block; }
+        .mq-disclaimer {
+            margin-top: 2rem; padding: 1.15rem 1.35rem; border-radius: 14px;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            font-size: 0.86rem; color: var(--text-2); line-height: 1.6;
+        }
+        @media (max-width: 920px) {
+            .mq-hero-grid { grid-template-columns: 1fr; }
+            .mq-grid-3 { grid-template-columns: 1fr; }
+            .mq-stats { grid-template-columns: repeat(2, 1fr); }
+            .mq-grid-3i { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü" data-i18n-aria="nav.aria">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#trades" data-i18n="mq.nav.trades">6 İş Kolu</a></li>
+                <li><a href="#features" data-i18n="mq.nav.features">Özellikler</a></li>
+                <li><a href="#plans" data-i18n="mq.nav.plans">Ücretsiz &amp; Pro</a></li>
+                <li><a href="metqaro-privacy.html" data-i18n="mq.nav.privacy">Gizlilik</a></li>
+                <li><a href="index.html#apps" data-i18n="nav.allApps">Tüm uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <div class="lang-switch" role="group" aria-label="Dil / Language">
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir" data-i18n-aria="nav.theme"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false" data-i18n-aria="nav.menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="mq-hero">
+            <div class="container mq-hero-grid">
+                <div>
+                    <div class="mq-pill">
+                        <img src="app-icons/metqaro.png" alt="Metqaro" width="46" height="46">
+                        <div>
+                            <small data-i18n="mq.kicker">v1.0.0 · %100 Çevrimdışı · 20 Dil</small>
+                            <strong>Metqaro</strong>
+                        </div>
+                    </div>
+                    <h1 class="h-display" data-i18n="mq.hero.title">Metraj, fire ve teklifi <span class="grad-craft">şantiyede</span> hesapla.</h1>
+                    <p class="lead" style="margin:1.35rem 0 1.9rem" data-i18n="mq.hero.lead">Fayans, boya, beton, parke, alçıpan ve duvar kâğıdı için boşluk düşümlü malzeme metrajı, düzenlenebilir fire payı, tam paket/kova yuvarlama ve Metrik↔İmperiyal iş teklif tahmin aracı. Hesap yok, bulut yok.</p>
+                    <div class="btn-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.metqaro" target="_blank" rel="noopener" class="btn mq-btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span data-i18n="mq.hero.cta">Google Play'de İncele</span>
+                        </a>
+                        <a href="metqaro-privacy.html" class="btn btn-ghost">
+                            <span data-i18n="mq.hero.privacy">Gizlilik Politikası</span>
+                        </a>
+                    </div>
+                    <div class="chip-row" style="margin-top:1.5rem">
+                        <span class="chip" data-i18n="mq.chip.1">6 Metraj Modu</span>
+                        <span class="chip" data-i18n="mq.chip.2">Metrik ↔ İmperiyal</span>
+                        <span class="chip" data-i18n="mq.chip.3">9:16 Teklif Kartı</span>
+                        <span class="chip" data-i18n="mq.chip.4">AR / FA RTL</span>
+                    </div>
+                </div>
+
+                <!-- LIVE TAKEOFF PREVIEW -->
+                <div class="mq-calc" aria-label="Metqaro canlı metraj önizlemesi">
+                    <div class="mq-calc-head">
+                        <strong style="font-size:0.94rem" data-i18n="mq.demo.title">Seramik / Fayans Metraj Önizlemesi</strong>
+                    </div>
+                    <div class="mq-grid-3i">
+                        <div class="mq-field"><label for="mq-l" data-i18n="mq.demo.l">Uzunluk (m)</label><input type="number" id="mq-l" value="5" min="0.1" step="0.1"></div>
+                        <div class="mq-field"><label for="mq-w" data-i18n="mq.demo.w">En (m)</label><input type="number" id="mq-w" value="4" min="0.1" step="0.1"></div>
+                        <div class="mq-field"><label for="mq-cut" data-i18n="mq.demo.cut">Boşluk (m²)</label><input type="number" id="mq-cut" value="1.2" min="0" step="0.1"></div>
+                    </div>
+                    <div class="mq-grid-2">
+                        <div class="mq-field"><label for="mq-waste" data-i18n="mq.demo.waste">Fire Payı (%)</label><input type="number" id="mq-waste" value="10" min="0" max="50" step="1"></div>
+                        <div class="mq-field"><label for="mq-box" data-i18n="mq.demo.box">Paket Kaplaması (m²)</label><input type="number" id="mq-box" value="1.44" min="0.1" step="0.01"></div>
+                    </div>
+                    <div class="mq-row"><span data-i18n="mq.demo.rNet">Net Alan</span><strong id="mq-out-net">18.80 m²</strong></div>
+                    <div class="mq-row"><span data-i18n="mq.demo.rWaste">Fire Dahil Alan</span><strong id="mq-out-gross">20.68 m²</strong></div>
+                    <div class="mq-row total"><span data-i18n="mq.demo.rPacks">Yuvarlanmış Paket (Tam)</span><strong id="mq-out-packs">15 paket</strong></div>
+                    <p style="font-size:0.72rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="mq.demo.foot">Yalnızca tahmindir — sipariş öncesi ölçüleri, saha koşullarını ve üretici etiketindeki sarfiyatı doğrulayın.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="mq-stats">
+                    <div class="mq-stat"><strong>6</strong><span data-i18n="mq.s1">ana uygulama ve iş kolu</span></div>
+                    <div class="mq-stat"><strong>20</strong><span data-i18n="mq.s2">yerelleştirilmiş dil &amp; RTL</span></div>
+                    <div class="mq-stat"><strong>100%</strong><span data-i18n="mq.s3">çevrimdışı yerel kayıt</span></div>
+                    <div class="mq-stat"><strong>&lt; 18 MB</strong><span data-i18n="mq.s4">hafif, hızlı ve hesapsız</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 TRADES -->
+        <section class="section" id="trades">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="mq.t.eye">6 İş Kolu Tek Ekranda</span></span>
+                    <h2 class="h-1" data-i18n="mq.t.title">Günlük saha ölçümleri için <span class="grad-craft">pratik metraj modları</span>.</h2>
+                </div>
+                <div class="mq-grid-3">
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.t1.t">Fayans &amp; Seramik</h3><p class="muted" style="margin-top:0.5rem" data-i18n="mq.t1.b">Oda alanı, kapı/pencere düşümü, fire payı ve etiket bazlı tam paket sayısı.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.t2.t">Boya</h3><p class="muted" style="margin-top:0.5rem" data-i18n="mq.t2.b">Duvar çevresi, kat sayısı, boşluk düşümü ve düzenlenebilir kaplama oranına göre kova tahmini.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.t3.t">Beton &amp; Şap</h3><p class="muted" style="margin-top:0.5rem" data-i18n="mq.t3.b">Taban alanı veya kolon hacmi (m³ / yd³), fire payı ve torba/mikser yuvarlaması.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.t4.t">Parke &amp; Döşeme</h3><p class="muted" style="margin-top:0.5rem" data-i18n="mq.t4.b">Döşeme yönü ve fire oranıyla tam kutu adedi tahmini.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.t5.t">Alçıpan</h3><p class="muted" style="margin-top:0.5rem" data-i18n="mq.t5.b">Duvar/tavan yüzeyi ve boşluk düşümüne göre plaka adedi tahmini.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.t6.t">Duvar Kâğıdı</h3><p class="muted" style="margin-top:0.5rem" data-i18n="mq.t6.b">Rulo eni/boyu, desen tekrarı ve yükseklik üzerinden tam rulo sayısı.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES & BANNER -->
+        <section class="section" id="features" style="padding-top:0">
+            <div class="container">
+                <img class="mq-banner-img" src="assets/metqaro/feature-graphic.png" alt="Metqaro Google Play Banner" loading="lazy">
+                <div class="mq-grid-3" style="margin-top:1.5rem">
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.f1.t">Canlı SVG Alan Şeması</h3><p class="muted" style="margin-top:0.45rem" data-i18n="mq.f1.b">Net alan, taralı boşluk düşümleri ve fire payını tek bakışta görselleştirin.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.f2.t">İşçilik, Genel Gider &amp; Teklif</h3><p class="muted" style="margin-top:0.45rem" data-i18n="mq.f2.b">Malzeme satırlarına işçilik, genel gider, kâr payı ve isteğe bağlı vergi ekleyip 9:16 teklif kartı oluşturun.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.f3.t">Düzenlenebilir Etiket Değerleri</h3><p class="muted" style="margin-top:0.45rem" data-i18n="mq.f3.b">Tüm varsayılan sarfiyat oranları tipik başlangıç değerleridir; kullandığınız ürünün etiketine göre anında değiştirin.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS -->
+        <section class="section" id="plans" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="mq.p.eye">Şeffaf Model</span></span>
+                    <h2 class="h-1" data-i18n="mq.p.title">Temel metraj araçları <span class="grad-craft">her zaman ücretsiz</span>.</h2>
+                </div>
+                <div class="mq-grid-3">
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.p1.t">Ücretsiz</h3><p class="muted" style="margin-top:0.65rem" data-i18n="mq.p1.b">6 iş kolu hesaplayıcısı, 3 teklif satırı ve 3 kayıtlı iş tahmini ücretsizdir. Bağımsız Google AdMob reklamları (ilgili bölgelerde UMP rıza yönetimiyle) içerir; Ayarlar sekmesinde reklam yoktur.</p></div>
+                    <div class="card card-pad" style="border-color:var(--border-strong)"><h3 class="h-2">Metqaro Pro</h3><p class="muted" style="margin-top:0.65rem" data-i18n="mq.p2.b">Tüm reklamları kaldırır; sınırsız teklif satırı ve kayıtlı iş, yerel CSV/JSON dışa aktarma, detaylı yerleşim raporu ve 5 temayı açar.</p><p style="font-size:0.84rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="mq.p2.price">Yıllık ($19.99 · 7 gün deneme) · Aylık ($2.99) · Tek Seferlik Ömür Boyu ($29.99) — Google Play bölgesel fiyatlandırması geçerlidir.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="mq.p3.t">Gizlilik &amp; Veri Silme</h3><p class="muted" style="margin-top:0.65rem" data-i18n="mq.p3.b">Tüm kayıtlı metraj ve teklifleriniz yalnızca cihazınızda saklanır. Ayarlar → Tüm Yerel Verileri Sil ile her şeyi anında temizleyebilirsiniz.</p><a href="metqaro-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem" data-i18n="mq.p3.cta">Gizlilik &amp; Veri Silme</a></div>
+                </div>
+
+                <div class="mq-disclaimer" data-i18n="mq.disclaimer">
+                    <strong>Bilgilendirme &amp; Sorumluluk Reddi:</strong> Estimate only — verify dimensions, site conditions, and manufacturer coverage rates before ordering. Metqaro yalnızca genel malzeme miktarı ve iş teklifi tahmini için bir hesaplama aracıdır; mühendislik, statik tasarım, mimari proje, ruhsat veya resmi yapı denetim yerine geçmez.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="metqaro-privacy.html">Privacy Policy</a> · <a href="metqaro-privacy.html#data-deletion">Data Deletion</a> · <a href="metqaro-privacy.html#terms">Terms</a></span>
+                <span><a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+    (function () {
+        var ids = ['mq-l', 'mq-w', 'mq-cut', 'mq-waste', 'mq-box'];
+        function calc() {
+            var l = Math.max(0, parseFloat(document.getElementById('mq-l').value) || 0);
+            var w = Math.max(0, parseFloat(document.getElementById('mq-w').value) || 0);
+            var cut = Math.max(0, parseFloat(document.getElementById('mq-cut').value) || 0);
+            var waste = Math.max(0, parseFloat(document.getElementById('mq-waste').value) || 0) / 100;
+            var box = Math.max(0.01, parseFloat(document.getElementById('mq-box').value) || 1);
+            var net = Math.max(0, l * w - cut);
+            var gross = net * (1 + waste);
+            var packs = Math.ceil(gross / box);
+            var en = document.documentElement.lang === 'en';
+            document.getElementById('mq-out-net').textContent = net.toFixed(2) + ' m²';
+            document.getElementById('mq-out-gross').textContent = gross.toFixed(2) + ' m²';
+            document.getElementById('mq-out-packs').textContent = packs + (en ? ' packs' : ' paket');
+        }
+        ids.forEach(function (id) {
+            var el = document.getElementById(id);
+            el.addEventListener('input', calc);
+            el.addEventListener('change', calc);
+        });
+        document.addEventListener('langchange', calc);
+        calc();
+    })();
+    </script>
+</body>
+</html>

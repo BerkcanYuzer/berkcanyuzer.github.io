@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metqaro — Gizlilik Politikası, KVKK Aydınlatma Metni &amp; Veri Silme | YuzerAcc</title>
+    <meta name="description" content="Metqaro (com.yuzeracc.metqaro) resmi gizlilik politikası, KVKK Aydınlatma Metni, standalone Google AdMob, Google UMP, RevenueCat, GDPR/CCPA, metraj tahmin sorumluluk reddi ve veri silme talimatları.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/metqaro-privacy.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/metqaro-privacy.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/metqaro-privacy.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/metqaro-privacy.html">
+    <meta name="theme-color" content="#12161A">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:title" content="Metqaro — Gizlilik Politikası &amp; Privacy Policy">
+    <meta property="og:description" content="Official Privacy Policy, Terms of Use, Estimation Disclaimer, and Data Deletion guide for Metqaro (com.yuzeracc.metqaro).">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/metqaro-privacy.html">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/assets/metqaro/feature-graphic.png">
+
+    <link rel="icon" type="image/png" href="app-icons/metqaro.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root { --accent: #FB923C; --accent-2: #7DD3FC; --accent-3: #FBBF24; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background: radial-gradient(600px 440px at 80% 10%, rgba(251, 146, 60, 0.12), transparent 65%),
+                        radial-gradient(500px 400px at 14% 70%, rgba(125, 211, 252, 0.08), transparent 65%) !important;
+        }
+        .doc-hero { padding: calc(var(--nav-h) + 3.5rem) 0 2.5rem; }
+        .doc-head { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+        .doc-head img { width: 68px; height: 68px; border-radius: 20px; box-shadow: var(--shadow-md); }
+        .doc-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+        .doc-layout { display: grid; grid-template-columns: 250px 1fr; gap: 2rem; align-items: start; padding-bottom: 5rem; }
+        .toc { position: sticky; top: calc(var(--nav-h) + 1.25rem); padding: 1.25rem; }
+        .toc h4 { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); margin-bottom: 0.75rem; font-weight: 700; }
+        .toc ul { list-style: none; display: grid; gap: 0.35rem; }
+        .toc a { display: block; padding: 0.4rem 0.65rem; border-radius: 10px; font-size: 0.88rem; color: var(--text-2); }
+        .toc a:hover { background: var(--surface-strong); color: var(--text); }
+        .callout {
+            margin: 1.5rem 0; padding: 1.25rem 1.4rem; border-radius: var(--radius-md);
+            background: color-mix(in srgb, #7DD3FC 10%, var(--surface));
+            border: 1px solid color-mix(in srgb, #7DD3FC 35%, var(--border));
+        }
+        .callout h3 { margin-top: 0 !important; color: #7DD3FC; }
+        .warn-callout {
+            margin: 1.5rem 0; padding: 1.25rem 1.4rem; border-radius: var(--radius-md);
+            background: color-mix(in srgb, #FBBF24 10%, var(--surface));
+            border: 1px solid color-mix(in srgb, #FBBF24 38%, var(--border));
+        }
+        .warn-callout h3 { margin-top: 0 !important; color: #FBBF24; }
+        .data-table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.92rem; }
+        .data-table th, .data-table td { border: 1px solid var(--border-strong); padding: 0.75rem 0.9rem; text-align: left; vertical-align: top; }
+        .data-table th { background: var(--surface-strong); color: var(--text); font-weight: 600; }
+        .data-table td { color: var(--text-2); }
+        .policy-divider { margin: 3rem 0; border: 0; border-top: 1px solid var(--border-strong); }
+        @media (max-width: 900px) { .doc-layout { grid-template-columns: 1fr; } .toc { position: static; } }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="metqaro.html">Uygulama Sayfası</a></li>
+                <li><a href="#data-deletion">Veri Silme</a></li>
+                <li><a href="#terms">Koşullar / Terms</a></li>
+                <li><a href="#en">English Policy</a></li>
+                <li><a href="index.html#apps">Tüm Uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="doc-hero">
+            <div class="doc-head">
+                <img src="app-icons/metqaro.png" alt="Metqaro" width="68" height="68">
+                <div>
+                    <span class="eyebrow"><span class="dot"></span><span>Gizlilik Politikası · KVKK Aydınlatma Metni · Terms</span></span>
+                    <h1 class="h-1">Metqaro — Gizlilik Politikası &amp; Veri Silme</h1>
+                </div>
+            </div>
+            <div class="doc-meta">
+                <span class="chip">Metqaro</span>
+                <span class="chip"><code>com.yuzeracc.metqaro</code></span>
+                <span class="chip">Veri Sorumlusu / Developer: YuzerAcc (Berkcan Yüzer)</span>
+                <span class="chip">Yürürlük / Effective: 25.12.2026</span>
+                <span class="chip">Hedef Kitle / Audience: 13+</span>
+            </div>
+        </header>
+
+        <div class="doc-layout">
+            <aside class="card toc">
+                <h4>İçindekiler / Contents</h4>
+                <ul>
+                    <li><a href="#tr">Türkçe (KVKK Aydınlatma)</a></li>
+                    <li><a href="#tr-disclaimer">Tahmin Sorumluluk Reddi</a></li>
+                    <li><a href="#tr-data">Yerel Veriler</a></li>
+                    <li><a href="#tr-ads">AdMob, UMP &amp; RevenueCat</a></li>
+                    <li><a href="#data-deletion">Veri Silme (#data-deletion)</a></li>
+                    <li><a href="#en">English Privacy Policy</a></li>
+                    <li><a href="#en-rights">GDPR, CCPA &amp; Global Rights</a></li>
+                    <li><a href="#en-deletion">Data Deletion (EN)</a></li>
+                    <li><a href="#terms">Kullanım Koşulları / Terms</a></li>
+                    <li><a href="metqaro.html">&larr; Metqaro sayfası</a></li>
+                </ul>
+            </aside>
+
+            <article class="card card-pad prose">
+                <div id="tr">
+                    <p class="muted">Son güncelleme ve yürürlük tarihi: 25 Aralık 2026</p>
+                    <p>İşbu Gizlilik Politikası ve <strong>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) Aydınlatma Metni</strong>, veri sorumlusu <strong>YuzerAcc (Berkcan Yüzer)</strong> tarafından geliştirilen <strong>Metqaro</strong> (<code>com.yuzeracc.metqaro</code>) iş ve metraj tahmin uygulaması için Google Play Kullanıcı Verileri Politikası, KVKK, AB <strong>GDPR / ePrivacy</strong>, Birleşik Krallık UK GDPR, ABD <strong>CCPA/CPRA</strong>, Japonya APPI, Güney Kore PIPA ve Suudi Arabistan / BAE / Katar veri koruma ilkelerine uygun olarak hazırlanmıştır.</p>
+
+                    <div class="warn-callout" id="tr-disclaimer">
+                        <h3>Malzeme Tahmini Sorumluluk Reddi</h3>
+                        <p><strong>Estimate only — verify dimensions, site conditions, and manufacturer coverage rates before ordering.</strong> Metqaro yalnızca genel malzeme miktarı, fire payı ve iş teklifi tahmini amaçlı bir matematik aracıdır; mühendislik, statik tasarım, mimari plan, yapı ruhsatı veya resmi fiyat garantisi yerine geçmez.</p>
+                    </div>
+
+                    <h2 id="tr-data">1. İşlenen Veriler ve Yerel Saklama</h2>
+                    <p>Metqaro hesap açmanızı veya sunucuya bağlanmanızı gerektirmez. Ölçüler, kayıtlı iş tahminleri, teklif satırları ve özel sarfiyat oranları <strong>hiçbir zaman YuzerAcc sunucularına gönderilmez</strong>.</p>
+                    <table class="data-table">
+                        <thead>
+                            <tr><th>Kategori</th><th>Veriler</th><th>Amaç ve Saklama Yeri</th><th>Üçüncü Taraf Paylaşımı</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Metraj &amp; İş Teklifi Kayıtları</strong></td>
+                                <td>Girilen boyutlar, boşluk düşümleri, fire yüzdesi, özel sarfiyat oranları, kayıtlı işler, para birimi, birim ve dil/tema tercihleri.</td>
+                                <td><strong>%100 Cihazınızda Yerel (AsyncStorage):</strong> Çevrimdışı metraj, teklif hesaplama ve yerel dışa aktarma.</td>
+                                <td><strong>Paylaşılmaz;</strong> YuzerAcc sunucularına aktarılmaz.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Reklam &amp; Tanılama (Ücretsiz Sürüm)</strong></td>
+                                <td>Google Reklam Kimliği (AAID), App Set ID, yaklaşık IP tabanlı bölge bilgisi, reklam etkileşimleri ve çökme/tanılama kayıtları.</td>
+                                <td><strong>Bağımsız Google AdMob &amp; Google UMP:</strong> Banner, sınırlı geçiş, uygulama açılış ve isteğe bağlı ödüllü reklam gösterimi, dolandırıcılık önleme ve rıza yönetimi.</td>
+                                <td>Rıza tercihlerinize göre Google LLC / Google Ireland Limited.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Abonelik &amp; Satın Alma Doğrulaması (İsteğe Bağlı)</strong></td>
+                                <td>Anonim hak sahipliği durumu (<code>pro</code>) ve Google Play satın alma jetonu. Ödeme kartı bilgileri bize ulaşmaz.</td>
+                                <td><strong>Google Play Billing &amp; RevenueCat:</strong> İsteğe bağlı Yıllık, Aylık veya Ömür Boyu Pro erişimini doğrulamak ve geri yüklemek.</td>
+                                <td>Yalnızca satın alma doğrulama amacıyla Google Play ve RevenueCat Inc.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2 id="tr-ads">2. Google AdMob, UMP Rıza Yönetimi ve RevenueCat</h2>
+                    <ul>
+                        <li><strong>Google UMP (CMP) Rıza Yönetimi:</strong> AEA, Birleşik Krallık, İsviçre ve ilgili ABD eyaletlerinde kişiselleştirilmiş reklam isteklerinden önce rıza formu sunulur. Tercihlerinizi <em>Ayarlar → Gizlilik Seçenekleri</em> bölümünden değiştirebilirsiniz.</li>
+                        <li><strong>Üçüncü Taraf Politikaları:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Gizlilik Politikası</a>.</li>
+                        <li><strong>Minimal İzinler:</strong> İnternet ve ağ durumu (yalnızca reklam/abonelik doğrulaması) ve isteğe bağlı titreşim. Konum (GPS), kamera, mikrofon, rehber veya tam zamanlı alarm izni <strong>istenmez</strong>.</li>
+                        <li><strong>KVKK m.11 Haklarınız:</strong> Kişisel verileriniz YuzerAcc sunucularında tutulmadığından tüm kayıtlar doğrudan kontrolünüz altındadır; başvurularınız için <a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a> adresine ulaşabilirsiniz.</li>
+                    </ul>
+
+                    <div class="callout" id="data-deletion">
+                        <h3>3. Veri Saklama ve Veri Silme Talimatları (#data-deletion)</h3>
+                        <ol>
+                            <li><strong>Uygulama İçinden Anında Silme:</strong> Metqaro → <strong>Ayarlar → Tüm Yerel Verileri Sil</strong> seçeneğiyle tüm kayıtlı metraj ve teklif verilerinizi kalıcı olarak silebilirsiniz.</li>
+                            <li><strong>Android Üzerinden Silme:</strong> <strong>Ayarlar → Uygulamalar → Metqaro → Depolama → Verileri Temizle</strong> veya uygulamayı kaldırarak tüm yerel kayıtları tamamen kaldırabilirsiniz.</li>
+                            <li><strong>Reklam Kimliğini Sıfırlama:</strong> Android <strong>Ayarlar → Google → Reklamlar</strong> bölümünden AAID kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
+                            <li><strong>İletişim:</strong> YuzerAcc sunucularında hesap tutulmadığı için silinecek merkezi profil yoktur; ek talepleriniz için <a href="mailto:yuzeracc@gmail.com?subject=Metqaro%20Data%20Deletion%20%2F%20KVKK">yuzeracc@gmail.com</a> (en geç 7 iş günü içinde yanıtlanır).</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <hr class="policy-divider">
+
+                <div id="en" lang="en">
+                    <p class="muted">Last updated and effective date: December 25, 2026</p>
+                    <h2>Privacy Policy — Metqaro (com.yuzeracc.metqaro)</h2>
+                    <p>This Privacy Policy explains how <strong>YuzerAcc (Berkcan Yüzer)</strong> handles data in <strong>Metqaro</strong> (<code>com.yuzeracc.metqaro</code>), an offline trades and contractor material takeoff, waste allowance, and job quote estimator, complying with Google Play User Data Policy, <strong>GDPR / UK GDPR</strong>, <strong>CCPA/CPRA</strong>, Türkiye <strong>KVKK Law No. 6698</strong>, Japan APPI, South Korea PIPA, and Saudi/UAE/Qatar data protection frameworks.</p>
+
+                    <div class="warn-callout">
+                        <h3>Estimation Disclaimer</h3>
+                        <p><strong>Estimate only — verify dimensions, site conditions, and manufacturer coverage rates before ordering.</strong> Metqaro is a general math estimation tool only and is not a substitute for professional engineering, architectural plans, permits, or site inspections.</p>
+                    </div>
+
+                    <h3>1. Local-Only Jobs &amp; Takeoff Data</h3>
+                    <p>No account, signup, name, or email is required. Your room dimensions, deductions, waste percentages, editable coverage defaults, saved estimates, quote lines, and preferences are stored <strong>100% locally on your device</strong> (<code>AsyncStorage</code>) and never leave your device to YuzerAcc servers.</p>
+
+                    <h3>2. Third-Party SDKs (Standalone Google AdMob, UMP &amp; RevenueCat)</h3>
+                    <ul>
+                        <li><strong>Advertising (Free Tier):</strong> Metqaro uses standalone <strong>Google AdMob</strong> (publisher ID <code>pub-6333700435006231</code>). This SDK may process Advertising ID (AAID), App Set ID, approximate IP-derived region (never precise GPS), ad interactions, and crash/diagnostic telemetry over encrypted HTTPS/TLS connections for ad delivery, analytics, and fraud prevention.</li>
+                        <li><strong>Consent Management (Google UMP):</strong> In EEA, UK, Switzerland, and applicable US privacy states, Google's User Messaging Platform (UMP) collects your privacy choices before personalized ad requests are made. Reopen choices anytime via <em>Settings → Manage Ad Privacy</em>.</li>
+                        <li><strong>Optional Subscriptions &amp; Lifetime Unlock (Google Play Billing &amp; RevenueCat):</strong> Purchases of Metqaro Pro (<code>metqaro_pro_monthly</code>, <code>metqaro_pro_annual</code>, or <code>metqaro_pro_lifetime</code>) are processed directly by Google Play; <strong>RevenueCat</strong> validates anonymous entitlement status (<code>pro</code>) to remove ads and unlock Pro features. Card details never reach us.</li>
+                        <li><strong>Permissions:</strong> Internet/Network State (ads &amp; billing only) and optional Vibrate. Zero camera, microphone, contacts, GPS, or exact-alarm permissions.</li>
+                    </ul>
+
+                    <h3 id="en-rights">3. Your Privacy Rights (GDPR, CCPA/CPRA, KVKK, APPI, PIPA)</h3>
+                    <p>Depending on your region, you may access, export, delete, restrict, or opt out of personalized advertising / data sharing using Metqaro's in-app <em>Export Data</em>, <em>Delete All Local Data</em>, and <em>Manage Ad Privacy</em> controls, Android Advertising ID settings, or by emailing <a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a>.</p>
+
+                    <div class="callout" id="en-deletion">
+                        <h3>4. Data Retention &amp; Deletion (EN)</h3>
+                        <p>Because Metqaro stores no user accounts or estimates on any server, delete all local data anytime via <strong>Metqaro → Settings → Delete All Local Data</strong>, via <strong>Android Settings → Apps → Metqaro → Storage → Clear Storage</strong>, or by uninstalling. Reset your Advertising ID via <strong>Android Settings → Google → Ads</strong>. Contact: <a href="mailto:yuzeracc@gmail.com?subject=Metqaro%20Data%20Deletion">yuzeracc@gmail.com</a> (response within 7 business days).</p>
+                    </div>
+
+                    <h3>5. Children's Privacy (13+ Audience)</h3>
+                    <p>Metqaro is intended for general/business audiences aged <strong>13 and older</strong> and does not knowingly collect personal information from children under 13.</p>
+                </div>
+
+                <hr class="policy-divider">
+
+                <div id="terms">
+                    <h2>Kullanım Koşulları / Terms of Use (#terms)</h2>
+                    <p><strong>EN:</strong> By using Metqaro (<code>com.yuzeracc.metqaro</code>), you agree that all material quantity, waste, and quote outputs are estimates only — verify dimensions, site conditions, and manufacturer coverage rates before ordering. Optional Pro subscriptions (Annual with optional 7-day trial, Monthly) renew automatically via Google Play unless canceled at least 24 hours before the current period ends. <strong>Lifetime</strong> is a one-time payment with no recurring charges. Manage or cancel anytime in <em>Google Play Store → Subscriptions</em>. Contact: <a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a>.</p>
+                    <p><strong>TR:</strong> Metqaro'yu kullanarak tüm malzeme miktarı, fire ve teklif çıktılarının yalnızca tahmin olduğunu kabul edersiniz; sipariş öncesi ölçüleri, saha koşullarını ve üretici etiketindeki sarfiyatı doğrulayın. İsteğe bağlı Pro abonelikleri dönem bitiminden en az 24 saat önce iptal edilmedikçe Google Play üzerinden otomatik yenilenir. <strong>Ömür Boyu (Lifetime)</strong> tek seferlik ödemedir. Aboneliğinizi <em>Google Play Store → Abonelikler</em> bölümünden yönetebilirsiniz.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

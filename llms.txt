@@ -89,6 +89,15 @@
 - Languages: 20 global languages including Arabic and Persian RTL.
 - Pages: [Palkero page](https://berkcanyuzer.github.io/palkero.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/palkero-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.palkero)
 
+## Metqaro - key facts
+
+- Official name: Metqaro (Google Play package com.yuzeracc.metqaro).
+- Version: v1.0.0, Android (Google Play), free (supported by standalone Google AdMob with UMP consent controls; optional RevenueCat Pro Annual/Monthly/Lifetime unlock).
+- Key features: 100% offline contractor & trades material takeoff, openings deduction, waste allowance, pack/bag/bucket/roll rounding, Metric/Imperial conversion, and job quote estimator across 6 modes (Tile, Paint, Concrete/Slab, Flooring/Decking, Drywall, Wallpaper) with live SVG area schematic and 9:16 estimate cards.
+- Disclaimer & privacy: Estimate only — verify dimensions, site conditions, and manufacturer coverage rates before ordering. Not a substitute for engineering, architectural plans, or permits. All data stays strictly local on device with zero account required. Audience: 13+.
+- Languages: 20 global languages including Arabic and Persian RTL.
+- Pages: [Metqaro page](https://berkcanyuzer.github.io/metqaro.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/metqaro-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.metqaro)
+
 ## Optional
 
-- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Palkero, Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
+- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Metqaro, Palkero, Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
