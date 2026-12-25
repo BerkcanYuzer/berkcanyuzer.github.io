@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafmelo — Gizlilik Politikası, Kullanım Koşulları &amp; Veri Silme | YuzerAcc</title>
+    <meta name="description" content="Kafmelo (com.yuzeracc.kafmelo) resmi gizlilik politikası, yerel veri saklama açıklaması, AdMob + Unity Ads Mediation, RevenueCat, GDPR/UMP, CCPA, KVKK, tıbbi olmayan feragatname ve veri silme talimatları.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/kafmelo-privacy.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/kafmelo-privacy.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/kafmelo-privacy.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/kafmelo-privacy.html">
+    <meta name="theme-color" content="#0E111A">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:title" content="Kafmelo — Gizlilik Politikası &amp; Privacy Policy">
+    <meta property="og:description" content="Official Privacy Policy, Terms of Use, Non-Medical Disclaimer, and Data Deletion guide for Kafmelo (com.yuzeracc.kafmelo).">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/kafmelo-privacy.html">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/assets/kafmelo/feature_graphic.png">
+
+    <link rel="icon" type="image/png" href="app-icons/kafmelo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root { --accent: #E8A24A; --accent-2: #4EC29C; --accent-3: #F4C47C; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background: radial-gradient(600px 440px at 80% 10%, rgba(232, 162, 74, 0.12), transparent 65%),
+                        radial-gradient(500px 400px at 14% 70%, rgba(78, 194, 156, 0.10), transparent 65%) !important;
+        }
+        .doc-hero { padding: calc(var(--nav-h) + 3.5rem) 0 2.5rem; }
+        .doc-head { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+        .doc-head img { width: 68px; height: 68px; border-radius: 20px; box-shadow: var(--shadow-md); }
+        .doc-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+        .doc-layout { display: grid; grid-template-columns: 250px 1fr; gap: 2rem; align-items: start; padding-bottom: 5rem; }
+        .toc { position: sticky; top: calc(var(--nav-h) + 1.25rem); padding: 1.25rem; }
+        .toc h4 { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); margin-bottom: 0.75rem; font-weight: 700; }
+        .toc ul { list-style: none; display: grid; gap: 0.35rem; }
+        .toc a { display: block; padding: 0.4rem 0.65rem; border-radius: 10px; font-size: 0.88rem; color: var(--text-2); }
+        .toc a:hover { background: var(--surface-strong); color: var(--text); }
+        .callout {
+            margin: 1.5rem 0;
+            padding: 1.25rem 1.4rem;
+            border-radius: var(--radius-md);
+            background: color-mix(in srgb, #4EC29C 10%, var(--surface));
+            border: 1px solid color-mix(in srgb, #4EC29C 35%, var(--border));
+        }
+        .callout h3 { margin-top: 0 !important; color: #4EC29C; }
+        .warn-callout {
+            margin: 1.5rem 0;
+            padding: 1.25rem 1.4rem;
+            border-radius: var(--radius-md);
+            background: color-mix(in srgb, #E8A24A 10%, var(--surface));
+            border: 1px solid color-mix(in srgb, #E8A24A 38%, var(--border));
+        }
+        .warn-callout h3 { margin-top: 0 !important; color: #E8A24A; }
+        .data-table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.92rem; }
+        .data-table th, .data-table td { border: 1px solid var(--border-strong); padding: 0.75rem 0.9rem; text-align: left; vertical-align: top; }
+        .data-table th { background: var(--surface-strong); color: var(--text); font-weight: 600; }
+        .data-table td { color: var(--text-2); }
+        .policy-divider { margin: 3rem 0; border: 0; border-top: 1px solid var(--border-strong); }
+        @media (max-width: 900px) { .doc-layout { grid-template-columns: 1fr; } .toc { position: static; } }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="kafmelo.html">Uygulama Sayfası</a></li>
+                <li><a href="#data-deletion">Veri Silme</a></li>
+                <li><a href="#terms">Koşullar / Terms</a></li>
+                <li><a href="#en">English Policy</a></li>
+                <li><a href="index.html#apps">Tüm Uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="doc-hero">
+            <div class="doc-head">
+                <img src="app-icons/kafmelo.png" alt="Kafmelo" width="68" height="68">
+                <div>
+                    <span class="eyebrow"><span class="dot"></span><span>Gizlilik Politikası · Privacy Policy · Terms</span></span>
+                    <h1 class="h-1">Kafmelo — Gizlilik Politikası &amp; Veri Silme</h1>
+                </div>
+            </div>
+            <div class="doc-meta">
+                <span class="chip">Kafmelo</span>
+                <span class="chip"><code>com.yuzeracc.kafmelo</code></span>
+                <span class="chip">Geliştirici / Developer: YuzerAcc (Berkcan Yüzer)</span>
+                <span class="chip">Yürürlük / Effective: 25.12.2026</span>
+                <span class="chip">Hedef Kitle / Audience: 13+</span>
+            </div>
+        </header>
+
+        <div class="doc-layout">
+            <aside class="card toc">
+                <h4>İçindekiler / Contents</h4>
+                <ul>
+                    <li><a href="#tr">Türkçe Politika (KVKK)</a></li>
+                    <li><a href="#tr-disclaimer">Tıbbi Olmayan Feragatname</a></li>
+                    <li><a href="#tr-data">İşlenen Veriler &amp; Yerel Kayıt</a></li>
+                    <li><a href="#tr-ads">AdMob, Unity Ads &amp; RevenueCat</a></li>
+                    <li><a href="#data-deletion">Veri Silme (#data-deletion)</a></li>
+                    <li><a href="#en">English Privacy Policy</a></li>
+                    <li><a href="#en-rights">GDPR, CCPA &amp; Global Rights</a></li>
+                    <li><a href="#en-deletion">Data Deletion (EN)</a></li>
+                    <li><a href="#terms">Kullanım Koşulları / Terms</a></li>
+                    <li><a href="kafmelo.html">&larr; Kafmelo sayfası</a></li>
+                </ul>
+            </aside>
+
+            <article class="card card-pad prose">
+                <div id="tr">
+                    <p class="muted">Son güncelleme ve yürürlük tarihi: 25 Aralık 2026</p>
+                    <p>Bu Gizlilik Politikası, <strong>YuzerAcc (Berkcan Yüzer)</strong> tarafından geliştirilen <strong>Kafmelo</strong> (paket kimliği: <code>com.yuzeracc.kafmelo</code>) mobil uygulaması için Google Play Kullanıcı Verileri Politikası, Türkiye <strong>6698 sayılı KVKK</strong>, Avrupa Birliği <strong>GDPR / ePrivacy</strong>, Birleşik Krallık UK GDPR, ABD <strong>CCPA/CPRA</strong>, Japonya APPI, Güney Kore PIPA ve Suudi Arabistan / BAE / Katar veri koruma ilkelerine uygun olarak hazırlanmıştır.</p>
+
+                    <div class="warn-callout" id="tr-disclaimer">
+                        <h3>Tıbbi Olmayan Bilgilendirme Feragatnamesi</h3>
+                        <p><strong>Kafmelo</strong> yalnızca bilgilendirme ve beslenme/alışkanlık farkındalığı amaçlı bir kafein zamanlama tahmin aracıdır. <strong>Tıbbi bir cihaz değildir;</strong> herhangi bir hastalığı veya uyku sorununu teşhis, tedavi, iyileştirme veya önleme amacı taşımaz. Gösterilen mg ve süre değerleri genel ortalama yarılanma ömrü formüllerine dayalı tahminlerdir; bireysel hassasiyet kişiden kişiye (yaş, metabolizma, gebelik, ilaç kullanımı vb.) değişir. Sağlık, uyku, gebelik veya beslenme konularında mutlaka bir sağlık uzmanına danışın.</p>
+                    </div>
+
+                    <h2 id="tr-data">1. Toplanan ve İşlenen Veri Türleri</h2>
+                    <p>Kafmelo'da hesap oluşturma veya giriş yapma zorunluluğu yoktur. YuzerAcc'in kendi sunucularına kişisel içecek kayıtlarınız <strong>hiçbir zaman gönderilmez</strong>.</p>
+                    <table class="data-table">
+                        <thead>
+                            <tr><th>Kategori</th><th>Veriler</th><th>Amaç ve Saklama Yeri</th><th>Üçüncü Taraf Paylaşımı</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>İçecek Kayıtları &amp; Tercihler</strong></td>
+                                <td>Eklenen içecek adları, tahmini mg/ml miktarları, zaman damgaları, uyku saati hedefi, yarılanma ömrü ayarı, isteğe bağlı sabah dinlenme notları, seri sayısı ve tema seçimi.</td>
+                                <td><strong>%100 Cihazınızda Yerel (AsyncStorage):</strong> Çevrimdışı eğri ve son kahve saati hesabı.</td>
+                                <td><strong>Paylaşılmaz;</strong> YuzerAcc sunucularına aktarılmaz.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Yerel Bildirimler (İsteğe Bağlı)</strong></td>
+                                <td>Hatırlatma zamanlamaları (yalnızca kullanıcı izin verirse).</td>
+                                <td><strong>Yalnızca Cihazınızda:</strong> Yerel son kahve saati / sabah kontrol uyarıları.</td>
+                                <td><strong>Paylaşılmaz.</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Reklam &amp; Tanılama (Ücretsiz Sürüm)</strong></td>
+                                <td>Google Reklam Kimliği (AAID), App Set ID, yaklaşık IP tabanlı ülke/bölge bilgisi, reklam etkileşimleri ve çökme/tanılama kayıtları.</td>
+                                <td><strong>Google AdMob &amp; Unity Ads Mediation:</strong> Banner, Geçiş, Uygulama Açılış ve isteğe bağlı Ödüllü reklam gösterimi, dolandırıcılık önleme ve <strong>Google UMP</strong> rıza yönetimi.</td>
+                                <td>Rıza tercihlerinize göre Google LLC / Google Ireland Limited ve Unity Technologies (Unity Ads Mediation).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Abonelik &amp; Satın Alma Doğrulaması (İsteğe Bağlı)</strong></td>
+                                <td>Anonim abonelik/hak sahipliği durumu (<code>pro</code>) ve Google Play satın alma jetonu. Kredi kartı bilgileri bize ulaşmaz.</td>
+                                <td><strong>Google Play Billing &amp; RevenueCat:</strong> İsteğe bağlı Yıllık, Aylık veya Ömür Boyu Pro erişimini doğrulamak ve satın alımları geri yüklemek.</td>
+                                <td>Yalnızca satın alma doğrulama amacıyla Google Play ve RevenueCat Inc.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2 id="tr-ads">2. Google AdMob, Unity Ads Mediation, UMP Rıza Yönetimi ve RevenueCat</h2>
+                    <ul>
+                        <li><strong>Google UMP (CMP) Rıza Yönetimi:</strong> AEA, Birleşik Krallık, İsviçre ve gerekli ABD eyaletlerinde kişiselleştirilmiş reklam isteklerinden önce rıza formu gösterilir. İlgili bölgelerde uygulama içindeki <em>Ayarlar → Reklam Gizliliğini Yönet</em> seçeneğiyle tercihlerinizi istediğiniz zaman değiştirebilirsiniz.</li>
+                        <li><strong>Üçüncü Taraf Politikaları:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Gizlilik Politikası</a> · <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Gizlilik Politikası</a>.</li>
+                        <li><strong>Minimal İzinler:</strong> İnternet ve ağ durumu (yalnızca reklam/abonelik), titreşim (dokunsal geri bildirim) ve isteğe bağlı bildirim izni. Konum (GPS), kamera, mikrofon veya rehber izni <strong>istenmez</strong>.</li>
+                        <li><strong>Güvenlik:</strong> Tüm üçüncü taraf SDK iletişimi HTTPS/TLS ile şifrelenir.</li>
+                        <li><strong>Yaş Sınırı (13+):</strong> Kafmelo 13 yaş ve üzeri genel kitleye yöneliktir; 13 yaş altındaki çocuklardan bilerek kişisel veri toplamaz.</li>
+                    </ul>
+
+                    <div class="callout" id="data-deletion">
+                        <h3>3. Veri Saklama ve Veri Silme Talimatları (#data-deletion)</h3>
+                        <ol>
+                            <li><strong>Uygulama İçinden Anında Silme:</strong> Kafmelo → <strong>Ayarlar → Tüm Verileri Sil</strong> seçeneğiyle tüm içecek kayıtlarınızı, özel tariflerinizi, serilerinizi, hatırlatıcılarınızı ve tercihlerinizi kalıcı olarak silebilirsiniz.</li>
+                            <li><strong>Android Üzerinden Silme:</strong> <strong>Ayarlar → Uygulamalar → Kafmelo → Depolama → Verileri Temizle</strong> veya uygulamayı kaldırarak tüm yerel kayıtları tamamen kaldırabilirsiniz.</li>
+                            <li><strong>Reklam Kimliğini Sıfırlama:</strong> Android <strong>Ayarlar → Google → Reklamlar</strong> bölümünden AAID kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
+                            <li><strong>İletişim / KVKK Başvuruları:</strong> YuzerAcc sunucularında hesap tutulmadığı için silinecek merkezi profil yoktur; ek talepleriniz veya üçüncü taraf SDK sorularınız için <a href="mailto:yuzeracc@gmail.com?subject=Kafmelo%20Data%20Deletion%20%2F%20KVKK">yuzeracc@gmail.com</a> adresine yazabilirsiniz (en geç 7 iş günü içinde yanıtlanır).</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <hr class="policy-divider">
+
+                <div id="en" lang="en">
+                    <p class="muted">Last updated and effective date: December 25, 2026</p>
+                    <h2>Privacy Policy — Kafmelo (com.yuzeracc.kafmelo)</h2>
+                    <p>This Privacy Policy describes how <strong>YuzerAcc (Berkcan Yüzer)</strong> handles information in <strong>Kafmelo</strong> (<code>com.yuzeracc.kafmelo</code>), complying with Google Play User Data Policy, <strong>GDPR / UK GDPR</strong>, <strong>CCPA/CPRA</strong>, Türkiye <strong>KVKK Law No. 6698</strong>, Japan APPI, South Korea PIPA, and Saudi/UAE/Qatar data protection frameworks.</p>
+
+                    <div class="warn-callout">
+                        <h3>Non-Medical Informational Disclaimer</h3>
+                        <p><strong>Kafmelo</strong> is an informational lifestyle and nutrition-reference caffeine-timing estimator only. It is <strong>not a medical device</strong> and does not diagnose, treat, cure, or prevent any disease or medical condition. All values and decay curves are general estimates based on average textbook half-life math; individual sensitivity and metabolism vary widely. Always consult a qualified healthcare professional for medical, sleep, pregnancy, or dietary advice.</p>
+                    </div>
+
+                    <h3>1. Local-First Beverage Data (Zero Account, Zero YuzerAcc Servers)</h3>
+                    <p>No signup, login, name, or email is required. Your beverage logs, custom drinks, bedtime target, half-life settings, streaks, optional morning rest check-ins, and theme choices are stored <strong>100% locally on your device</strong> (<code>AsyncStorage</code>). They are never transmitted to YuzerAcc servers.</p>
+
+                    <h3>2. Third-Party SDKs (Ads, Mediation, Consent &amp; Subscriptions)</h3>
+                    <ul>
+                        <li><strong>Advertising &amp; Mediation (Free Tier):</strong> Kafmelo uses <strong>Google AdMob</strong> (publisher ID <code>pub-6333700435006231</code>) with <strong>Unity Ads Mediation</strong>. These SDKs may process Advertising ID (AAID), App Set ID, approximate IP-derived region (never precise GPS), ad interactions, and crash/diagnostic telemetry for ad delivery, analytics, and fraud prevention over encrypted HTTPS/TLS connections.</li>
+                        <li><strong>Consent Management (Google UMP):</strong> In EEA, UK, Switzerland, and applicable US privacy states, Google's User Messaging Platform (UMP) collects your privacy choices before personalized ad requests are made. Where required, reopen choices anytime via <em>Settings → Manage Ad Privacy</em>.</li>
+                        <li><strong>Optional Subscriptions &amp; Lifetime Unlock (Google Play Billing &amp; RevenueCat):</strong> When you purchase Kafmelo Pro (<code>kafmelo_pro_monthly</code>, <code>kafmelo_pro_annual</code>, or <code>kafmelo_pro_lifetime</code>), Google Play processes payment directly and <strong>RevenueCat</strong> validates anonymous entitlement status (<code>pro</code>) to remove ads and unlock features. We never see your payment card details.</li>
+                        <li><strong>Permissions:</strong> Internet/Network State (ads &amp; billing only), Vibrate (haptics &amp; 60s reset), and optional runtime Notifications (local cutoff reminders only). Zero camera, microphone, contacts, or GPS permissions.</li>
+                    </ul>
+
+                    <h3 id="en-rights">3. Your Privacy Rights (GDPR, CCPA/CPRA, KVKK, APPI, PIPA)</h3>
+                    <p>Depending on your region, you have rights to access, export, delete, restrict, or opt out of personalized advertising / data sharing. Use Kafmelo's in-app <em>Export My Data</em>, <em>Delete All Data</em>, and <em>Manage Ad Privacy</em> controls, manage your Android Advertising ID in system settings, or email <a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a>.</p>
+
+                    <div class="callout" id="en-deletion">
+                        <h3>4. Data Retention &amp; Deletion (EN)</h3>
+                        <p>Because Kafmelo operates without user accounts or cloud storage, you can permanently delete all local data anytime via <strong>Kafmelo → Settings → Delete All Data</strong>, via <strong>Android Settings → Apps → Kafmelo → Storage → Clear Storage</strong>, or by uninstalling the app. Reset/delete your Advertising ID in <strong>Android Settings → Google → Ads</strong>. Contact: <a href="mailto:yuzeracc@gmail.com?subject=Kafmelo%20Data%20Deletion">yuzeracc@gmail.com</a> (response within 7 business days).</p>
+                    </div>
+
+                    <h3>5. Children's Privacy (13+ Audience)</h3>
+                    <p>Kafmelo is intended for general audiences aged <strong>13 and older</strong> and is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
+                </div>
+
+                <hr class="policy-divider">
+
+                <div id="terms">
+                    <h2>Kullanım Koşulları / Terms of Use (#terms)</h2>
+                    <p><strong>EN:</strong> By using Kafmelo (<code>com.yuzeracc.kafmelo</code>), you acknowledge that all caffeine estimates and curves are informational only and not medical advice. Optional Pro subscriptions (Annual with optional 7-day trial, Monthly) automatically renew via Google Play unless canceled at least 24 hours before the end of the current period. <strong>Lifetime</strong> is a one-time payment with no recurring charges. Manage or cancel anytime in <em>Google Play Store → Subscriptions</em>. Refund requests are handled under Google Play's refund policy. Contact: <a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a>.</p>
+                    <p><strong>TR:</strong> Kafmelo'yu kullanarak gösterilen tüm kafein tahminlerinin yalnızca bilgilendirme amaçlı olduğunu ve tıbbi tavsiye niteliği taşımadığını kabul edersiniz. İsteğe bağlı Pro abonelikleri (Yıllık, varsa 7 gün denemeli, ve Aylık), mevcut dönem bitiminden en az 24 saat önce iptal edilmedikçe Google Play üzerinden otomatik yenilenir. <strong>Ömür Boyu (Lifetime)</strong> tek seferlik ödemedir ve yenilenmez. Aboneliğinizi <em>Google Play Store → Abonelikler</em> bölümünden dilediğiniz zaman yönetebilir veya iptal edebilirsiniz.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
