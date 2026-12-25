@@ -449,7 +449,7 @@ window.I18N_EN = {
   'kf.p.eye': 'Transparent Model',
   'kf.p.title': 'Core tracking stays <span class="grad-amber">free forever</span>.',
   'kf.p1.t': 'Free Tier',
-  'kf.p1.b': '1-tap logging, live caffeine decay curve, personal cutoff timer, 1 local reminder, 7-day chart, and 60s reset are free. Supported by Google AdMob &amp; Unity Ads Mediation (with UMP consent controls where required).',
+  'kf.p1.b': '1-tap logging, live caffeine decay curve, personal cutoff timer, 1 local reminder, 7-day chart, and 60s reset are free. Supported by Google AdMob (with UMP consent controls where required).',
   'kf.p2.b': 'Removes all ads and unlocks unlimited custom drinks, unlimited reminders, all visual themes (Midnight Roast, Oat Dawn, Kyoto Matcha, Desert Amber, Nordic Slate), 365-day history, and local CSV/JSON export.',
   'kf.p2.price': 'Annual ($11.99 · 7-day trial) · Monthly ($1.99) · One-Time Lifetime ($19.99) — localized Google Play pricing applies.',
   'kf.p3.t': 'Privacy &amp; Data Deletion',

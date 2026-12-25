@@ -56,7 +56,7 @@
 ## Kafmelo - key facts
 
 - Official name: Kafmelo (Google Play package com.yuzeracc.kafmelo).
-- Version: v1.0.0, Android (Google Play), free (supported by Google AdMob + Unity Ads Mediation with UMP consent controls; optional RevenueCat Pro Annual/Monthly/Lifetime unlock).
+- Version: v1.0.0, Android (Google Play), free (supported by Google AdMob with UMP consent controls; optional RevenueCat Pro Annual/Monthly/Lifetime unlock).
 - Key features: 100% offline caffeine-timing and half-life decay curve estimator, region-localized generic beverages (no third-party beverage brands), personal last-cup cutoff countdown, past-cutoff zero-caffeine swaps & 60-second haptic breathing reset, custom mg/ml entries & timestamp adjustment, optional morning rest check-in, 7-day chart & 30-day calm heatmap, shareable 9:16 cutoff cards, optional local notifications.
 - Privacy & disclaimer: All beverage logs stay strictly local on device with zero account required. Informational lifestyle and nutrition-reference estimator only — not a medical device and not medical advice. Intended for audiences aged 13+.
 - Languages: 20 global languages including Arabic and Persian RTL.
