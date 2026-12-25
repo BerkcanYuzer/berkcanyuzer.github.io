@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="sp.meta.title">Spandelo — Görsel Zaman Sayacı &amp; Adım Adım Rutin | YuzerAcc</title>
+    <meta name="description" data-i18n-content="sp.meta.desc" content="Spandelo; çevrimdışı çalışan, hesapsız ve gizlilik odaklı görsel yay zamanlayıcısı ve adım adım rutin yürütücü. 20 dilde destek, Sakin Mod, 7/30 günlük istatistik ve 9:16 paylaşım kartları.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/spandelo.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/spandelo.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/spandelo.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/spandelo.html">
+    <meta name="theme-color" content="#F5F1EB">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/spandelo.html">
+    <meta property="og:title" data-i18n-content="sp.meta.title" content="Spandelo — Görsel Zaman Sayacı &amp; Adım Adım Rutin | YuzerAcc">
+    <meta property="og:description" data-i18n-content="sp.meta.og" content="Kalan zamanı tek bakışta görün. %100 çevrimdışı dairesel yay sayacı, çok adımlı rutinler ve 20 dil desteği.">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/assets/spandelo/feature-graphic.png">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://berkcanyuzer.github.io/assets/spandelo/feature-graphic.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Spandelo",
+      "operatingSystem": "Android",
+      "applicationCategory": "ProductivityApplication",
+      "softwareVersion": "1.0.0",
+      "inLanguage": ["tr", "en", "es", "pt", "de", "fr", "it", "ru", "ar", "hi", "ja", "ko", "zh", "id", "nl", "pl", "az", "uk", "fa", "el"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": {
+        "@type": "Organization",
+        "name": "YuzerAcc",
+        "url": "https://berkcanyuzer.github.io/",
+        "email": "yuzeracc@gmail.com"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.yuzeracc.spandelo",
+      "image": "https://berkcanyuzer.github.io/assets/spandelo/feature-graphic.png",
+      "description": "Offline circular visual arc timer and step-by-step routine runner for everyday productivity. Zero account required, 20 languages, RTL support, and shareable 9:16 summary cards."
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="app-icons/spandelo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== Warm Tactile Analog Studio — Warm Linen / Graphite Studio ===== */
+        :root,
+        [data-theme="light"] {
+            --bg: #F5F1EB;
+            --bg-elev: #ECE6DC;
+            --surface: #FFFFFF;
+            --surface-strong: #ECE6DC;
+            --border: rgba(30, 29, 27, 0.09);
+            --border-strong: rgba(30, 29, 27, 0.18);
+            --text: #1E1D1B;
+            --text-2: #4E4B45;
+            --text-3: #67625A;
+            --accent: #D95A36;
+            --accent-btn: #B23E1E;
+            --accent-2: #3B7A57;
+            --brass: #B89352;
+        }
+        [data-theme="dark"] {
+            --bg: #141413;
+            --bg-elev: #1F1E1C;
+            --surface: #1F1E1C;
+            --surface-strong: #292724;
+            --border: rgba(243, 239, 234, 0.09);
+            --border-strong: rgba(243, 239, 234, 0.18);
+            --text: #F3EFEA;
+            --text-2: #BEB8AE;
+            --text-3: #948E84;
+            --accent: #E87552;
+            --accent-btn: #F18E70;
+            --accent-2: #64A882;
+            --brass: #D4AF6A;
+        }
+        html, body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background:
+                radial-gradient(620px 460px at 84% 12%, rgba(217, 90, 54, 0.12), transparent 65%),
+                radial-gradient(520px 420px at 12% 65%, rgba(59, 122, 87, 0.09), transparent 65%) !important;
+        }
+        .grad-vermilion {
+            background: linear-gradient(125deg, #B23E1E 0%, #D95A36 56%, #3B7A57 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        [data-theme="dark"] .grad-vermilion {
+            background: linear-gradient(125deg, #F18E70 0%, #E87552 55%, #64A882 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        .sp-hero {
+            padding: calc(var(--nav-h) + 3rem) 0 4rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .sp-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: clamp(2rem, 5vw, 4rem);
+            align-items: center;
+        }
+        .sp-pill {
+            display: inline-flex; align-items: center; gap: 0.85rem;
+            padding: 0.45rem 1.05rem 0.45rem 0.45rem;
+            border-radius: 18px; background: var(--surface); border: 1px solid var(--border-strong);
+            margin-bottom: 1.5rem;
+        }
+        .sp-pill img { width: 46px; height: 46px; border-radius: 12px; }
+        .sp-pill small { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--accent-btn); }
+        .sp-pill strong { font-size: 0.98rem; color: var(--text); }
+        .sp-btn-primary {
+            background: var(--accent-btn); color: #FFFFFF !important; font-weight: 700; border: none;
+        }
+        [data-theme="dark"] .sp-btn-primary { color: #1F0C06 !important; }
+        .sp-dial-card {
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-radius: 28px;
+            padding: 1.75rem 1.5rem;
+            box-shadow: 0 24px 60px -28px rgba(30, 29, 27, 0.22);
+            text-align: center;
+        }
+        .sp-dial-wrap { width: min(270px, 76vw); margin: 0 auto; position: relative; }
+        .sp-presets { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.15rem; }
+        .sp-preset-btn {
+            padding: 0.52rem 0.9rem; border-radius: 999px;
+            border: 1px solid var(--border-strong); background: var(--bg-elev);
+            color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer;
+            font-variant-numeric: tabular-nums; transition: background 0.18s, border-color 0.18s;
+        }
+        .sp-preset-btn.active {
+            background: var(--accent-btn); border-color: var(--accent-btn); color: #FFFFFF;
+        }
+        [data-theme="dark"] .sp-preset-btn.active { color: #1F0C06; }
+        .sp-demo-actions { display: flex; justify-content: center; gap: 0.65rem; margin-top: 1rem; }
+        .sp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.25rem; }
+        .sp-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.1rem; }
+        .sp-stat strong { font-family: var(--font-display); font-size: 1.65rem; display: block; color: var(--text); }
+        .sp-stat span { font-size: 0.82rem; color: var(--text-3); }
+        .sp-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .sp-art-card img { width: 100%; border-radius: 16px; border: 1px solid var(--border); display: block; margin-bottom: 1rem; aspect-ratio: 4/3; object-fit: cover; }
+        .sp-banner-img { width: 100%; border-radius: 22px; border: 1px solid var(--border-strong); display: block; }
+        .sp-note-bar {
+            margin-top: 2rem; padding: 1.1rem 1.3rem; border-radius: 16px;
+            background: var(--surface); border: 1px solid var(--border);
+            font-size: 0.86rem; color: var(--text-2); line-height: 1.6;
+        }
+        @media (max-width: 920px) {
+            .sp-hero-grid { grid-template-columns: 1fr; }
+            .sp-grid-3 { grid-template-columns: 1fr; }
+            .sp-stats { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü" data-i18n-aria="nav.aria">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features" data-i18n="sp.nav.features">Özellikler</a></li>
+                <li><a href="#gallery" data-i18n="sp.nav.gallery">Görseller</a></li>
+                <li><a href="#plans" data-i18n="sp.nav.plans">Ücretsiz &amp; Pro</a></li>
+                <li><a href="spandelo-privacy.html" data-i18n="sp.nav.privacy">Gizlilik</a></li>
+                <li><a href="index.html#apps" data-i18n="nav.allApps">Tüm uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <div class="lang-switch" role="group" aria-label="Dil / Language">
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir" data-i18n-aria="nav.theme"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false" data-i18n-aria="nav.menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="sp-hero">
+            <div class="container sp-hero-grid">
+                <div>
+                    <div class="sp-pill">
+                        <img src="app-icons/spandelo.png" alt="Spandelo" width="46" height="46">
+                        <div>
+                            <small data-i18n="sp.kicker">v1.0.0 · %100 Çevrimdışı · 20 Dil</small>
+                            <strong>Spandelo</strong>
+                        </div>
+                    </div>
+                    <h1 class="h-display" data-i18n="sp.hero.title">Kalan zamanı <span class="grad-vermilion">tek bakışta</span> gör.</h1>
+                    <p class="lead" style="margin:1.35rem 0 1.9rem" data-i18n="sp.hero.lead">Günlük çalışma, okuma, mutfak ve mola bloklarınızı sakin bir dairesel yay sayacı ve adım adım rutin yürütücüyle yönetin. Hesap yok, bulut yok — tamamen çevrimdışı.</p>
+                    <div class="btn-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.spandelo" target="_blank" rel="noopener" class="btn sp-btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span data-i18n="sp.hero.cta">Google Play'de İncele</span>
+                        </a>
+                        <a href="spandelo-privacy.html" class="btn btn-ghost">
+                            <span data-i18n="sp.hero.privacy">Gizlilik Politikası</span>
+                        </a>
+                    </div>
+                    <div class="chip-row" style="margin-top:1.5rem">
+                        <span class="chip" data-i18n="sp.chip.1">5 sn İçinde Başlat</span>
+                        <span class="chip" data-i18n="sp.chip.2">Sakin Mod</span>
+                        <span class="chip" data-i18n="sp.chip.3">Çok Adımlı Rutinler</span>
+                        <span class="chip" data-i18n="sp.chip.4">AR / FA RTL</span>
+                    </div>
+                </div>
+
+                <!-- INTERACTIVE CIRCULAR STUDIO DIAL PREVIEW -->
+                <div class="sp-dial-card" aria-label="Spandelo dairesel sayaç önizlemesi">
+                    <div class="sp-dial-wrap">
+                        <svg id="sp-svg" viewBox="0 0 260 260" width="100%" height="260" role="img" aria-label="Circular visual arc timer preview">
+                            <circle cx="130" cy="130" r="118" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="2"/>
+                            <circle cx="130" cy="130" r="96" fill="none" stroke="var(--bg-elev)" stroke-width="28"/>
+                            <circle id="sp-arc" cx="130" cy="130" r="96" fill="none" stroke="var(--accent)" stroke-width="28" stroke-linecap="butt"
+                                transform="rotate(-90 130 130)" stroke-dasharray="603.19" stroke-dashoffset="351.86"/>
+                            <g id="sp-ticks"></g>
+                            <circle cx="130" cy="184" r="4" fill="var(--brass)" opacity="0.8"/>
+                            <text id="sp-time-out" x="130" y="132" text-anchor="middle" dominant-baseline="central" fill="var(--text)" font-size="38" font-weight="700" font-family="Space Grotesk, Inter, sans-serif" style="font-variant-numeric:tabular-nums">25:00</text>
+                            <text id="sp-end-out" x="130" y="160" text-anchor="middle" fill="var(--text-3)" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">25 min · Ready</text>
+                        </svg>
+                    </div>
+                    <div class="sp-presets">
+                        <button type="button" class="sp-preset-btn" data-min="5" data-mode="break">5m</button>
+                        <button type="button" class="sp-preset-btn" data-min="15" data-mode="focus">15m</button>
+                        <button type="button" class="sp-preset-btn active" data-min="25" data-mode="focus">25m</button>
+                        <button type="button" class="sp-preset-btn" data-min="45" data-mode="focus">45m</button>
+                    </div>
+                    <div class="sp-demo-actions">
+                        <button type="button" class="btn sp-btn-primary" id="sp-toggle-btn" style="padding:0.55rem 1.25rem;font-size:0.88rem" data-i18n="sp.demo.start">Önizlemeyi Başlat</button>
+                        <button type="button" class="btn btn-ghost" id="sp-reset-btn" style="padding:0.55rem 1rem;font-size:0.88rem" data-i18n="sp.demo.reset">Sıfırla</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="sp-stats">
+                    <div class="sp-stat"><strong>&lt; 5s</strong><span data-i18n="sp.s1">ilk açılışta hazır sayaç</span></div>
+                    <div class="sp-stat"><strong>20</strong><span data-i18n="sp.s2">yerelleştirilmiş dil &amp; RTL</span></div>
+                    <div class="sp-stat"><strong>100%</strong><span data-i18n="sp.s3">çevrimdışı yerel kayıt (hesap yok)</span></div>
+                    <div class="sp-stat"><strong>&lt; 22 MB</strong><span data-i18n="sp.s4">hafif, hızlı ve sessiz</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="sp.f.eye">Günlük Verimlilik Aracı</span></span>
+                    <h2 class="h-1" data-i18n="sp.f.title">Gürültüsüz, dokunsal ve <span class="grad-vermilion">net zaman blokları</span>.</h2>
+                </div>
+                <div class="sp-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.f1.t">Dairesel Yay Sayacı</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.f1.b">Parmağınızla yayı sürükleyerek, hızlı ön ayarlarla veya ±1/±5 dk adımlarla süreyi anında seçin. Bitiş saati her an ekranda görünür.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.f2.t">Adım Adım Rutin Yürütücü</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.f2.b">Odak ve mola adımlarını arka arkaya bağlayın. İsteğe bağlı otomatik geçiş veya her adımda nazik bekleme seçeneğiyle kendi ritminizde ilerleyin.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.f3.t">Arka Planda Sıfır Sapma</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.f3.b">Deterministik saat damgası hesabı sayesinde uygulamadan çıksanız bile sayaç zamanı tam doğrulukla takip eder ve yerel bildirimle haber verir.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.f4.t">Sakin Mod (Sayıları Gizle)</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.f4.b">Geri sayım rakamlarının stresinden uzaklaşmak istediğinizde tek dokunuşla yalnızca küçülen sıcak yayı ve pirinç merkez pimini izleyin.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.f5.t">İstatistik, Seri &amp; 30 Günlük Harita</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.f5.b">Ücretsiz 7 günlük çubuk grafik, 6 seramik kilometre taşı rozeti (3–90 gün) ve isteğe bağlı 30 günlük ısı haritası.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.f6.t">9:16 Paylaşım Kartı</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.f6.b">Tamamladığınız rutinleri kişisel veri ve üçüncü taraf logo olmadan, sade bir özet kartı olarak çevrimdışı paylaşın.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="section" id="gallery" style="padding-top:0">
+            <div class="container">
+                <img class="sp-banner-img" src="assets/spandelo/feature-graphic.png" alt="Spandelo Google Play Banner" loading="lazy">
+                <div class="sp-grid-3" style="margin-top:1.5rem">
+                    <div class="card card-pad sp-art-card">
+                        <img src="assets/spandelo/studio-desk.webp" alt="Warm daylight desk studio" loading="lazy">
+                        <h3 class="h-2" data-i18n="sp.g1.t">Warm Linen Masa Atmosferi</h3>
+                        <p class="muted" style="margin-top:0.4rem" data-i18n="sp.g1.b">Göz yormayan doğal kâğıt tonu ve net dairesel kadranla çalışma masanıza sade bir ritim katar.</p>
+                    </div>
+                    <div class="card card-pad sp-art-card">
+                        <img src="assets/spandelo/calm-break.webp" alt="Quiet break interval" loading="lazy">
+                        <h3 class="h-2" data-i18n="sp.g2.t">Dengeli Mola Aralıkları</h3>
+                        <p class="muted" style="margin-top:0.4rem" data-i18n="sp.g2.b">Odak blokları sıcak vermilyon, dinlenme adımları sakin adaçayı yeşili yayla anında ayrılır.</p>
+                    </div>
+                    <div class="card card-pad sp-art-card">
+                        <img src="assets/spandelo/pro-dial-crest.webp" alt="Spandelo Pro dial crest" loading="lazy">
+                        <h3 class="h-2" data-i18n="sp.g3.t">5 Özenli Tema</h3>
+                        <p class="muted" style="margin-top:0.4rem" data-i18n="sp.g3.b">Warm Linen ve Graphite Studio ücretsiz; Kyoto Sage, Terracotta Dusk ve Nordic Slate Pro veya ödüllü video ile açık.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS -->
+        <section class="section" id="plans" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="sp.p.eye">Şeffaf Model</span></span>
+                    <h2 class="h-1" data-i18n="sp.p.title">Aktif sayaç sırasında <span class="grad-vermilion">sıfır reklam</span>.</h2>
+                </div>
+                <div class="sp-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.p1.t">Ücretsiz</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.p1.b">Görsel yay sayacı, hazır şablonlar, 2 özel rutin yuvası, Sakin Mod, 7 günlük grafik ve çevrimdışı bildirimler ücretsizdir. Sayaç ve Ayarlar ekranlarında reklam yoktur; Rutinler ve İstatistik sekmelerinde Google AdMob banner reklamları (ilgili bölgelerde UMP rıza yönetimiyle) bulunur.</p>
+                    </div>
+                    <div class="card card-pad" style="border-color:var(--border-strong);display:flex;flex-direction:column;gap:0.7rem">
+                        <div style="display:flex;align-items:center;gap:0.85rem">
+                            <img src="assets/spandelo/pro-dial-crest.webp" alt="Spandelo Pro" width="48" height="48" style="border-radius:12px">
+                            <h3 class="h-2">Spandelo Pro</h3>
+                        </div>
+                        <p class="muted" data-i18n="sp.p2.b">Tüm reklamları kaldırır; sınırsız özel rutin, tüm 5 görsel tema, 30 günlük ısı haritası, tüm 9:16 paylaşım kartı çerçeveleri ve yerel JSON dışa aktarma açar.</p>
+                        <p style="font-size:0.84rem;color:var(--text-3);margin:0" data-i18n="sp.p2.price">Yıllık ($14.99 · 7 gün deneme) · Aylık ($2.49) · Tek Seferlik Ömür Boyu ($24.99) — Google Play bölgesel fiyatlandırması geçerlidir.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="sp.p3.t">Gizlilik &amp; Veri Silme</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="sp.p3.b">Tüm rutinleriniz, tamamlanan oturumlarınız ve tercihleriniz yalnızca cihazınızda saklanır. Ayarlar → Tüm Verileri Sil ile her şeyi anında temizleyebilirsiniz.</p>
+                        <a href="spandelo-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem" data-i18n="sp.p3.cta">Gizlilik &amp; Veri Silme</a>
+                    </div>
+                </div>
+
+                <div class="sp-note-bar" data-i18n="sp.note">
+                    <strong>Ürün Kapsamı:</strong> Spandelo yalnızca günlük zaman yönetimi ve verimlilik amaçlı bir masaüstü/mobil zamanlayıcı aracıdır. Hiçbir tıbbi veya klinik amaç taşımaz. Verileriniz cihazınızda yerel olarak saklanır; hesap gerekmez.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="spandelo-privacy.html">Privacy Policy</a> · <a href="spandelo-privacy.html#data-deletion">Data Deletion</a> · <a href="spandelo-privacy.html#terms">Terms</a></span>
+                <span><a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+    (function () {
+        var C = 2 * Math.PI * 96;
+        var totalSec = 25 * 60, remainSec = 25 * 60, timer = null, mode = 'focus';
+        var arc = document.getElementById('sp-arc');
+        var timeOut = document.getElementById('sp-time-out');
+        var endOut = document.getElementById('sp-end-out');
+        var toggleBtn = document.getElementById('sp-toggle-btn');
+
+        var ticksG = document.getElementById('sp-ticks');
+        for (var i = 0; i < 60; i++) {
+            var ang = (i * 6 - 90) * Math.PI / 180;
+            var major = (i % 5 === 0);
+            var r1 = major ? 105 : 109, r2 = 114;
+            var line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+            line.setAttribute('x1', (130 + r1 * Math.cos(ang)).toFixed(1));
+            line.setAttribute('y1', (130 + r1 * Math.sin(ang)).toFixed(1));
+            line.setAttribute('x2', (130 + r2 * Math.cos(ang)).toFixed(1));
+            line.setAttribute('y2', (130 + r2 * Math.sin(ang)).toFixed(1));
+            line.setAttribute('stroke', major ? 'var(--text-2)' : 'var(--border-strong)');
+            line.setAttribute('stroke-width', major ? '1.6' : '1');
+            ticksG.appendChild(line);
+        }
+
+        function fmt(s) {
+            var m = Math.floor(s / 60), sec = s % 60;
+            return (m < 10 ? '0' : '') + m + ':' + (sec < 10 ? '0' : '') + sec;
+        }
+        function render() {
+            var frac = Math.max(0, Math.min(1, remainSec / 3600));
+            arc.style.stroke = mode === 'break' ? 'var(--accent-2)' : 'var(--accent)';
+            arc.setAttribute('stroke-dashoffset', (C * (1 - frac)).toFixed(2));
+            timeOut.textContent = fmt(remainSec);
+            var en = document.documentElement.lang === 'en';
+            endOut.textContent = Math.ceil(remainSec / 60) + (en ? (timer ? ' min · Running' : ' min · Ready') : (timer ? ' dk · Çalışıyor' : ' dk · Hazır'));
+        }
+        function stop() {
+            if (timer) { clearInterval(timer); timer = null; }
+            var en = document.documentElement.lang === 'en';
+            toggleBtn.textContent = en ? 'Start Preview' : 'Önizlemeyi Başlat';
+        }
+        toggleBtn.addEventListener('click', function () {
+            var en = document.documentElement.lang === 'en';
+            if (timer) { stop(); render(); return; }
+            if (remainSec <= 0) remainSec = totalSec;
+            toggleBtn.textContent = en ? 'Pause' : 'Duraklat';
+            timer = setInterval(function () {
+                remainSec = Math.max(0, remainSec - 1);
+                render();
+                if (remainSec === 0) { stop(); render(); }
+            }, 1000);
+            render();
+        });
+        document.getElementById('sp-reset-btn').addEventListener('click', function () {
+            stop(); remainSec = totalSec; render();
+        });
+        document.querySelectorAll('.sp-preset-btn').forEach(function (b) {
+            b.addEventListener('click', function () {
+                document.querySelectorAll('.sp-preset-btn').forEach(function (x) { x.classList.remove('active'); });
+                b.classList.add('active');
+                stop();
+                totalSec = Number(b.getAttribute('data-min')) * 60;
+                remainSec = totalSec;
+                mode = b.getAttribute('data-mode') || 'focus';
+                render();
+            });
+        });
+        document.addEventListener('langchange', function () { render(); });
+        render();
+    })();
+    </script>
+</body>
+</html>

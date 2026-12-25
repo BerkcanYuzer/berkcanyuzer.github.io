@@ -62,6 +62,15 @@
 - Languages: 20 global languages including Arabic and Persian RTL.
 - Pages: [Kafmelo page](https://berkcanyuzer.github.io/kafmelo.html), [Privacy policy, Terms & data deletion](https://berkcanyuzer.github.io/kafmelo-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.kafmelo)
 
+## Spandelo - key facts
+
+- Official name: Spandelo (Google Play package com.yuzeracc.spandelo).
+- Version: v1.0.0, Android (Google Play), free (supported by standalone Google AdMob with UMP consent controls; optional RevenueCat Pro Annual/Monthly/Lifetime unlock). Zero ads during active running or paused timers.
+- Key features: 100% offline circular visual arc timer and step-by-step routine runner for everyday productivity, wall-clock drift-free countdown, Calm Mode (hide digits), auto-advance or manual waiting steps, 4 templates + custom routines, 7-day bar chart & 30-day heatmap, 6 ceramic milestone badges (Day 3–90), shareable 9:16 summary cards, optional local completion alerts.
+- Privacy: All routines, sessions, and preferences stay strictly local on device with zero account required. Intended for audiences aged 13+.
+- Languages: 20 global languages including Arabic and Persian RTL.
+- Pages: [Spandelo page](https://berkcanyuzer.github.io/spandelo.html), [Privacy policy, Terms & data deletion](https://berkcanyuzer.github.io/spandelo-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.spandelo)
+
 ## Optional
 
-- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
+- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
