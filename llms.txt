@@ -80,6 +80,15 @@
 - Languages: 20 global languages including Arabic and Persian RTL.
 - Pages: [Tarqeno page](https://berkcanyuzer.github.io/tarqeno.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/tarqeno-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.tarqeno)
 
+## Palkero - key facts
+
+- Official name: Palkero (Google Play package com.yuzeracc.palkero).
+- Version: v1.0.0, Android (Google Play), free (supported by standalone Google AdMob with UMP consent controls; optional RevenueCat Pro Annual/Monthly/Lifetime unlock).
+- Key features: 100% offline freight CBM/CFT volume calculator, gross vs. volumetric chargeable weight (editable generic divisors: Express ÷5000, Air ÷6000, Heavy Air ÷4000, Imperial ÷139/÷166, Sea LCL W/M, Custom), ISO container & standard pallet fit estimates (20'GP, 40'GP, 40'HC, 45'HC, 120 × 80 cm Standard Pallet, 48 × 40 in US Pallet, Custom), multi-SKU batch list, 9:16 load summary card ("Estimate — Not a shipping manifest or carrier quote").
+- Disclaimer & privacy: Estimation & cargo planning only — not a shipping manifest, bill of lading, carrier quote, or guaranteed container fit. All data stays strictly local on device with zero account required. Audience: 13+.
+- Languages: 20 global languages including Arabic and Persian RTL.
+- Pages: [Palkero page](https://berkcanyuzer.github.io/palkero.html), [Privacy policy, KVKK, Terms & data deletion](https://berkcanyuzer.github.io/palkero-privacy.html), [Google Play](https://play.google.com/store/apps/details?id=com.yuzeracc.palkero)
+
 ## Optional
 
-- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)
+- [Studio home](https://berkcanyuzer.github.io/): all YuzerAcc apps (Palkero, Tarqeno, Spandelo, Kafmelo, ThockBox, Pofi Cat, Astro Map, AI Horoscope Tarot & BaZi)

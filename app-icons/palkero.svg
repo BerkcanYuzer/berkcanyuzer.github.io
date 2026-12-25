@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Palkero">
+  <rect width="256" height="256" rx="56" fill="#0B121D"/>
+  <rect x="24" y="24" width="208" height="208" rx="40" fill="#132238" stroke="#1D4ED8" stroke-opacity="0.45" stroke-width="4"/>
+  <polygon points="128,54 192,90 128,126 64,90" fill="#60A5FA"/>
+  <polygon points="64,90 128,126 128,198 64,162" fill="#1D4ED8"/>
+  <polygon points="192,90 128,126 128,198 192,162" fill="#0F766E"/>
+  <line x1="96" y1="72" x2="160" y2="108" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="128" cy="126" r="6" fill="#F59E0B"/>
+</svg>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pk.meta.title">Palkero — Kargo CBM, Hacimsel Ağırlık &amp; Konteyner Hesaplayıcı | YuzerAcc</title>
+    <meta name="description" data-i18n-content="pk.meta.desc" content="Palkero; %100 çevrimdışı çalışan, hesapsız kargo CBM/CFT hacim, hacimsel (desi) ağırlık ve 20ft/40ft/40HC konteyner ile standart palet sığma tahmin hesaplayıcısı. 20 dil ve RTL desteği.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/palkero.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/palkero.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/palkero.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/palkero.html">
+    <meta name="theme-color" content="#F4F6F8">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="YuzerAcc">
+    <meta property="og:url" content="https://berkcanyuzer.github.io/palkero.html">
+    <meta property="og:title" data-i18n-content="pk.meta.title" content="Palkero — Kargo CBM, Hacimsel Ağırlık &amp; Konteyner Hesaplayıcı | YuzerAcc">
+    <meta property="og:description" data-i18n-content="pk.meta.og" content="Depo ve limanda internet gerekmeden CBM, hacimsel ağırlık ve konteyner doluluk tahminini saniyeler içinde hesaplayın. 20 dil, hesap yok.">
+    <meta property="og:image" content="https://berkcanyuzer.github.io/app-icons/palkero.svg">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Palkero",
+      "operatingSystem": "Android",
+      "applicationCategory": "BusinessApplication",
+      "softwareVersion": "1.0.0",
+      "inLanguage": ["tr", "en", "es", "pt", "de", "fr", "it", "ru", "ar", "hi", "ja", "ko", "zh", "id", "nl", "pl", "az", "uk", "fa", "el"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": {
+        "@type": "Organization",
+        "name": "YuzerAcc",
+        "url": "https://berkcanyuzer.github.io/",
+        "email": "yuzeracc@gmail.com"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.yuzeracc.palkero",
+      "description": "Offline freight CBM/CFT, volumetric chargeable weight, and ISO container / standard pallet fit estimator across 20 languages."
+    }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="app-icons/palkero.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== Nordic Maritime / Industrial Cargo Studio ===== */
+        :root,
+        [data-theme="light"] {
+            --bg: #F4F6F8;
+            --bg-elev: #E8EDF3;
+            --surface: #FFFFFF;
+            --surface-strong: #DCE4EE;
+            --border: rgba(19, 34, 56, 0.10);
+            --border-strong: rgba(29, 78, 216, 0.28);
+            --text: #132238;
+            --text-2: #3A4B63;
+            --text-3: #576880;
+            --accent: #1D4ED8;
+            --accent-2: #B45309;
+            --teal: #0F766E;
+            --danger: #B91C1C;
+        }
+        [data-theme="dark"] {
+            --bg: #0B121D;
+            --bg-elev: #131E2E;
+            --surface: #131E2E;
+            --surface-strong: #1B2A40;
+            --border: rgba(241, 245, 249, 0.10);
+            --border-strong: rgba(96, 165, 250, 0.34);
+            --text: #F1F5F9;
+            --text-2: #B6C3D4;
+            --text-3: #8A9BB2;
+            --accent: #60A5FA;
+            --accent-2: #F59E0B;
+            --teal: #2DD4BF;
+            --danger: #F87171;
+        }
+        html, body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+        .ambient::before, .ambient::after { display: none !important; }
+        .ambient .blob {
+            width: 100%; height: 100%; top: 0; left: 0; border-radius: 0; animation: none;
+            background:
+                radial-gradient(620px 460px at 84% 12%, rgba(29, 78, 216, 0.12), transparent 65%),
+                radial-gradient(520px 420px at 14% 66%, rgba(180, 83, 9, 0.08), transparent 65%) !important;
+        }
+        .grad-maritime {
+            background: linear-gradient(125deg, #132238 0%, #1D4ED8 54%, #0F766E 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        [data-theme="dark"] .grad-maritime {
+            background: linear-gradient(125deg, #93C5FD 0%, #60A5FA 54%, #2DD4BF 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+        }
+        .pk-hero { padding: calc(var(--nav-h) + 3rem) 0 4rem; border-bottom: 1px solid var(--border); }
+        .pk-hero-grid {
+            display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: clamp(2rem, 5vw, 4rem); align-items: center;
+        }
+        .pk-pill {
+            display: inline-flex; align-items: center; gap: 0.85rem;
+            padding: 0.45rem 1.05rem 0.45rem 0.45rem;
+            border-radius: 16px; background: var(--surface); border: 1px solid var(--border-strong);
+            margin-bottom: 1.5rem;
+        }
+        .pk-pill img { width: 46px; height: 46px; border-radius: 12px; }
+        .pk-pill small { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+        .pk-pill strong { font-size: 0.98rem; color: var(--text); }
+        .pk-btn-primary { background: var(--accent); color: #FFFFFF !important; font-weight: 700; border: none; }
+        [data-theme="dark"] .pk-btn-primary { color: #0B121D !important; }
+        .pk-calc {
+            background: var(--surface); border: 1px solid var(--border-strong);
+            border-radius: 20px; padding: 1.5rem;
+            box-shadow: 0 22px 54px -26px rgba(19, 34, 56, 0.22);
+        }
+        .pk-calc-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 0.7rem; margin-bottom: 1rem; }
+        .pk-grid-inputs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin-bottom: 0.85rem; }
+        .pk-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin-bottom: 0.9rem; }
+        .pk-field label { display: block; font-size: 0.73rem; font-weight: 600; color: var(--text-3); margin-bottom: 0.28rem; }
+        .pk-field input, .pk-field select {
+            width: 100%; padding: 0.56rem 0.62rem; border-radius: 10px;
+            border: 1px solid var(--border-strong); background: var(--bg); color: var(--text);
+            font-size: 0.9rem; font-weight: 600; font-variant-numeric: tabular-nums;
+        }
+        .pk-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.42rem 0; font-size: 0.9rem; border-bottom: 1px dashed var(--border); font-variant-numeric: tabular-nums; }
+        .pk-row.total { border-bottom: none; border-top: 2px solid var(--text); margin-top: 0.35rem; padding-top: 0.6rem; font-size: 1.12rem; font-weight: 700; color: var(--accent); }
+        .pk-bar-wrap { margin-top: 0.75rem; }
+        .pk-bar-meta { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.28rem; font-variant-numeric: tabular-nums; }
+        .pk-bar { height: 10px; border-radius: 999px; background: var(--bg-elev); overflow: hidden; }
+        .pk-bar-fill { height: 100%; background: var(--teal); border-radius: 999px; transition: width 0.2s, background 0.2s; }
+        .pk-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.25rem; }
+        .pk-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem; }
+        .pk-stat strong { font-family: var(--font-display); font-size: 1.6rem; display: block; color: var(--text); }
+        .pk-stat span { font-size: 0.82rem; color: var(--text-3); }
+        .pk-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .pk-disclaimer {
+            margin-top: 2rem; padding: 1.15rem 1.35rem; border-radius: 14px;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            font-size: 0.86rem; color: var(--text-2); line-height: 1.6;
+        }
+        @media (max-width: 920px) {
+            .pk-hero-grid { grid-template-columns: 1fr; }
+            .pk-grid-3 { grid-template-columns: 1fr; }
+            .pk-stats { grid-template-columns: repeat(2, 1fr); }
+            .pk-grid-inputs { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
+
+    <nav class="navbar" aria-label="Ana menü" data-i18n-aria="nav.aria">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="sora-brand-icon-app.jpg" alt="" width="34" height="34">
+                <span>Yuzer<span class="acc">Acc</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features" data-i18n="pk.nav.features">Özellikler</a></li>
+                <li><a href="#containers" data-i18n="pk.nav.containers">Konteyner &amp; Palet</a></li>
+                <li><a href="#plans" data-i18n="pk.nav.plans">Ücretsiz &amp; Pro</a></li>
+                <li><a href="palkero-privacy.html" data-i18n="pk.nav.privacy">Gizlilik</a></li>
+                <li><a href="index.html#apps" data-i18n="nav.allApps">Tüm uygulamalar</a></li>
+            </ul>
+            <div class="nav-tools">
+                <div class="lang-switch" role="group" aria-label="Dil / Language">
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir" data-i18n-aria="nav.theme"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false" data-i18n-aria="nav.menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="pk-hero">
+            <div class="container pk-hero-grid">
+                <div>
+                    <div class="pk-pill">
+                        <img src="app-icons/palkero.svg" alt="Palkero" width="46" height="46">
+                        <div>
+                            <small data-i18n="pk.kicker">v1.0.0 · %100 Çevrimdışı · 20 Dil</small>
+                            <strong>Palkero</strong>
+                        </div>
+                    </div>
+                    <h1 class="h-display" data-i18n="pk.hero.title">CBM, ağırlık ve yük sığmasını <span class="grad-maritime">anında</span> hesapla.</h1>
+                    <p class="lead" style="margin:1.35rem 0 1.9rem" data-i18n="pk.hero.lead">İhracatçılar, depo ekipleri ve e-ticaret KOBİ'leri için çevrimdışı CBM/CFT hacim, genel bölenlerle hacimsel ağırlık ve ISO konteyner / standart palet doluluk tahmin aracı. Hesap yok, bulut yok.</p>
+                    <div class="btn-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.palkero" target="_blank" rel="noopener" class="btn pk-btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8L13.8 12 3.6 22.2a1 1 0 01-.6-.9V2.7c0-.4.2-.7.6-.9zm10.9 10.9l2.3 2.3-10.9 6.3 8.6-8.6zm3.2-3.2l2.3 2.3a1 1 0 010 1.4l-2.3 2.3-2.3-2.5 2.3-3.5zM5.9 3.5l10.9 6.3-2.3 2.3-8.6-8.6z"/></svg>
+                            <span data-i18n="pk.hero.cta">Google Play'de İncele</span>
+                        </a>
+                        <a href="palkero-privacy.html" class="btn btn-ghost">
+                            <span data-i18n="pk.hero.privacy">Gizlilik Politikası</span>
+                        </a>
+                    </div>
+                    <div class="chip-row" style="margin-top:1.5rem">
+                        <span class="chip" data-i18n="pk.chip.1">Düzenlenebilir Bölenler</span>
+                        <span class="chip" data-i18n="pk.chip.2">ISO 20' / 40' / 40'HC</span>
+                        <span class="chip" data-i18n="pk.chip.3">Çoklu SKU Toplu Liste</span>
+                        <span class="chip" data-i18n="pk.chip.4">AR / FA RTL</span>
+                    </div>
+                </div>
+
+                <!-- LIVE CBM PREVIEW -->
+                <div class="pk-calc" aria-label="Palkero canlı CBM hesaplayıcı">
+                    <div class="pk-calc-head">
+                        <strong style="font-size:0.94rem" data-i18n="pk.demo.title">Tahmin — Yükleme Manifestosu Değildir</strong>
+                    </div>
+                    <div class="pk-grid-inputs">
+                        <div class="pk-field"><label for="pk-l" data-i18n="pk.demo.l">Uzunluk (cm)</label><input type="number" id="pk-l" value="60" min="1"></div>
+                        <div class="pk-field"><label for="pk-w" data-i18n="pk.demo.w">En (cm)</label><input type="number" id="pk-w" value="40" min="1"></div>
+                        <div class="pk-field"><label for="pk-h" data-i18n="pk.demo.h">Yükseklik (cm)</label><input type="number" id="pk-h" value="40" min="1"></div>
+                        <div class="pk-field"><label for="pk-q" data-i18n="pk.demo.q">Koli Adedi</label><input type="number" id="pk-q" value="100" min="1"></div>
+                    </div>
+                    <div class="pk-grid-2">
+                        <div class="pk-field">
+                            <label for="pk-div" data-i18n="pk.demo.div">Hacimsel Bölen (Genel)</label>
+                            <select id="pk-div">
+                                <option value="5000" selected>Express ÷ 5000</option>
+                                <option value="6000">Air ÷ 6000</option>
+                                <option value="4000">Heavy Air ÷ 4000</option>
+                                <option value="3000">Alt ÷ 3000</option>
+                            </select>
+                        </div>
+                        <div class="pk-field">
+                            <label for="pk-wt" data-i18n="pk.demo.wt">Koli Brüt (kg)</label>
+                            <input type="number" id="pk-wt" value="14" min="0" step="0.5">
+                        </div>
+                    </div>
+                    <div class="pk-row"><span data-i18n="pk.demo.rCbm">Toplam Hacim</span><strong id="pk-out-cbm">9.60 m³ (339.0 CFT)</strong></div>
+                    <div class="pk-row"><span data-i18n="pk.demo.rGross">Brüt Ağırlık</span><strong id="pk-out-gross">1,400.0 kg</strong></div>
+                    <div class="pk-row"><span data-i18n="pk.demo.rVol">Hacimsel Ağırlık</span><strong id="pk-out-vol">1,920.0 kg</strong></div>
+                    <div class="pk-row total"><span data-i18n="pk.demo.rChg">Faturalanabilir Tahmin</span><strong id="pk-out-chg">1,920.0 kg</strong></div>
+                    <div class="pk-bar-wrap">
+                        <div class="pk-bar-meta"><span>20'GP (33.2 m³ ref.)</span><span id="pk-out-pct">28.9%</span></div>
+                        <div class="pk-bar"><div class="pk-bar-fill" id="pk-bar-fill" style="width:28.9%"></div></div>
+                    </div>
+                    <p style="font-size:0.72rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="pk.demo.foot">Yalnızca planlama tahminidir; taşıyıcı teklifi veya garantili sığma taahhüdü değildir.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="pk-stats">
+                    <div class="pk-stat"><strong>100%</strong><span data-i18n="pk.s1">depoda ve limanda çevrimdışı</span></div>
+                    <div class="pk-stat"><strong>20</strong><span data-i18n="pk.s2">yerelleştirilmiş dil &amp; RTL</span></div>
+                    <div class="pk-stat"><strong>5 / 2</strong><span data-i18n="pk.s3">uzunluk ve ağırlık birimi</span></div>
+                    <div class="pk-stat"><strong>&lt; 18 MB</strong><span data-i18n="pk.s4">hafif, hızlı ve hesapsız</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="pk.f.eye">Endüstriyel Kargo Aracı</span></span>
+                    <h2 class="h-1" data-i18n="pk.f.title">Her sevkiyat öncesi net <span class="grad-maritime">hacim ve ağırlık</span>.</h2>
+                </div>
+                <div class="pk-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.f1.t">CBM, CFT &amp; Canlı Birim Değişimi</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="pk.f1.b">cm, m, mm, in ve ft uzunluk birimleri ile kg ve lb ağırlık birimleri arasında anında geçiş; AB/TR ve ABD/JP/AR sayı biçimlerini hatasız okur.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.f2.t">Genel Hacimsel Bölenler</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="pk.f2.b">Brüt ve hacimsel ağırlığı Express ÷5000, Air ÷6000, Heavy Air ÷4000, Imperial ÷139/÷166, Deniz LCL W/M veya özel bölenlerle karşılaştırın.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.f3.t">Çoklu SKU Toplu Liste</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="pk.f3.b">Ücretsiz 3 SKU'ya kadar farklı koli boyutlarını birleştirin; ödüllü geçiş veya Pro ile sınırsız satır, toplam CBM ve yerel CSV/JSON dışa aktarma.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTAINERS -->
+        <section class="section" id="containers" style="padding-top:0">
+            <div class="container">
+                <div class="pk-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.c1.t">ISO Konteyner Kapasiteleri</h3>
+                        <p class="muted" style="margin-top:0.45rem" data-i18n="pk.c1.b">20'GP, 40'GP, 40'HC ve 45'HC genel iç hacim ile maksimum yük limitlerine karşı hacim ve ağırlık doluluk çubuklarını anında görün.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.c2.t">Standart Palet Ölçüleri</h3>
+                        <p class="muted" style="margin-top:0.45rem" data-i18n="pk.c2.b">120 × 80 cm Standart Palet, 48 × 40 in US Palet veya kendi özel palet/konteyner iç ölçülerinizi ve ağırlık sınırınızı girin.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.c3.t">9:16 Yük Özeti Kartı</h3>
+                        <p class="muted" style="margin-top:0.45rem" data-i18n="pk.c3.b">“Tahmin — Yükleme manifestosu veya taşıyıcı teklifi değildir” etiketli temiz paylaşım kartı ve tek dokunuşla düz metin kopyalama.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS -->
+        <section class="section" id="plans" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="pk.p.eye">Şeffaf Model</span></span>
+                    <h2 class="h-1" data-i18n="pk.p.title">Temel CBM araçları <span class="grad-maritime">her zaman ücretsiz</span>.</h2>
+                </div>
+                <div class="pk-grid-3">
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.p1.t">Ücretsiz</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="pk.p1.b">CBM/CFT, hacimsel ağırlık, konteyner/palet sığma tahmini, 3 SKU toplu liste ve 10 kayıtlı sevkiyat ücretsizdir. Bağımsız Google AdMob reklamları (ilgili bölgelerde UMP rıza yönetimiyle) içerir.</p>
+                    </div>
+                    <div class="card card-pad" style="border-color:var(--border-strong)">
+                        <h3 class="h-2">Palkero Pro</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="pk.p2.b">Tüm reklamları kaldırır; sınırsız SKU, sınırsız kayıtlı sevkiyat, yerel CSV/JSON dışa aktarma, ayrıntılı sığma raporu ve 5 temayı (Manifest Paper, Night Dock, Kraft Crate, Tokyo Freight, Dunes Port) açar.</p>
+                        <p style="font-size:0.84rem;color:var(--text-3);margin:0.75rem 0 0" data-i18n="pk.p2.price">Yıllık ($19.99 · 7 gün deneme) · Aylık ($2.99) · Tek Seferlik Ömür Boyu ($29.99) — Google Play bölgesel fiyatlandırması geçerlidir.</p>
+                    </div>
+                    <div class="card card-pad">
+                        <h3 class="h-2" data-i18n="pk.p3.t">Gizlilik &amp; Veri Silme</h3>
+                        <p class="muted" style="margin-top:0.65rem" data-i18n="pk.p3.b">Tüm yük kayıtlarınız ve özel bölenleriniz yalnızca cihazınızda saklanır. Ayarlar → Tüm Yerel Verileri Sil ile her şeyi anında temizleyebilirsiniz.</p>
+                        <a href="palkero-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem" data-i18n="pk.p3.cta">Gizlilik &amp; Veri Silme</a>
+                    </div>
+                </div>
+
+                <div class="pk-disclaimer" data-i18n="pk.disclaimer">
+                    <strong>Sorumluluk Reddi:</strong> Tahmin — Yükleme manifestosu veya taşıyıcı teklifi değildir. Palkero yalnızca kargo planlama ve hacim tahmin amaçlıdır; konşimento, resmi taşıma belgesi veya garantili konteyner sığma taahhüdü değildir. Kesin ölçüleri, istifleme limitlerini, yük güvenliğini ve faturalanabilir ağırlığı taşıyıcınızla veya forwarder'ınızla doğrulayın.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="palkero-privacy.html">Privacy Policy</a> · <a href="palkero-privacy.html#data-deletion">Data Deletion</a> · <a href="palkero-privacy.html#terms">Terms</a></span>
+                <span><a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+    (function () {
+        var ids = ['pk-l', 'pk-w', 'pk-h', 'pk-q', 'pk-div', 'pk-wt'];
+        function calc() {
+            var l = Math.max(0, parseFloat(document.getElementById('pk-l').value) || 0);
+            var w = Math.max(0, parseFloat(document.getElementById('pk-w').value) || 0);
+            var h = Math.max(0, parseFloat(document.getElementById('pk-h').value) || 0);
+            var q = Math.max(0, parseInt(document.getElementById('pk-q').value, 10) || 0);
+            var div = Math.max(1, parseFloat(document.getElementById('pk-div').value) || 5000);
+            var wt = Math.max(0, parseFloat(document.getElementById('pk-wt').value) || 0);
+            var cbm = (l * w * h / 1000000) * q;
+            var cft = cbm * 35.3147;
+            var gross = wt * q;
+            var vol = (l * w * h / div) * q;
+            var chg = Math.max(gross, vol);
+            var pct = Math.min(100, (cbm / 33.2) * 100);
+            document.getElementById('pk-out-cbm').textContent = cbm.toFixed(2) + ' m³ (' + cft.toFixed(1) + ' CFT)';
+            document.getElementById('pk-out-gross').textContent = gross.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' kg';
+            document.getElementById('pk-out-vol').textContent = vol.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' kg';
+            document.getElementById('pk-out-chg').textContent = chg.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' kg';
+            document.getElementById('pk-out-pct').textContent = ((cbm / 33.2) * 100).toFixed(1) + '%';
+            var bar = document.getElementById('pk-bar-fill');
+            bar.style.width = pct.toFixed(1) + '%';
+            bar.style.background = cbm > 33.2 ? 'var(--danger)' : 'var(--teal)';
+        }
+        ids.forEach(function (id) {
+            var el = document.getElementById(id);
+            el.addEventListener('input', calc);
+            el.addEventListener('change', calc);
+        });
+        calc();
+    })();
+    </script>
+</body>
+</html>
