@@ -148,18 +148,27 @@
                 <span>Yuzer<span class="acc">Acc</span></span>
             </a>
             <ul class="nav-links">
-                <li><a href="#apps" data-i18n="nav.apps">Uygulamalar</a></li>
+                <li class="nav-dropdown">
+                    <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="menu">
+                        <span data-i18n="nav.apps">Uygulamalar</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="nav-drop-menu" role="menu">
+                        <a href="helmgrid.html"><img src="app-icons/helmgrid.png" alt="">Helmgrid</a>
+                        <a href="vekloro.html"><img src="app-icons/vekloro.png" alt="">Vekloro</a>
+                        <a href="metqaro.html"><img src="app-icons/metqaro.png" alt="">Metqaro</a>
+                        <a href="palkero.html"><img src="app-icons/palkero.png" alt="">Palkero</a>
+                        <a href="tarqeno.html"><img src="app-icons/tarqeno.png" alt="">Tarqeno</a>
+                        <a href="spandelo.html"><img src="app-icons/spandelo.png" alt="">Spandelo</a>
+                        <a href="kafmelo.html"><img src="app-icons/kafmelo.png" alt="">Kafmelo</a>
+                        <a href="astro-map.html"><img src="app-icons/astro-map.png" alt="">Astro Map</a>
+                        <a href="burc-hesaplama.html"><img src="app-icons/burc-hesaplama.png" alt=""><span data-i18n="nav.burc">Burç &amp; Yapay Zekâ</span></a>
+                        <a href="pastel-blast.html"><img src="assets/pastel-blast/icon.png" alt=""><span data-i18n="nav.pofi">Pofi Cat</span></a>
+                        <a href="thockbox.html"><img src="app-icons/ligodeck.png" alt="">ThockBox</a>
+                        <a href="#apps" class="nav-drop-all" data-i18n="nav.allApps">Tüm uygulamalar</a>
+                    </div>
+                </li>
                 <li><a href="helmgrid.html">Helmgrid</a></li>
-                <li><a href="vekloro.html">Vekloro</a></li>
-                <li><a href="metqaro.html">Metqaro</a></li>
-                <li><a href="palkero.html">Palkero</a></li>
-                <li><a href="tarqeno.html">Tarqeno</a></li>
-                <li><a href="spandelo.html">Spandelo</a></li>
-                <li><a href="kafmelo.html">Kafmelo</a></li>
-                <li><a href="astro-map.html">Astro Map</a></li>
-                <li><a href="burc-hesaplama.html" data-i18n="nav.burc">Burç &amp; Yapay Zekâ</a></li>
-                <li><a href="pastel-blast.html" data-i18n="nav.pofi">Pofi Cat</a></li>
-                <li><a href="thockbox.html">ThockBox</a></li>
                 <li><a href="#about" data-i18n="nav.about">Hakkımızda</a></li>
                 <li><a href="#contact" data-i18n="nav.contact">İletişim</a></li>
             </ul>
@@ -305,10 +314,10 @@
                     <a href="helmgrid.html" class="card card-pad app-card col-6 reveal" style="--accent:#0369a1;--accent-2:#0f766e">
                         <div class="top">
                             <img class="icon" src="app-icons/helmgrid.png" alt="Helmgrid" width="56" height="56" loading="lazy">
-                            <div><h3 class="h-2">Helmgrid</h3><div class="chip-row" style="margin-top:0.35rem"><span class="chip live">v1.0.0 · STCW/MLC Offline · 20 Dil</span></div></div>
+                            <div><h3 class="h-2">Helmgrid</h3><div class="chip-row" style="margin-top:0.35rem"><span class="chip live" data-i18n="home.app.helmgridBadge">v1.0.0 · STCW/MLC Çevrimdışı · 20 Dil</span></div></div>
                         </div>
-                        <p>23s/24s/25s saat değişimli STCW/MLC dinlenme saati kontrolü, Manila 2h/4h kurtarma kilidi, OPA 90, deniz hizmeti GT/kW toplamı ve sertifika kasası. %100 çevrimdışı.</p>
-                        <span class="go"><span>Uygulamayı keşfet</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                        <p data-i18n="home.app.helmgrid">23s/24s/25s saat değişimli STCW/MLC dinlenme saati kontrolü, Manila 2h/4h kurtarma kilidi, OPA 90, deniz hizmeti GT/kW toplamı ve sertifika kasası. %100 çevrimdışı.</p>
+                        <span class="go"><span data-i18n="home.app.helmgridCta">Uygulamayı keşfet</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
                     </a>
 
                     <a href="vekloro.html" class="card card-pad app-card col-6 reveal" style="--accent:#1e3a5f;--accent-2:#b45309">
@@ -530,7 +539,7 @@
                 <div>
                     <h4 data-i18n="footer.legal">Yasal</h4>
                     <ul>
-                        <li><a href="helmgrid-privacy.html">Helmgrid gizlilik</a></li>
+                        <li><a href="helmgrid-privacy.html" data-i18n="footer.helmgridPrivacy">Helmgrid gizlilik</a></li>
                         <li><a href="vekloro-privacy.html" data-i18n="footer.vekloroPrivacy">Vekloro gizlilik</a></li>
                         <li><a href="metqaro-privacy.html" data-i18n="footer.metqaroPrivacy">Metqaro gizlilik</a></li>
                         <li><a href="palkero-privacy.html" data-i18n="footer.palkeroPrivacy">Palkero gizlilik</a></li>

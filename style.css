@@ -255,23 +255,59 @@ code { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-si
 }
 .brand {
   display: inline-flex; align-items: center; gap: 0.65rem;
+  flex-shrink: 0; white-space: nowrap;
   font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em;
 }
 .brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 6px 18px -6px rgba(0,0,0,0.6); }
 .brand .acc { background: var(--grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 
-.nav-links { display: flex; align-items: center; gap: 0.25rem; list-style: none; }
-.nav-links a {
-  display: inline-block;
+.nav-links { display: flex; align-items: center; gap: 0.35rem; list-style: none; flex-wrap: nowrap; min-width: 0; }
+.nav-links > li { flex-shrink: 0; position: relative; }
+.nav-links a,
+.nav-drop-btn {
+  display: inline-flex; align-items: center; gap: 0.35rem;
   padding: 0.55rem 0.9rem;
   border-radius: 999px;
   font-size: 0.92rem; font-weight: 550;
   color: var(--text-2);
+  white-space: nowrap;
   transition: color 0.2s, background 0.2s;
 }
-.nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); background: var(--surface-strong); }
+.nav-links a:hover, .nav-links a[aria-current="page"],
+.nav-drop-btn:hover, .nav-dropdown.open .nav-drop-btn { color: var(--text); background: var(--surface-strong); }
+.nav-drop-btn svg { width: 14px; height: 14px; transition: transform 0.25s var(--ease); }
+.nav-dropdown.open .nav-drop-btn svg { transform: rotate(180deg); }
 
-.nav-tools { display: flex; align-items: center; gap: 0.45rem; }
+.nav-drop-menu {
+  position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(-6px);
+  width: 440px; max-width: calc(100vw - 2rem);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem;
+  padding: 0.65rem;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--bg-elev) 96%, transparent);
+  backdrop-filter: saturate(160%) blur(20px);
+  -webkit-backdrop-filter: saturate(160%) blur(20px);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.2s var(--ease), transform 0.22s var(--ease);
+  z-index: 120;
+}
+.nav-dropdown.open .nav-drop-menu { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+.nav-drop-menu a {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.5rem 0.65rem; border-radius: 10px;
+  font-size: 0.86rem; font-weight: 550; color: var(--text-2);
+  white-space: nowrap;
+}
+.nav-drop-menu a img { width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0; }
+.nav-drop-menu a.nav-drop-all {
+  grid-column: 1 / -1; justify-content: center;
+  margin-top: 0.25rem; border-top: 1px solid var(--border); padding-top: 0.65rem;
+  border-radius: 0 0 10px 10px; color: var(--accent-2); font-weight: 650;
+}
+
+.nav-tools { display: flex; align-items: center; gap: 0.45rem; flex-shrink: 0; white-space: nowrap; }
 .icon-btn {
   width: 40px; height: 40px;
   display: inline-flex; align-items: center; justify-content: center;
@@ -318,8 +354,14 @@ code { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-si
     opacity: 0; transform: translateY(-10px) scale(0.98); pointer-events: none;
     transition: opacity 0.25s var(--ease), transform 0.3s var(--ease);
   }
-  .nav-links.open { opacity: 1; transform: none; pointer-events: auto; }
-  .nav-links a { padding: 0.85rem 1rem; font-size: 1rem; }
+  .nav-links.open { opacity: 1; transform: none; pointer-events: auto; max-height: calc(100vh - var(--nav-h) - 24px); overflow-y: auto; }
+  .nav-links a, .nav-drop-btn { padding: 0.85rem 1rem; font-size: 1rem; width: 100%; justify-content: space-between; }
+  .nav-drop-menu {
+    position: static; transform: none !important; width: 100%;
+    grid-template-columns: 1fr; display: none;
+    box-shadow: none; border: 0; background: var(--surface); margin-top: 0.25rem;
+  }
+  .nav-dropdown.open .nav-drop-menu { display: grid; opacity: 1; pointer-events: auto; }
 }
 
 /* ---------- Glass cards & bento ---------- */

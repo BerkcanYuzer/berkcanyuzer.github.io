@@ -1,19 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="tr" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helmgrid — Offline STCW/MLC Rest Hours &amp; Sea-Service Log | YuzerAcc</title>
-    <meta name="description" content="Helmgrid: MLC Rest Hours — 100% offline maritime work/rest hour validator (23h/24h/25h clock shifts), Manila 2w/4w recovery lock, OPA 90 checks, A4 PDF/CSV export, sea-service GT/kW tally, and certificate expiry vault across 20 maritime languages.">
+    <title data-i18n="hg.meta.title">Helmgrid — Çevrimdışı STCW/MLC Dinlenme Saatleri &amp; Deniz Hizmeti | YuzerAcc</title>
+    <meta name="description" data-i18n-content="hg.meta.desc" content="Helmgrid: MLC Rest Hours — 23s/24s/25s saat değişimli %100 çevrimdışı STCW/MLC dinlenme saati kontrolü, Manila 2h/4h kurtarma kilidi, OPA 90, A4 PDF/CSV dışa aktarma, GT/kW deniz hizmeti toplamı ve 90/60/30 gün uyarılı sertifika kasası.">
     <link rel="canonical" href="https://berkcanyuzer.github.io/helmgrid.html">
+    <link rel="alternate" hreflang="tr" href="https://berkcanyuzer.github.io/helmgrid.html?lang=tr">
+    <link rel="alternate" hreflang="en" href="https://berkcanyuzer.github.io/helmgrid.html?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://berkcanyuzer.github.io/helmgrid.html">
     <meta name="theme-color" content="#07111C">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="YuzerAcc">
     <meta property="og:url" content="https://berkcanyuzer.github.io/helmgrid.html">
-    <meta property="og:title" content="Helmgrid: MLC Rest Hours — YuzerAcc">
-    <meta property="og:description" content="100% offline STCW/MLC rest-hour logging with 23h/24h/25h clock shifts, Manila 2w/4w lock, Bridge Night Mode, sea-service tally &amp; cert vault.">
+    <meta property="og:title" data-i18n-content="hg.meta.title" content="Helmgrid: MLC Rest Hours — YuzerAcc">
+    <meta property="og:description" data-i18n-content="hg.meta.desc" content="23s/24s/25s saat değişimli, Manila 2h/4h kilitli, Köprü Gece Modlu %100 çevrimdışı STCW/MLC dinlenme saati &amp; sertifika kasası.">
     <meta property="og:image" content="https://berkcanyuzer.github.io/app-icons/helmgrid.png">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
 
     <script type="application/ld+json">
     {
@@ -84,6 +89,7 @@
         .hg-pill img { width: 46px; height: 46px; border-radius: 12px; }
         .hg-pill small { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
         .hg-btn-primary { background: var(--accent); color: #07111C !important; font-weight: 700; border: none; }
+        [data-theme="light"] .hg-btn-primary { color: #FFFFFF !important; }
         .hg-card { background: var(--surface); border: 1px solid var(--border-strong); border-radius: 20px; padding: 1.6rem; }
         .hg-slots { display: grid; grid-template-columns: repeat(24, 1fr); gap: 2px; margin: 1rem 0 0.6rem; }
         .hg-slots span { height: 26px; border-radius: 3px; background: rgba(45, 212, 191, 0.85); }
@@ -100,18 +106,22 @@
 <body>
     <div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob"></div><div class="grain"></div></div>
 
-    <nav class="navbar" aria-label="Main menu">
+    <nav class="navbar" aria-label="Ana menü" data-i18n-aria="nav.aria">
         <div class="nav-inner">
             <a href="index.html" class="brand"><img src="sora-brand-icon-app.jpg" alt="" width="34" height="34"><span>Yuzer<span class="acc">Acc</span></span></a>
             <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#plans">Free &amp; Pro</a></li>
-                <li><a href="helmgrid-privacy.html">Privacy</a></li>
-                <li><a href="index.html#apps">All Apps</a></li>
+                <li><a href="#features" data-i18n="hg.nav.features">Özellikler</a></li>
+                <li><a href="#plans" data-i18n="hg.nav.plans">Ücretsiz &amp; Pro</a></li>
+                <li><a href="helmgrid-privacy.html" data-i18n="hg.nav.privacy">Gizlilik</a></li>
+                <li><a href="index.html#apps" data-i18n="nav.allApps">Tüm uygulamalar</a></li>
             </ul>
             <div class="nav-tools">
-                <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme"></button>
-                <button type="button" class="icon-btn menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <div class="lang-switch" role="group" aria-label="Dil / Language">
+                    <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Tema değiştir" data-i18n-aria="nav.theme"></button>
+                <button type="button" class="icon-btn menu-toggle" aria-label="Menü" aria-expanded="false" data-i18n-aria="nav.menu"><span></span><span></span><span></span></button>
             </div>
         </div>
     </nav>
@@ -123,29 +133,29 @@
                     <div class="hg-pill">
                         <img src="app-icons/helmgrid.png" alt="Helmgrid" width="46" height="46">
                         <div>
-                            <small>v1.0.0 · 100% Offline · 20 Maritime Languages</small>
+                            <small data-i18n="hg.kicker">v1.0.0 · %100 Çevrimdışı · 20 Denizcilik Dili</small>
                             <strong>Helmgrid: MLC Rest Hours</strong>
                         </div>
                     </div>
-                    <h1 class="h-display">Log watches &amp; rest hours <span class="grad-sea">mid-ocean, offline</span>.</h1>
-                    <p class="lead" style="margin:1.35rem 0 1.9rem">Variable 46/48/50 half-hour slot logging for 23h/24h/25h shipboard clock changes, Manila 2w/4w recovery lock, OPA 90 checks, A4 PDF/CSV export, sea-service GT/kW tally, and a 90/60/30-day certificate vault. Zero accounts, zero ads on Watch or Certs.</p>
+                    <h1 class="h-display" data-i18n="hg.hero.title">Açık denizde nöbet &amp; dinlenmeyi <span class="grad-sea">çevrimdışı</span> takip et.</h1>
+                    <p class="lead" style="margin:1.35rem 0 1.9rem" data-i18n="hg.hero.lead">23s/24s/25s gemi saat değişimleri için değişken 46/48/50 yarım saatlik slot kaydı, Manila 2h/4h kurtarma kilidi, OPA 90 kontrolleri, A4 PDF/CSV çıktısı, deniz hizmeti GT/kW toplamı ve 90/60/30 gün uyarılı sertifika kasası. Hesap yok, Nöbet ve Sertifika ekranlarında sıfır reklam.</p>
                     <div class="btn-row">
-                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.helmgrid" target="_blank" rel="noopener" class="btn hg-btn-primary">View on Google Play</a>
-                        <a href="helmgrid-privacy.html" class="btn btn-ghost">Privacy Policy</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.yuzeracc.helmgrid" target="_blank" rel="noopener" class="btn hg-btn-primary" data-i18n="hg.hero.cta">Google Play'de İncele</a>
+                        <a href="helmgrid-privacy.html" class="btn btn-ghost" data-i18n="hg.hero.privacy">Gizlilik Politikası</a>
                     </div>
                     <div class="chip-row" style="margin-top:1.5rem">
-                        <span class="chip">23h / 24h / 25h Shifts</span>
-                        <span class="chip">Bridge Night Mode</span>
-                        <span class="chip">Zero Ads on Watch &amp; Certs</span>
-                        <span class="chip">AR RTL Support</span>
+                        <span class="chip" data-i18n="hg.chip.1">23s / 24s / 25s Vardiyalar</span>
+                        <span class="chip" data-i18n="hg.chip.2">Köprü Gece Modu</span>
+                        <span class="chip" data-i18n="hg.chip.3">Nöbet &amp; Sertifikada 0 Reklam</span>
+                        <span class="chip" data-i18n="hg.chip.4">AR RTL Desteği</span>
                     </div>
                 </div>
                 <div class="hg-card">
-                    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:0.75rem">
-                        <strong>Watch 4-on / 8-off (24h · 48 slots)</strong>
-                        <span style="color:var(--ok);font-weight:700;font-size:0.86rem">MLC OK · 16.0h rest</span>
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:0.75rem">
+                        <strong data-i18n="hg.card.title">Nöbet 4/8 (24s · 48 slot)</strong>
+                        <span style="color:var(--ok);font-weight:700;font-size:0.86rem" data-i18n="hg.card.status">MLC UYGUN · 16.0s dinlenme</span>
                     </div>
-                    <div class="hg-slots" aria-label="Sample 24h rest-work bar">
+                    <div class="hg-slots" aria-label="24h rest-work bar">
                         <span class="w"></span><span class="w"></span><span class="w"></span><span class="w"></span><span class="w"></span><span class="w"></span><span class="w"></span><span class="w"></span>
                         <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
                         <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -156,15 +166,15 @@
                     <div style="display:flex;justify-content:space-between;font-size:0.74rem;color:var(--text-3);font-variant-numeric:tabular-nums">
                         <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span>
                     </div>
-                    <p style="font-size:0.8rem;color:var(--text-2);margin:1rem 0 0">Personal aid only — official vessel records must be kept in your company's Flag-State-approved SMS / logbook system.</p>
+                    <p style="font-size:0.8rem;color:var(--text-2);margin:1rem 0 0" data-i18n="hg.card.note">Yalnızca kişisel yardımcı araçtır — resmi gemi kayıtları şirketinizin Bayrak Devleti onaylı SMS / seyir defteri sisteminde tutulmalıdır.</p>
                 </div>
             </div>
             <div class="container">
                 <div class="hg-stats">
-                    <div class="hg-stat"><strong>46/48/50</strong><span>half-hour slots for ±1h clock changes</span></div>
-                    <div class="hg-stat"><strong>0</strong><span>ads on Watch &amp; Certificate Vault</span></div>
-                    <div class="hg-stat"><strong>20</strong><span>maritime languages incl. EL, FIL &amp; AR</span></div>
-                    <div class="hg-stat"><strong>100%</strong><span>offline local storage (no account)</span></div>
+                    <div class="hg-stat"><strong>46/48/50</strong><span data-i18n="hg.s1">±1s saat değişimleri için yarım saatlik slot</span></div>
+                    <div class="hg-stat"><strong>0</strong><span data-i18n="hg.s2">Nöbet ve Sertifika Kasasında reklam</span></div>
+                    <div class="hg-stat"><strong>20</strong><span data-i18n="hg.s3">EL, FIL ve AR dahil denizcilik dili</span></div>
+                    <div class="hg-stat"><strong>100%</strong><span data-i18n="hg.s4">çevrimdışı yerel depolama (hesapsız)</span></div>
                 </div>
             </div>
         </section>
@@ -172,16 +182,16 @@
         <section class="section" id="features">
             <div class="container">
                 <div class="section-head">
-                    <span class="eyebrow"><span class="dot"></span><span>Built for Seafarers</span></span>
-                    <h2 class="h-1">Everything deck &amp; engine officers need <span class="grad-sea">without signal</span>.</h2>
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="hg.f.eye">Denizciler İçin Tasarlandı</span></span>
+                    <h2 class="h-1" data-i18n="hg.f.title">Güverte ve makine zabitlerinin <span class="grad-sea">sinyalsiz</span> ihtiyaç duyduğu her şey.</h2>
                 </div>
                 <div class="hg-grid-3">
-                    <div class="card card-pad"><h3 class="h-2">Variable-Slot MLC/STCW Engine</h3><p class="muted" style="margin-top:0.5rem">Checks rolling 24h (≥10h) and 7-day (≥77h) rest, 2-period split rule (≥6h longest), strict 14h gap, and clock-shift days (23h / 25h).</p></div>
-                    <div class="card card-pad"><h3 class="h-2">Manila 2w/4w &amp; OPA 90</h3><p class="muted" style="margin-top:0.5rem">Optional STCW Manila exception recovery tracker, Drill compensatory rest deficit calculator, and OPA 90 15h/24h &amp; 36h/72h tanker limits.</p></div>
-                    <div class="card card-pad"><h3 class="h-2">Bridge Night Mode</h3><p class="muted" style="margin-top:0.5rem">WCAG-safe obsidian, amber &amp; muted ivory instrument palette engineered for dark wheelhouse use without harsh blue glare.</p></div>
-                    <div class="card card-pad"><h3 class="h-2">Sea-Service GT / kW Tally</h3><p class="muted" style="margin-top:0.5rem">Cumulative days split by vessel Gross Tonnage (≥500 / ≥3000 GT) and Engine Power (≥750 / ≥3000 kW) for officer exam readiness.</p></div>
-                    <div class="card card-pad"><h3 class="h-2">Certificate Expiry Vault</h3><p class="muted" style="margin-top:0.5rem">Store STCW CoC, Medical, Seaman's Book &amp; endorsements locally with 90/60/30-day offline alerts and photo attachments.</p></div>
-                    <div class="card card-pad"><h3 class="h-2">A4 PDF &amp; CSV Export</h3><p class="muted" style="margin-top:0.5rem">Generate clean A4 rest-hour sheets and sea-service summaries locally for personal backup and exam filing.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.f1.t">Değişken Slotlu MLC/STCW Motoru</h3><p class="muted" style="margin-top:0.5rem" data-i18n="hg.f1.b">Kayan 24s (≥10s) ve 7g (≥77s) dinlenme, 2 periyot bölünme kuralı (en uzun ≥6s), katı 14s aralık ve saat değişim günlerini (23s / 25s) kontrol eder.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.f2.t">Manila 2h/4h &amp; OPA 90</h3><p class="muted" style="margin-top:0.5rem" data-i18n="hg.f2.b">İsteğe bağlı STCW Manila istisna kurtarma takibi, Tatbikat telafi dinlenme açığı hesaplayıcısı ve OPA 90 15s/24s &amp; 36s/72s tanker limitleri.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.f3.t">Köprü Gece Modu</h3><p class="muted" style="margin-top:0.5rem" data-i18n="hg.f3.b">Karanlık köprü üstü kullanımı için sert mavi ışıksız, WCAG uyumlu obsidyen, kehribar ve mat fildişi gösterge paleti.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.f4.t">Deniz Hizmeti GT / kW Toplamı</h3><p class="muted" style="margin-top:0.5rem" data-i18n="hg.f4.b">Zabitlik sınavı hazırlığı için gemi Gros Tonaj (≥500 / ≥3000 GT) ve Makine Gücü (≥750 / ≥3000 kW) bazlı kümülatif gün sayımı.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.f5.t">Sertifika Bitiş Kasası</h3><p class="muted" style="margin-top:0.5rem" data-i18n="hg.f5.b">STCW CoC, Sağlık Raporu, Gemiadamı Cüzdanı ve belgelerinizi 90/60/30 gün çevrimdışı uyarılı ve fotoğraf ekli olarak yerelde saklayın.</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.f6.t">A4 PDF &amp; CSV Dışa Aktarım</h3><p class="muted" style="margin-top:0.5rem" data-i18n="hg.f6.b">Kişisel yedek ve sınav dosyası için temiz A4 dinlenme saati çizelgeleri ve deniz hizmeti özetlerini yerelde oluşturun.</p></div>
                 </div>
             </div>
         </section>
@@ -189,16 +199,16 @@
         <section class="section" id="plans" style="padding-top:0">
             <div class="container">
                 <div class="section-head">
-                    <span class="eyebrow"><span class="dot"></span><span>Fair Maritime Pricing</span></span>
-                    <h2 class="h-1">Your full active contract is <span class="grad-sea">always free</span>.</h2>
+                    <span class="eyebrow"><span class="dot"></span><span data-i18n="hg.p.eye">Adil Denizcilik Fiyatlaması</span></span>
+                    <h2 class="h-1" data-i18n="hg.p.title">Aktif kontratınızın tamamı <span class="grad-sea">her zaman ücretsiz</span>.</h2>
                 </div>
                 <div class="hg-grid-3">
-                    <div class="card card-pad"><h3 class="h-2">Free Forever</h3><p class="muted" style="margin-top:0.65rem">1 vessel / full active contract rest-hour logging, 23h/24h/25h clock shifts, Manila &amp; OPA 90 checks, sea-service tally, up to 5 certificates, and 0 ads on Watch &amp; Certs.</p></div>
-                    <div class="card card-pad" style="border-color:var(--border-strong)"><h3 class="h-2">Helmgrid Pro</h3><p class="muted" style="margin-top:0.65rem">Removes all ads; unlocks unlimited vessels/contracts, unlimited certificates, and watermark-free A4 PDF &amp; CSV exports. Localized PPP pricing: TR ₺5/wk · ₺29/mo · ₺179/yr · ₺399 lifetime (US $0.99/wk · $1.99/mo · $7.99/yr · $9.99 lifetime), or 1-off PDF (₺15 / $0.99).</p></div>
-                    <div class="card card-pad"><h3 class="h-2">Privacy &amp; Deletion</h3><p class="muted" style="margin-top:0.65rem">Zero GPS, zero cloud accounts, zero external model downloads. Delete all local data anytime in Settings.</p><a href="helmgrid-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem">Privacy &amp; Data Deletion</a></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.p1.t">Her Zaman Ücretsiz</h3><p class="muted" style="margin-top:0.65rem" data-i18n="hg.p1.b">1 gemi / tüm aktif kontrat dinlenme kaydı, 23s/24s/25s saat değişimi, Manila &amp; OPA 90 kontrolleri, deniz hizmeti sayacı, 5 sertifikaya kadar kasa ve Nöbet/Sertifika ekranlarında 0 reklam.</p></div>
+                    <div class="card card-pad" style="border-color:var(--border-strong)"><h3 class="h-2" data-i18n="hg.p2.t">Helmgrid Pro</h3><p class="muted" style="margin-top:0.65rem" data-i18n="hg.p2.b">Tüm reklamları kaldırır; sınırsız gemi/kontrat, sınırsız sertifika ve filigransız A4 PDF &amp; CSV dışa aktarımı açar. Yerelleştirilmiş PPP fiyatlar: TR ₺5/hafta · ₺29/ay · ₺179/yıl · ₺399 ömür boyu (ABD $0.99/wk · $1.99/mo · $7.99/yr · $9.99 lifetime) veya tekil PDF (₺15 / $0.99).</p></div>
+                    <div class="card card-pad"><h3 class="h-2" data-i18n="hg.p3.t">Gizlilik &amp; Veri Silme</h3><p class="muted" style="margin-top:0.65rem" data-i18n="hg.p3.b">Sıfır GPS, sıfır bulut hesabı, sıfır harici model indirme. Tüm yerel verilerinizi Ayarlar'dan istediğiniz an silebilirsiniz.</p><a href="helmgrid-privacy.html#data-deletion" class="btn btn-ghost" style="margin-top:1rem" data-i18n="hg.p3.cta">Gizlilik &amp; Veri Silme</a></div>
                 </div>
-                <div class="hg-disclaimer">
-                    <strong>Disclaimer:</strong> Helmgrid is a personal calculation and tracking aid only — NOT an official statutory shipboard record, Flag State submission, or SMS replacement. It is independent and not affiliated with IMO, ILO, or any maritime administration or software vendor.
+                <div class="hg-disclaimer" data-i18n="hg.disclaimer">
+                    <strong>Sorumluluk Reddi:</strong> Helmgrid yalnızca kişisel hesaplama ve takip yardımcısıdır — resmi gemi kaydı, Bayrak Devleti beyanı veya şirket SMS sistemi yerine geçmez. Bağımsızdır; IMO, ILO veya herhangi bir denizcilik idaresi ya da yazılım tedarikçisiyle bağlantılı değildir.
                 </div>
             </div>
         </section>
@@ -207,11 +217,12 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-bottom">
-                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="helmgrid-privacy.html">Privacy Policy</a> · <a href="helmgrid-privacy.html#data-deletion">Data Deletion</a> · <a href="helmgrid-privacy.html#terms">Terms</a></span>
+                <span>&copy; <span data-year>2026</span> YuzerAcc. <a href="helmgrid-privacy.html">Gizlilik / Privacy</a> · <a href="helmgrid-privacy.html#data-deletion">Veri Silme / Deletion</a> · <a href="helmgrid-privacy.html#terms">Koşullar / Terms</a></span>
                 <span><a href="mailto:yuzeracc@gmail.com">yuzeracc@gmail.com</a></span>
             </div>
         </div>
     </footer>
+    <script src="i18n.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

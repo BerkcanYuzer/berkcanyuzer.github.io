@@ -84,6 +84,21 @@
     var langLink = e.target.closest('[data-lang-link]');
     if (langLink) { applyLang(langLink.getAttribute('data-lang-link')); }
 
+    var dropBtn = e.target.closest('.nav-drop-btn');
+    if (dropBtn) {
+      var dd = dropBtn.closest('.nav-dropdown');
+      var isOpen = dd.classList.toggle('open');
+      dropBtn.setAttribute('aria-expanded', String(isOpen));
+      return;
+    }
+    if (!e.target.closest('.nav-dropdown')) {
+      document.querySelectorAll('.nav-dropdown.open').forEach(function (d) {
+        d.classList.remove('open');
+        var b = d.querySelector('.nav-drop-btn');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+    }
+
     var toggle = e.target.closest('.menu-toggle');
     if (toggle) {
       var nav = document.querySelector('.nav-links');
