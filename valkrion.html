@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALKRION: Zero Cooldown — YuzerAcc</title>
+    <meta name="description" content="VALKRION: Zero Cooldown — 0 saniye bekleme süreli hibrit aksiyon-imparatorluk Android oyunu. 10 sektör, 5 dev boss, 220+ komutan kararnamesi, zorunlu reklam yok.">
+    <link rel="canonical" href="https://berkcanyuzer.github.io/valkrion.html">
+    <link rel="icon" type="image/png" href="app-icons/valkrion.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background: #0B1220; color: #F1F5F9; overflow-x: hidden; }
+        .vk-wrap { max-width: 1080px; margin: 0 auto; padding: 6.5rem 1.25rem 4rem; }
+        .vk-hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem; align-items: center; }
+        .vk-card { background: #101A28; border: 1px solid rgba(46,230,255,0.32); border-radius: 18px; padding: 1.4rem; }
+        .vk-badge { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.45rem 0.9rem; border-radius: 14px; background: #101A28; border: 1px solid rgba(46,230,255,0.4); margin-bottom: 1rem; }
+        .vk-badge img { width: 44px; height: 44px; border-radius: 10px; }
+        .vk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 2rem; }
+        .vk-btn { display: inline-block; padding: 0.8rem 1.3rem; border-radius: 12px; background: #2EE6FF; color: #08111F; font-weight: 700; text-decoration: none; margin-right: 0.6rem; margin-top: 0.8rem; }
+        .vk-btn-sec { background: #1E293B; color: #F8FAFC; border: 1px solid rgba(255,255,255,0.2); }
+        .vk-lang { display: inline-flex; gap: 0.5rem; margin-left: auto; }
+        .vk-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 2rem; }
+        .vk-shots img { width: 100%; border-radius: 14px; border: 1px solid rgba(46,230,255,0.25); }
+        .en { display: none; }
+        body.is-en .tr { display: none; }
+        body.is-en .en { display: block; }
+        @media (max-width: 768px) { .vk-hero { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header class="site-nav" style="position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(11,18,32,0.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,0.08);padding:0.75rem 1.25rem;">
+        <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;">
+            <a href="index.html" style="color:#F8FAFC;font-weight:700;text-decoration:none;">YuzerAcc</a>
+            <a href="index.html#apps" style="color:#94A3B8;text-decoration:none;">Apps</a>
+            <a href="valkrion-privacy.html" style="color:#94A3B8;text-decoration:none;">Privacy</a>
+            <div class="vk-lang">
+                <button onclick="document.body.classList.remove('is-en')" style="padding:0.35rem 0.65rem;border-radius:8px;border:1px solid #2EE6FF;background:#0F172A;color:#F8FAFC;cursor:pointer;">TR</button>
+                <button onclick="document.body.classList.add('is-en')" style="padding:0.35rem 0.65rem;border-radius:8px;border:1px solid #475569;background:#0F172A;color:#F8FAFC;cursor:pointer;">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="vk-wrap">
+        <div class="vk-hero">
+            <div>
+                <div class="vk-badge">
+                    <img src="app-icons/valkrion.png" alt="VALKRION Icon">
+                    <strong>VALKRION: Zero Cooldown</strong>
+                </div>
+                <div class="tr">
+                    <h1 style="font-size:2.4rem;line-height:1.12;margin:0 0 1rem;">Sıfır Bekleme. Anında Yükselen İmparatorluk.</h1>
+                    <p style="color:#CBD5E1;line-height:1.65;">19 saatlik inşa bekleme duvarlarını ve sahte fragman oyunlarını geride bırakın. Tek başparmakla düşman zırhlı konvoylarını biçin, topladığınız alaşımla üssünüzü 0 saniyede yükseltin ve kurduğunuz müttefik mangaları doğrudan savaşa indirin.</p>
+                    <a class="vk-btn" href="https://play.google.com/store/apps/details?id=com.yuzeracc.valkrion">Google Play (Yakında)</a>
+                    <a class="vk-btn vk-btn-sec" href="valkrion-privacy.html">Gizlilik Politikası</a>
+                </div>
+                <div class="en">
+                    <h1 style="font-size:2.4rem;line-height:1.12;margin:0 0 1rem;">Zero Cooldown. Instant Living Empire.</h1>
+                    <p style="color:#CBD5E1;line-height:1.65;">No 19-hour build timers. No bait-and-switch trailers. Shred armored convoys with one thumb, upgrade 6 base structures in 0 seconds, and drop allied squads straight into live raids against 5 multi-stage bosses.</p>
+                    <a class="vk-btn" href="https://play.google.com/store/apps/details?id=com.yuzeracc.valkrion">Google Play (Coming Soon)</a>
+                    <a class="vk-btn vk-btn-sec" href="valkrion-privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+            <div>
+                <img src="assets/valkrion/feature_graphic.png" alt="VALKRION Feature Graphic" style="width:100%;border-radius:18px;border:1px solid rgba(46,230,255,0.35);">
+            </div>
+        </div>
+
+        <div class="vk-grid tr">
+            <div class="vk-card"><h3>0 Saniye Yükseltme</h3><p style="color:#94A3B8;">Dökümhane, Kışla, Topçu, İHA Hangarı, Zırh Lab ve Komuta Kulesi anında yükselir.</p></div>
+            <div class="vk-card"><h3>10 Sektör &amp; 5 Dev Boss</h3><p style="color:#94A3B8;">Dread-Train, Volt-Breaker, Frost-Drill, Siege-Colossus ve Overlord Valkrion.</p></div>
+            <div class="vk-card"><h3>220+ Komutan Kararnamesi</h3><p style="color:#94A3B8;">Sadakati düşen komutan bir sonraki baskına hain boss olarak geri döner!</p></div>
+            <div class="vk-card"><h3>Zorunlu Reklam Yok</h3><p style="color:#94A3B8;">Sıfır zorunlu geçiş reklamı. İsteğe bağlı ödüllü videolar ve şeffaf Reklamsız / Oto-Loot Pass.</p></div>
+        </div>
+
+        <div class="vk-grid en">
+            <div class="vk-card"><h3>0-Second Upgrades</h3><p style="color:#94A3B8;">Foundry, Barracks, Artillery, Drone Hangar, Armor Lab, and Command Spire upgrade immediately.</p></div>
+            <div class="vk-card"><h3>10 Sectors &amp; 5 Bosses</h3><p style="color:#94A3B8;">Face Dread-Train, Volt-Breaker, Frost-Drill, Siege-Colossus, and Overlord Valkrion.</p></div>
+            <div class="vk-card"><h3>220+ Commander Decrees</h3><p style="color:#94A3B8;">Snubbed commanders turn rogue and invade your next live raid as bosses!</p></div>
+            <div class="vk-card"><h3>Zero Forced Ads</h3><p style="color:#94A3B8;">No forced interstitials ever. Opt-in rewarded bonuses &amp; transparent No-Ads / Auto-Loot Pass.</p></div>
+        </div>
+
+        <div class="vk-shots">
+            <img src="assets/valkrion/hub_en.png" alt="VALKRION Instant Sector Hub">
+            <img src="assets/valkrion/combat_boss.png" alt="VALKRION Boss Combat Arena">
+        </div>
+    </main>
+    <script>if (new URLSearchParams(location.search).get('lang') === 'en') document.body.classList.add('is-en');</script>
+</body>
+</html>
