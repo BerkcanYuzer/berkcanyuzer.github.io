@@ -27,6 +27,7 @@ window.I18N_EN = {
   'footer.burcPrivacy': 'Zodiac & AI privacy',
   'footer.ligodeckPrivacy': 'ThockBox privacy',
   'footer.pofiPrivacy': 'Pofi Cat privacy',
+  'footer.pofiTerms': 'Pofi Cat terms',
   'footer.pofiPress': 'Pofi Cat press kit',
   'footer.deletion': 'Data deletion',
   'footer.fluxionPrivacy': 'FLUXION privacy',
@@ -130,6 +131,7 @@ window.I18N_EN = {
   'pofi.hero.title': 'Tap. Blast.<br><span class="grad-text">Smile.</span>',
   'pofi.hero.lead': 'Step into plush cat Pofi\'s toy box. Blast groups of matching cubes, combine rocket and TNT combos, and solve sliding lanes and shaped boards.',
   'pofi.hero.soon': 'Get it on',
+  'pofi.hero.demo': 'Play Free Demo',
   'pofi.hero.trailer': 'Watch the trailer',
   'pofi.hero.c1': 'Free to play',
   'pofi.hero.c2': 'No account needed',
@@ -224,6 +226,16 @@ window.I18N_EN = {
   'pp.toc': 'Contents',
   'pp.toc.deletion': 'Data deletion',
   'pp.toc.back': '&larr; Game page',
+
+  /* ---------- Pofi terms ---------- */
+  'pt.meta.title': 'Pofi Cat: Cube Blast Puzzle — Subscription &amp; Terms of Service | YuzerAcc',
+  'pt.meta.desc': 'Google Play subscription terms for Pofi Cat: Cube Blast Puzzle (com.yuzeracc.pastelblast): 7-day free trial (paw-monthly-trial7), auto-renewal, cancellation and refund policy.',
+  'pt.nav.game': 'Game page',
+  'pt.nav.privacy': 'Privacy',
+  'pt.eyebrow': 'Subscription terms',
+  'pt.title': 'Terms of Service &amp; Subscription Terms',
+  'pt.toc.summary': 'Summary',
+  'pt.toc.privacy': 'Privacy policy',
 
   /* ---------- ThockBox ---------- */
   'ld.meta.title': 'ThockBox — Free 3D Macro Console &amp; PC Controller for Windows &amp; Android | YuzerAcc',
